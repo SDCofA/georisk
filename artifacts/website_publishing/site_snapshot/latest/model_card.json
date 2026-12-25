@@ -3,8 +3,8 @@
   "model_version": "open_gdelt_wdi_logit_30d_v2",
   "target_name": "country_week_onset_30d",
   "horizon_days": 30,
-  "published_at": "2026-12-25T04:02:45.114327Z",
-  "stale_after": "2027-01-15T04:02:45.114327Z",
+  "published_at": "2026-12-25T04:03:09.479382Z",
+  "stale_after": "2027-01-15T04:03:09.479382Z",
   "baseline_used": false,
   "primary_target": "onset",
   "alert_type": "Elevated Onset Watch",
@@ -26,7 +26,7 @@
       "training": {
         "run_name": "open_gdelt_wdi_logit_30d_v2",
         "artifact_path": "scripts/refresh_open_snapshot.py",
-        "completed_at": "2026-12-25T04:02:45.114327Z",
+        "completed_at": "2026-12-25T04:03:09.479382Z",
         "model_name": "open_logit"
       },
       "sources": {

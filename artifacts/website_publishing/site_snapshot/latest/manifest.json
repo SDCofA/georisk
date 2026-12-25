@@ -1,12 +1,12 @@
 {
   "schema_version": "1.1.0",
   "snapshot_id": "site_snapshot-2026-12-25",
-  "published_at": "2026-12-25T04:02:45.114327Z",
-  "fresh_until": "2027-01-04T04:02:45.114327Z",
-  "stale_after": "2027-01-15T04:02:45.114327Z",
+  "published_at": "2026-12-25T04:03:09.479382Z",
+  "fresh_until": "2027-01-04T04:03:09.479382Z",
+  "stale_after": "2027-01-15T04:03:09.479382Z",
   "baseline_used": false,
   "forecast_as_of": "2026-12-25",
-  "generated_at": "2026-12-25T04:02:45.114327Z",
+  "generated_at": "2026-12-25T04:03:09.479382Z",
   "coverage_count": 60,
   "top_country_iso3": "IRN",
   "top_country_name": "Iran",
@@ -28,13 +28,13 @@
   "alert_type": "Elevated Onset Watch",
   "model_status": "open_live_production",
   "no_clear_leader": false,
-  "source_snapshot_hash": "d42669f08633c51e5b3e0a44a2b49b562893f7df989490a13ac5b48d718b25a1",
+  "source_snapshot_hash": "728764b3cc8d385fb6d56692347d428cbb2534186a7ce43d5fd685153be02e14",
   "provenance": {
     "onset": {
       "training": {
         "run_name": "open_gdelt_wdi_logit_30d_v2",
         "artifact_path": "scripts/refresh_open_snapshot.py",
-        "completed_at": "2026-12-25T04:02:45.114327Z",
+        "completed_at": "2026-12-25T04:03:09.479382Z",
         "model_name": "open_logit"
       },
       "sources": {
