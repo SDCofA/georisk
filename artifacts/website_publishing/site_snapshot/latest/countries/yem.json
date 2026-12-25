@@ -1,0 +1,28 @@
+{
+  "iso3": "YEM",
+  "country_name": "Yemen",
+  "region_name": "Middle East",
+  "report_slug": "yem-latest",
+  "summary": "Yemen carries an open-data 30-day conflict-onset estimate of 5.5% as of 2026-12-25, driven by live WTI pressure (3.36/10) and GDELT conflict activity.",
+  "chronology": [
+    "Snapshot 2026-12-25: live WTI reading 3.36 (STABLE).",
+    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
+    "Latest attributed headline: Today's top news: Yemen, Occupied Palestinian Territory - OCHA"
+  ],
+  "top_drivers": [
+    "WTI live threat pressure: 3.36/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 0 total"
+  ],
+  "forecast": {
+    "score": 0.0553,
+    "delta": 0.0,
+    "rank": 29,
+    "forecast_as_of": "2026-12-25",
+    "freshness_tier": "fresh",
+    "model_name": "open_logit",
+    "model_version": "open_gdelt_wdi_logit_30d_v2",
+    "target_name": "country_week_onset_30d",
+    "horizon_days": 30
+  },
+  "source_snapshot_hash": "d42669f08633c51e5b3e0a44a2b49b562893f7df989490a13ac5b48d718b25a1"
+}

@@ -1,0 +1,30 @@
+{
+  "iso3": "HTI",
+  "country_name": "Haiti",
+  "region_name": "Americas",
+  "report_slug": "hti-latest",
+  "summary": "Haiti carries an open-data 30-day conflict-onset estimate of 16.0% as of 2026-12-25, driven by live WTI pressure (3.03/10) and GDELT conflict activity.",
+  "chronology": [
+    "Snapshot 2026-12-25: live WTI reading 3.03 (STABLE).",
+    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
+    "Latest attributed headline: Haiti - Poverty, Politics, Earthquake - Britannica"
+  ],
+  "top_drivers": [
+    "WTI live threat pressure: 3.03/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
+    "World Bank CPI inflation: 28.6%",
+    "World Bank GDP growth: -2.7%"
+  ],
+  "forecast": {
+    "score": 0.1597,
+    "delta": 0.0,
+    "rank": 12,
+    "forecast_as_of": "2026-12-25",
+    "freshness_tier": "fresh",
+    "model_name": "open_logit",
+    "model_version": "open_gdelt_wdi_logit_30d_v2",
+    "target_name": "country_week_onset_30d",
+    "horizon_days": 30
+  },
+  "source_snapshot_hash": "d42669f08633c51e5b3e0a44a2b49b562893f7df989490a13ac5b48d718b25a1"
+}

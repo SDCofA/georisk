@@ -1,0 +1,30 @@
+{
+  "iso3": "ETH",
+  "country_name": "Ethiopia",
+  "region_name": "Africa",
+  "report_slug": "eth-latest",
+  "summary": "Ethiopia carries an open-data 30-day conflict-onset estimate of 18.5% as of 2026-12-25, driven by live WTI pressure (5.33/10) and GDELT conflict activity.",
+  "chronology": [
+    "Snapshot 2026-12-25: live WTI reading 5.33 (ELEVATED).",
+    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
+    "Latest attributed headline: Sudan accuses Ethiopia of drone incursions, urges Security Council to act - \u0627\u0644\u0645\u0646\u0635\u0629 | \u0645\u0627 \u0631\u0648\u0627\u0647 \u0627\u0644\u0646\u0627\u0633"
+  ],
+  "top_drivers": [
+    "WTI live threat pressure: 5.33/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
+    "World Bank CPI inflation: 13.2%",
+    "World Bank GDP growth: 9.8%"
+  ],
+  "forecast": {
+    "score": 0.1846,
+    "delta": 0.0,
+    "rank": 10,
+    "forecast_as_of": "2026-12-25",
+    "freshness_tier": "fresh",
+    "model_name": "open_logit",
+    "model_version": "open_gdelt_wdi_logit_30d_v2",
+    "target_name": "country_week_onset_30d",
+    "horizon_days": 30
+  },
+  "source_snapshot_hash": "d42669f08633c51e5b3e0a44a2b49b562893f7df989490a13ac5b48d718b25a1"
+}

@@ -3,27 +3,28 @@
   "country_name": "Afghanistan",
   "region_name": "Asia",
   "report_slug": "afg-latest",
-  "summary": "Afghanistan has no observed forward label outcome yet for the latest country-week snapshot.",
+  "summary": "Afghanistan carries an open-data 30-day conflict-onset estimate of 24.7% as of 2026-12-25, driven by live WTI pressure (6.33/10) and GDELT conflict activity.",
   "chronology": [
-    "Week of 2026-03-23: 0 ACLED events in the trailing 7 days.",
-    "Trailing 28-day ACLED events: 0.",
-    "GDELT event count in the trailing 7 days: 0."
+    "Snapshot 2026-12-25: live WTI reading 6.33 (ELEVATED).",
+    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
+    "Latest attributed headline: Afghanistan claims retaliatory strikes on Pakistan - DW.com"
   ],
   "top_drivers": [
-    "ACLED events (28d): 0",
-    "GDELT events (7d): 0",
-    "Food price index: 104.7"
+    "WTI live threat pressure: 6.33/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
+    "World Bank CPI inflation: -6.6%",
+    "World Bank GDP growth: 1.9%"
   ],
   "forecast": {
-    "score": 0.0,
-    "delta": 0.0,
-    "rank": 18,
-    "forecast_as_of": "2026-03-23",
+    "score": 0.247,
+    "delta": 0.247,
+    "rank": 4,
+    "forecast_as_of": "2026-12-25",
     "freshness_tier": "fresh",
-    "model_name": "logit",
-    "model_version": "country_week_onset_logit_30d",
+    "model_name": "open_logit",
+    "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "260c95fe04b9c23a5331ebcadee99f3e22f86a3d70347ee5e648c05bec5cff94"
+  "source_snapshot_hash": "d42669f08633c51e5b3e0a44a2b49b562893f7df989490a13ac5b48d718b25a1"
 }

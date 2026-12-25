@@ -1,0 +1,30 @@
+{
+  "iso3": "LBY",
+  "country_name": "Libya",
+  "region_name": "Africa",
+  "report_slug": "lby-latest",
+  "summary": "Libya carries an open-data 30-day conflict-onset estimate of 7.3% as of 2026-12-25, driven by live WTI pressure (3.87/10) and GDELT conflict activity.",
+  "chronology": [
+    "Snapshot 2026-12-25: live WTI reading 3.87 (STABLE).",
+    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
+    "Latest attributed headline: FM Underscores Libyan Unity, Stability in Talks with Acting FM - Sada Elbalad English"
+  ],
+  "top_drivers": [
+    "WTI live threat pressure: 3.87/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
+    "World Bank CPI inflation: 2.1%",
+    "World Bank GDP growth: 15.9%"
+  ],
+  "forecast": {
+    "score": 0.073,
+    "delta": 0.0,
+    "rank": 25,
+    "forecast_as_of": "2026-12-25",
+    "freshness_tier": "fresh",
+    "model_name": "open_logit",
+    "model_version": "open_gdelt_wdi_logit_30d_v2",
+    "target_name": "country_week_onset_30d",
+    "horizon_days": 30
+  },
+  "source_snapshot_hash": "d42669f08633c51e5b3e0a44a2b49b562893f7df989490a13ac5b48d718b25a1"
+}

@@ -1,32 +1,32 @@
 {
   "status": "ok",
   "freshness_tier": "fresh",
-  "published_at": "2026-03-29T00:34:18.086724+00:00",
-  "forecast_as_of": "2026-03-23",
+  "published_at": "2026-12-25T04:02:45.114327+00:00",
+  "forecast_as_of": "2026-12-25",
   "baseline_used": false,
-  "coverage_count": 30,
+  "coverage_count": 60,
   "predicted_conflict": {
-    "label": "Australia",
+    "label": "Iran",
     "countries": [
       {
-        "iso3": "AUS",
-        "country_name": "Australia"
+        "iso3": "IRN",
+        "country_name": "Iran"
       }
     ],
-    "summary": "Australia has no observed forward label outcome yet for the latest country-week snapshot.",
-    "report_slug": "aus-latest",
-    "reason_source": "report_inputs",
+    "summary": "Iran leads the 60-nation 30-day open-data onset watch at 65.4% as of 2026-12-25 (GDELT 2.0 + World Bank WDI + live WTI).",
+    "report_slug": "irn-latest",
+    "reason_source": "open_live_feeds",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
   "primary_target": "onset",
-  "alert_type": "No Clear Leader",
-  "model_status": "monitoring_only",
-  "no_clear_leader": true,
-  "publish_threshold": 0.008849557522123894,
-  "alert_threshold": 0.008849557522123894,
-  "lead_country_iso3": "AUS",
-  "lead_country_name": "Australia",
-  "prediction_file": "C:\\Users\\akgul\\Downloads\\codex_prompts_georisk\\georisk\\artifacts\\forecasting\\predict\\country_week_onset_logit\\predictions.parquet",
-  "lead_tie_count": 16
+  "alert_type": "Elevated Onset Watch",
+  "model_status": "open_live_production",
+  "no_clear_leader": false,
+  "publish_threshold": 0.15,
+  "alert_threshold": 0.35,
+  "lead_country_iso3": "IRN",
+  "lead_country_name": "Iran",
+  "prediction_file": "artifacts/website_publishing/site_snapshot/latest/forecast_snapshot.json",
+  "lead_tie_count": 1
 }

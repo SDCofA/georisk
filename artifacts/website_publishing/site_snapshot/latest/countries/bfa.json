@@ -1,0 +1,30 @@
+{
+  "iso3": "BFA",
+  "country_name": "Burkina Faso",
+  "region_name": "Africa",
+  "report_slug": "bfa-latest",
+  "summary": "Burkina Faso carries an open-data 30-day conflict-onset estimate of 8.9% as of 2026-12-25, driven by live WTI pressure (4.25/10) and GDELT conflict activity.",
+  "chronology": [
+    "Snapshot 2026-12-25: live WTI reading 4.25 (ELEVATED).",
+    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
+    "Latest attributed headline: Can West Africa stay economically united after the Sahel split? - Al Jazeera"
+  ],
+  "top_drivers": [
+    "WTI live threat pressure: 4.25/10 (11 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
+    "World Bank CPI inflation: -0.6%",
+    "World Bank GDP growth: 5.3%"
+  ],
+  "forecast": {
+    "score": 0.0894,
+    "delta": 0.0,
+    "rank": 16,
+    "forecast_as_of": "2026-12-25",
+    "freshness_tier": "fresh",
+    "model_name": "open_logit",
+    "model_version": "open_gdelt_wdi_logit_30d_v2",
+    "target_name": "country_week_onset_30d",
+    "horizon_days": 30
+  },
+  "source_snapshot_hash": "d42669f08633c51e5b3e0a44a2b49b562893f7df989490a13ac5b48d718b25a1"
+}

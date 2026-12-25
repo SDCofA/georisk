@@ -1,29 +1,30 @@
 {
   "iso3": "USA",
   "country_name": "United States",
-  "region_name": null,
+  "region_name": "Americas",
   "report_slug": "usa-latest",
-  "summary": "United States has no observed forward label outcome yet for the latest country-week snapshot.",
+  "summary": "United States carries an open-data 30-day conflict-onset estimate of 10.6% as of 2026-12-25, driven by live WTI pressure (2.81/10) and GDELT conflict activity.",
   "chronology": [
-    "Week of 2026-03-23: 0 ACLED events in the trailing 7 days.",
-    "Trailing 28-day ACLED events: 0.",
-    "GDELT event count in the trailing 7 days: 16."
+    "Snapshot 2026-12-25: live WTI reading 2.81 (STABLE).",
+    "GDELT 2.0 live batch: 16 conflict-coded events observed.",
+    "Latest attributed headline: Federal judge temporarily blocks Trump administration\u2019s effort to deport Somali refugees \u2013 as it happened - The Guardian"
   ],
   "top_drivers": [
-    "ACLED events (28d): 0",
-    "GDELT events (7d): 16",
-    "Food price index: 104.7"
+    "WTI live threat pressure: 2.81/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 16 material conflict events / 125 total",
+    "World Bank CPI inflation: 2.9%",
+    "World Bank GDP growth: 2.2%"
   ],
   "forecast": {
-    "score": 0.0004,
-    "delta": 0.0,
-    "rank": 12,
-    "forecast_as_of": "2026-03-23",
+    "score": 0.1056,
+    "delta": 0.1052,
+    "rank": 14,
+    "forecast_as_of": "2026-12-25",
     "freshness_tier": "fresh",
-    "model_name": "logit",
-    "model_version": "country_week_onset_logit_30d",
+    "model_name": "open_logit",
+    "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "2cbc01e95e0c471ced22f6e1d9fc324a4fb36bdd4109a40c931db3835dbabc49"
+  "source_snapshot_hash": "d42669f08633c51e5b3e0a44a2b49b562893f7df989490a13ac5b48d718b25a1"
 }

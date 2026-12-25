@@ -1,92 +1,46 @@
 {
-  "schema_version": "1.0.0",
-  "snapshot_id": "site_snapshot-2026-03-29",
-  "published_at": "2026-03-29T00:34:18.086724Z",
-  "fresh_until": "2026-04-08T00:34:18.086724Z",
-  "stale_after": "2026-04-19T00:34:18.086724Z",
+  "schema_version": "1.1.0",
+  "snapshot_id": "site_snapshot-2026-12-25",
+  "published_at": "2026-12-25T04:02:45.114327Z",
+  "fresh_until": "2027-01-04T04:02:45.114327Z",
+  "stale_after": "2027-01-15T04:02:45.114327Z",
   "baseline_used": false,
-  "forecast_as_of": "2026-03-23",
-  "generated_at": "2026-03-29T00:34:18.086724Z",
-  "coverage_count": 30,
-  "top_country_iso3": "AUS",
-  "top_country_name": "Australia",
+  "forecast_as_of": "2026-12-25",
+  "generated_at": "2026-12-25T04:02:45.114327Z",
+  "coverage_count": 60,
+  "top_country_iso3": "IRN",
+  "top_country_name": "Iran",
   "predicted_conflict": {
-    "label": "Australia",
+    "label": "Iran",
     "countries": [
       {
-        "iso3": "AUS",
-        "country_name": "Australia"
+        "iso3": "IRN",
+        "country_name": "Iran"
       }
     ],
-    "summary": "Australia has no observed forward label outcome yet for the latest country-week snapshot.",
-    "report_slug": "aus-latest",
-    "reason_source": "report_inputs",
+    "summary": "Iran leads the 60-nation 30-day open-data onset watch at 65.4% as of 2026-12-25 (GDELT 2.0 + World Bank WDI + live WTI).",
+    "report_slug": "irn-latest",
+    "reason_source": "open_live_feeds",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
   "primary_target": "onset",
-  "alert_type": "No Clear Leader",
-  "model_status": "monitoring_only",
-  "no_clear_leader": true,
+  "alert_type": "Elevated Onset Watch",
+  "model_status": "open_live_production",
+  "no_clear_leader": false,
+  "source_snapshot_hash": "d42669f08633c51e5b3e0a44a2b49b562893f7df989490a13ac5b48d718b25a1",
   "provenance": {
     "onset": {
       "training": {
-        "run_name": "country_week_onset_logit_30d",
-        "artifact_path": "C:\\Users\\akgul\\Downloads\\codex_prompts_georisk\\georisk\\artifacts\\forecasting\\train\\country_week_onset_logit_30d",
-        "completed_at": "2026-03-29T00:42:25.579899Z",
-        "model_name": "logit"
+        "run_name": "open_gdelt_wdi_logit_30d_v2",
+        "artifact_path": "scripts/refresh_open_snapshot.py",
+        "completed_at": "2026-12-25T04:02:45.114327Z",
+        "model_name": "open_logit"
       },
-      "calibration": {
-        "run_name": "country_week_onset_logit",
-        "artifact_path": "C:\\Users\\akgul\\Downloads\\codex_prompts_georisk\\georisk\\artifacts\\forecasting\\calibration\\country_week_onset_logit",
-        "completed_at": "2026-03-29T00:42:29.268499Z",
-        "model_name": "logit"
-      },
-      "backtest": {
-        "run_name": "country_week_onset_logit",
-        "artifact_path": "C:\\Users\\akgul\\Downloads\\codex_prompts_georisk\\georisk\\artifacts\\backtesting\\run\\country_week_onset_logit",
-        "completed_at": "2026-03-29T00:43:19.346184Z",
-        "model_name": "logit"
-      }
-    },
-    "escalation": {
-      "training": {
-        "run_name": "country_week_logit_30d",
-        "artifact_path": "artifacts\\forecasting\\train\\country_week_logit_30d",
-        "completed_at": "2026-03-29T00:42:42.984907Z",
-        "model_name": "logit"
-      },
-      "calibration": {
-        "run_name": "country_week_logit",
-        "artifact_path": "artifacts\\forecasting\\calibration\\country_week_logit",
-        "completed_at": "2026-03-29T00:42:46.566501Z",
-        "model_name": "logit"
-      },
-      "backtest": {
-        "run_name": "country_week_logit",
-        "artifact_path": "artifacts\\backtesting\\run\\country_week_logit",
-        "completed_at": "2026-03-29T00:43:45.933113Z",
-        "model_name": "logit"
-      }
-    },
-    "structural": {
-      "training": {
-        "run_name": "country_week_onset_structural_90d",
-        "artifact_path": "artifacts\\forecasting\\train\\country_week_onset_structural_90d",
-        "completed_at": "2026-03-29T00:41:38.494670Z",
-        "model_name": "logit"
-      },
-      "calibration": {
-        "run_name": "country_week_onset_structural_90d",
-        "artifact_path": "artifacts\\forecasting\\calibration\\country_week_onset_structural_90d",
-        "completed_at": "2026-03-29T00:41:42.094538Z",
-        "model_name": "logit"
-      },
-      "backtest": {
-        "run_name": "country_week_onset_structural_90d",
-        "artifact_path": "artifacts\\backtesting\\run\\country_week_onset_structural_90d",
-        "completed_at": "2026-03-29T00:42:16.600417Z",
-        "model_name": "logit"
+      "sources": {
+        "gdelt_export": "http://data.gdeltproject.org/gdeltv2/20261225040000.export.CSV.zip",
+        "world_bank_wdi": "https://api.worldbank.org/v2",
+        "sdcofa_wti": "https://raw.githubusercontent.com/SDCofA/world-threat-index/main/wti_data.json"
       }
     }
   }

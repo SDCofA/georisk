@@ -1,0 +1,40 @@
+name: Open Data Snapshot Refresh
+
+on:
+  schedule:
+    - cron: "45 4 * * *" # Daily 04:45 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: georisk-open-snapshot
+  cancel-in-progress: false
+
+jobs:
+  refresh-open-snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run live open-source 60-nation GeoRisk refresh
+        run: python scripts/refresh_open_snapshot.py
+
+      - name: Commit and push refreshed snapshot
+        run: |
+          set -euo pipefail
+          git config user.name "georisk-bot"
+          git config user.email "georisk-bot@users.noreply.github.com"
+          git add artifacts/website_publishing/site_snapshot/latest
+          if git diff --cached --quiet; then
+            echo "No snapshot changes."
+            exit 0
+          fi
+          git commit -m "data: refresh open 60-nation GeoRisk snapshot ($(date -u +%Y-%m-%d))"
+          git push origin HEAD:main

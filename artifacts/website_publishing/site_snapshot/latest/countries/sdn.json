@@ -3,27 +3,27 @@
   "country_name": "Sudan",
   "region_name": "Africa",
   "report_slug": "sdn-latest",
-  "summary": "Sudan has no observed forward label outcome yet for the latest country-week snapshot.",
+  "summary": "Sudan carries an open-data 30-day conflict-onset estimate of 22.1% as of 2026-12-25, driven by live WTI pressure (6.08/10) and GDELT conflict activity.",
   "chronology": [
-    "Week of 2026-03-23: 0 ACLED events in the trailing 7 days.",
-    "Trailing 28-day ACLED events: 0.",
-    "GDELT event count in the trailing 7 days: 0."
+    "Snapshot 2026-12-25: live WTI reading 6.08 (ELEVATED).",
+    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
+    "Latest attributed headline: Today's top news: Haiti, Occupied Palestinian Territory, Sudan, Ukraine, Afghanistan, Fiji - OCHA"
   ],
   "top_drivers": [
-    "ACLED events (28d): 0",
-    "GDELT events (7d): 0",
-    "Food price index: 104.7"
+    "WTI live threat pressure: 6.08/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
+    "World Bank GDP growth: 3.1%"
   ],
   "forecast": {
-    "score": 0.0,
-    "delta": 0.0,
-    "rank": 28,
-    "forecast_as_of": "2026-03-23",
+    "score": 0.221,
+    "delta": 0.221,
+    "rank": 6,
+    "forecast_as_of": "2026-12-25",
     "freshness_tier": "fresh",
-    "model_name": "logit",
-    "model_version": "country_week_onset_logit_30d",
+    "model_name": "open_logit",
+    "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "6bfdcd3459bf766aafb3b39bde3aa510bf5c1a342c9332295e1c148860c9fbeb"
+  "source_snapshot_hash": "d42669f08633c51e5b3e0a44a2b49b562893f7df989490a13ac5b48d718b25a1"
 }

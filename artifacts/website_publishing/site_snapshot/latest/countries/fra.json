@@ -1,29 +1,30 @@
 {
   "iso3": "FRA",
   "country_name": "France",
-  "region_name": null,
+  "region_name": "Europe",
   "report_slug": "fra-latest",
-  "summary": "France has no observed forward label outcome yet for the latest country-week snapshot.",
+  "summary": "France carries an open-data 30-day conflict-onset estimate of 8.9% as of 2026-12-25, driven by live WTI pressure (4.25/10) and GDELT conflict activity.",
   "chronology": [
-    "Week of 2026-03-23: 0 ACLED events in the trailing 7 days.",
-    "Trailing 28-day ACLED events: 0.",
-    "GDELT event count in the trailing 7 days: 2."
+    "Snapshot 2026-12-25: live WTI reading 4.25 (ELEVATED).",
+    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
+    "Latest attributed headline: J\u00e9r\u00f4me Bonnafont, Permanent Representative of France to the United Nations \u2014 Statement at the UN Security Council on the Situation in the Middle East, Including the Palestinian Question - The America Times"
   ],
   "top_drivers": [
-    "ACLED events (28d): 0",
-    "GDELT events (7d): 2",
-    "Food price index: 104.7"
+    "WTI live threat pressure: 4.25/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 3 total",
+    "World Bank CPI inflation: 0.9%",
+    "World Bank GDP growth: 0.8%"
   ],
   "forecast": {
-    "score": 0.0004,
-    "delta": 0.0,
-    "rank": 4,
-    "forecast_as_of": "2026-03-23",
+    "score": 0.0894,
+    "delta": 0.089,
+    "rank": 17,
+    "forecast_as_of": "2026-12-25",
     "freshness_tier": "fresh",
-    "model_name": "logit",
-    "model_version": "country_week_onset_logit_30d",
+    "model_name": "open_logit",
+    "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "0bee4d38355714f995d32e5b3441c4196b39a69a313e24fa3f4002558534abe1"
+  "source_snapshot_hash": "d42669f08633c51e5b3e0a44a2b49b562893f7df989490a13ac5b48d718b25a1"
 }

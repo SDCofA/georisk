@@ -1,29 +1,30 @@
 {
   "iso3": "EGY",
   "country_name": "Egypt",
-  "region_name": "Africa",
+  "region_name": "Middle East",
   "report_slug": "egy-latest",
-  "summary": "Egypt, Arab Rep. has no observed forward label outcome yet for the latest country-week snapshot.",
+  "summary": "Egypt carries an open-data 30-day conflict-onset estimate of 10.3% as of 2026-12-25, driven by live WTI pressure (3.67/10) and GDELT conflict activity.",
   "chronology": [
-    "Week of 2026-03-23: 0 ACLED events in the trailing 7 days.",
-    "Trailing 28-day ACLED events: 0.",
-    "GDELT event count in the trailing 7 days: 0."
+    "Snapshot 2026-12-25: live WTI reading 3.67 (STABLE).",
+    "GDELT 2.0 live batch: 1 conflict-coded events observed.",
+    "Latest attributed headline: Israel sets up first 'security' settlement near Egypt border - The New Arab"
   ],
   "top_drivers": [
-    "ACLED events (28d): 0",
-    "GDELT events (7d): 0",
-    "Food price index: 104.7"
+    "WTI live threat pressure: 3.67/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 1 material conflict events / 4 total",
+    "World Bank CPI inflation: 14.1%",
+    "World Bank GDP growth: 4.4%"
   ],
   "forecast": {
-    "score": 0.0,
-    "delta": 0.0,
-    "rank": 25,
-    "forecast_as_of": "2026-03-23",
+    "score": 0.1029,
+    "delta": 0.1029,
+    "rank": 15,
+    "forecast_as_of": "2026-12-25",
     "freshness_tier": "fresh",
-    "model_name": "logit",
-    "model_version": "country_week_onset_logit_30d",
+    "model_name": "open_logit",
+    "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "2df773a8ec19fc42381c5a37aaf35d3f6d735a4ae2ddb3248cb7193bd8945547"
+  "source_snapshot_hash": "d42669f08633c51e5b3e0a44a2b49b562893f7df989490a13ac5b48d718b25a1"
 }
