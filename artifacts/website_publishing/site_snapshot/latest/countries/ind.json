@@ -3,22 +3,22 @@
   "country_name": "India",
   "region_name": "Asia",
   "report_slug": "ind-latest",
-  "summary": "India carries an open-data 30-day conflict-onset estimate of 3.4% as of 2026-12-25, driven by live WTI pressure (1.00/10) and GDELT conflict activity.",
+  "summary": "India carries an open-data 30-day conflict-onset estimate of 2.5% as of 2026-12-25, driven by live WTI pressure (1.95/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-25: live WTI reading 1.00 (STABLE).",
-    "GDELT 2.0 live batch: 10 conflict-coded events observed.",
-    "Latest attributed headline: Why Sheikh Hasina's vow to return is dividing Bangladesh - BBC"
+    "Snapshot 2026-12-25: live WTI reading 1.95 (STABLE).",
+    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
+    "Latest attributed headline: NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News - NDTV"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 1.00/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 10 material conflict events / 25 total",
+    "WTI live threat pressure: 1.95/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 2.4%",
     "World Bank GDP growth: 7.8%"
   ],
   "forecast": {
-    "score": 0.0341,
-    "delta": 0.0,
-    "rank": 39,
+    "score": 0.0252,
+    "delta": -0.0089,
+    "rank": 42,
     "forecast_as_of": "2026-12-25",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
@@ -26,5 +26,5 @@
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "728764b3cc8d385fb6d56692347d428cbb2534186a7ce43d5fd685153be02e14"
+  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a"
 }

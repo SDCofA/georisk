@@ -3,20 +3,20 @@
   "country_name": "Taiwan",
   "region_name": "Asia",
   "report_slug": "twn-latest",
-  "summary": "Taiwan carries an open-data 30-day conflict-onset estimate of 3.5% as of 2026-12-25, driven by live WTI pressure (2.08/10) and GDELT conflict activity.",
+  "summary": "Taiwan carries an open-data 30-day conflict-onset estimate of 2.7% as of 2026-12-25, driven by live WTI pressure (2.08/10) and GDELT conflict activity.",
   "chronology": [
     "Snapshot 2026-12-25: live WTI reading 2.08 (STABLE).",
-    "GDELT 2.0 live batch: 1 conflict-coded events observed.",
-    "Latest attributed headline: China-Taiwan cross-strait economic cooperation maintains strong momentum - Asia News Network"
+    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
+    "Latest attributed headline: Housing market likely to remain subdued in 2027 - Taipei Times"
   ],
   "top_drivers": [
     "WTI live threat pressure: 2.08/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 1 material conflict events / 2 total"
+    "GDELT conflict-coded pulse: 0 material conflict events / 0 total"
   ],
   "forecast": {
-    "score": 0.0346,
-    "delta": 0.0,
-    "rank": 38,
+    "score": 0.0271,
+    "delta": -0.0075,
+    "rank": 39,
     "forecast_as_of": "2026-12-25",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
@@ -24,5 +24,5 @@
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "728764b3cc8d385fb6d56692347d428cbb2534186a7ce43d5fd685153be02e14"
+  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a"
 }

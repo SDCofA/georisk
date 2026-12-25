@@ -3,22 +3,22 @@
   "country_name": "Spain",
   "region_name": "Europe",
   "report_slug": "esp-latest",
-  "summary": "Spain carries an open-data 30-day conflict-onset estimate of 3.2% as of 2026-12-25, driven by live WTI pressure (1.95/10) and GDELT conflict activity.",
+  "summary": "Spain carries an open-data 30-day conflict-onset estimate of 2.5% as of 2026-12-25, driven by live WTI pressure (1.95/10) and GDELT conflict activity.",
   "chronology": [
     "Snapshot 2026-12-25: live WTI reading 1.95 (STABLE).",
-    "GDELT 2.0 live batch: 1 conflict-coded events observed.",
+    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
     "Latest attributed headline: PP and Vox left government terms open during transition talks - RUSSPAIN.com"
   ],
   "top_drivers": [
     "WTI live threat pressure: 1.95/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 1 material conflict events / 1 total",
+    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 2.7%",
     "World Bank GDP growth: 2.6%"
   ],
   "forecast": {
-    "score": 0.0321,
-    "delta": 0.0,
-    "rank": 40,
+    "score": 0.0252,
+    "delta": -0.0069,
+    "rank": 45,
     "forecast_as_of": "2026-12-25",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
@@ -26,5 +26,5 @@
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "728764b3cc8d385fb6d56692347d428cbb2534186a7ce43d5fd685153be02e14"
+  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a"
 }

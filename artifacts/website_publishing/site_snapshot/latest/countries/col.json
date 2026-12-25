@@ -3,22 +3,22 @@
   "country_name": "Colombia",
   "region_name": "Americas",
   "report_slug": "col-latest",
-  "summary": "Colombia carries an open-data 30-day conflict-onset estimate of 4.3% as of 2026-12-25, driven by live WTI pressure (2.92/10) and GDELT conflict activity.",
+  "summary": "Colombia carries an open-data 30-day conflict-onset estimate of 3.0% as of 2026-12-25, driven by live WTI pressure (2.24/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-25: live WTI reading 2.92 (STABLE).",
+    "Snapshot 2026-12-25: live WTI reading 2.24 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Ukraine offers drone defense expertise and technology to Colombia - UkrMedia News"
+    "Latest attributed headline: Foreign Investment in Colombia: What to Expect in 2027 - ColombiaOne.com"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 2.92/10 (15 recent signals)",
+    "WTI live threat pressure: 2.24/10 (13 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 5.1%",
     "World Bank GDP growth: 2.6%"
   ],
   "forecast": {
-    "score": 0.0434,
-    "delta": 0.0,
-    "rank": 34,
+    "score": 0.0297,
+    "delta": -0.0137,
+    "rank": 35,
     "forecast_as_of": "2026-12-25",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
@@ -26,5 +26,5 @@
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "728764b3cc8d385fb6d56692347d428cbb2534186a7ce43d5fd685153be02e14"
+  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a"
 }

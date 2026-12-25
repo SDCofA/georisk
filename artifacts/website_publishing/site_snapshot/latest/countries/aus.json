@@ -3,22 +3,22 @@
   "country_name": "Australia",
   "region_name": "Oceania",
   "report_slug": "aus-latest",
-  "summary": "Australia carries an open-data 30-day conflict-onset estimate of 30.4% as of 2026-12-25, driven by live WTI pressure (6.82/10) and GDELT conflict activity.",
+  "summary": "Australia carries an open-data 30-day conflict-onset estimate of 1.5% as of 2026-12-25, driven by live WTI pressure (1.00/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-25: live WTI reading 6.82 (ELEVATED).",
+    "Snapshot 2026-12-25: live WTI reading 1.00 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Australian MPs to get duress alarms, increased security after Helen Haines attack - BBC"
+    "Latest attributed headline: Christmas Day national weather forecast: NSW pummelled by wild weather, Perth swelters - ABC News & Headlines \u2013 Australian Broadcasting Corporation"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 6.82/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 0 material conflict events / 17 total",
+    "WTI live threat pressure: 1.00/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 2.9%",
     "World Bank GDP growth: 1.6%"
   ],
   "forecast": {
-    "score": 0.3036,
-    "delta": 0.0,
-    "rank": 3,
+    "score": 0.0147,
+    "delta": -0.2889,
+    "rank": 54,
     "forecast_as_of": "2026-12-25",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
@@ -26,5 +26,5 @@
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "728764b3cc8d385fb6d56692347d428cbb2534186a7ce43d5fd685153be02e14"
+  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a"
 }

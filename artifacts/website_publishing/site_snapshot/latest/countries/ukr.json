@@ -3,22 +3,22 @@
   "country_name": "Ukraine",
   "region_name": "Europe",
   "report_slug": "ukr-latest",
-  "summary": "Ukraine carries an open-data 30-day conflict-onset estimate of 33.7% as of 2026-12-25, driven by live WTI pressure (6.33/10) and GDELT conflict activity.",
+  "summary": "Ukraine carries an open-data 30-day conflict-onset estimate of 18.2% as of 2026-12-25, driven by live WTI pressure (5.33/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-25: live WTI reading 6.33 (ELEVATED).",
-    "GDELT 2.0 live batch: 1 conflict-coded events observed.",
-    "Latest attributed headline: Ukrainian debt \u2018unsustainable,\u2019 IMF warns, ahead of holiday ceasefire with Russia - CNBC"
+    "Snapshot 2026-12-25: live WTI reading 5.33 (ELEVATED).",
+    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
+    "Latest attributed headline: EA-War and Politics 24 VideoCast: Summarizing 2026 \u2014 \u201cUkraine Still Stands\u201d - EA WorldView"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 6.33/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 1 material conflict events / 16 total",
+    "WTI live threat pressure: 5.33/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 12.7%",
     "World Bank GDP growth: 1.8%"
   ],
   "forecast": {
-    "score": 0.3372,
-    "delta": 0.0,
-    "rank": 2,
+    "score": 0.1816,
+    "delta": -0.1556,
+    "rank": 8,
     "forecast_as_of": "2026-12-25",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
@@ -26,5 +26,5 @@
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "728764b3cc8d385fb6d56692347d428cbb2534186a7ce43d5fd685153be02e14"
+  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a"
 }

@@ -7,7 +7,7 @@
   "chronology": [
     "Snapshot 2026-12-25: live WTI reading 2.08 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: T\u00fcrkiye thwarted foreign-backed \u2018designs\u2019 in politics: Erdo\u011fan | Daily Sabah - Daily Sabah"
+    "Latest attributed headline: T\u00fcrkiye, Uzbekistan adopt new action plan to boost trade ties | Daily Sabah - Daily Sabah"
   ],
   "top_drivers": [
     "WTI live threat pressure: 2.08/10 (15 recent signals)",
@@ -18,7 +18,7 @@
   "forecast": {
     "score": 0.0756,
     "delta": 0.0,
-    "rank": 23,
+    "rank": 19,
     "forecast_as_of": "2026-12-25",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
@@ -26,5 +26,5 @@
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "728764b3cc8d385fb6d56692347d428cbb2534186a7ce43d5fd685153be02e14"
+  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a"
 }

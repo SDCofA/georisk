@@ -3,22 +3,22 @@
   "country_name": "Russia",
   "region_name": "Europe",
   "report_slug": "rus-latest",
-  "summary": "Russia carries an open-data 30-day conflict-onset estimate of 18.7% as of 2026-12-25, driven by live WTI pressure (4.56/10) and GDELT conflict activity.",
+  "summary": "Russia carries an open-data 30-day conflict-onset estimate of 10.1% as of 2026-12-25, driven by live WTI pressure (4.43/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-25: live WTI reading 4.56 (ELEVATED).",
-    "GDELT 2.0 live batch: 5 conflict-coded events observed.",
-    "Latest attributed headline: Armenia to appeal to EAEU Court over Russian trade restrictions - OC Media"
+    "Snapshot 2026-12-25: live WTI reading 4.43 (ELEVATED).",
+    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
+    "Latest attributed headline: Even if Putin Ends the War in Ukraine, Russia\u2019s Economy Could Suffer for Decades - GV Wire"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 4.56/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 5 material conflict events / 26 total",
+    "WTI live threat pressure: 4.43/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 8.7%",
     "World Bank GDP growth: 1.0%"
   ],
   "forecast": {
-    "score": 0.1873,
-    "delta": 0.0,
-    "rank": 9,
+    "score": 0.1009,
+    "delta": -0.0864,
+    "rank": 13,
     "forecast_as_of": "2026-12-25",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
@@ -26,5 +26,5 @@
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "728764b3cc8d385fb6d56692347d428cbb2534186a7ce43d5fd685153be02e14"
+  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a"
 }

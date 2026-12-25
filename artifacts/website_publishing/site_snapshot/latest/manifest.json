@@ -1,25 +1,25 @@
 {
   "schema_version": "1.1.0",
   "snapshot_id": "site_snapshot-2026-12-25",
-  "published_at": "2026-12-25T04:03:09.479382Z",
-  "fresh_until": "2027-01-04T04:03:09.479382Z",
-  "stale_after": "2027-01-15T04:03:09.479382Z",
+  "published_at": "2026-12-25T11:49:54.580716Z",
+  "fresh_until": "2027-01-04T11:49:54.580716Z",
+  "stale_after": "2027-01-15T11:49:54.580716Z",
   "baseline_used": false,
   "forecast_as_of": "2026-12-25",
-  "generated_at": "2026-12-25T04:03:09.479382Z",
+  "generated_at": "2026-12-25T11:49:54.580716Z",
   "coverage_count": 60,
-  "top_country_iso3": "IRN",
-  "top_country_name": "Iran",
+  "top_country_iso3": "AFG",
+  "top_country_name": "Afghanistan",
   "predicted_conflict": {
-    "label": "Iran",
+    "label": "Afghanistan",
     "countries": [
       {
-        "iso3": "IRN",
-        "country_name": "Iran"
+        "iso3": "AFG",
+        "country_name": "Afghanistan"
       }
     ],
-    "summary": "Iran leads the 60-nation 30-day open-data onset watch at 65.4% as of 2026-12-25 (GDELT 2.0 + World Bank WDI + live WTI).",
-    "report_slug": "irn-latest",
+    "summary": "Afghanistan leads the 60-nation 30-day open-data onset watch at 44.9% as of 2026-12-25 (GDELT 2.0 + World Bank WDI + live WTI).",
+    "report_slug": "afg-latest",
     "reason_source": "open_live_feeds",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
@@ -28,17 +28,17 @@
   "alert_type": "Elevated Onset Watch",
   "model_status": "open_live_production",
   "no_clear_leader": false,
-  "source_snapshot_hash": "728764b3cc8d385fb6d56692347d428cbb2534186a7ce43d5fd685153be02e14",
+  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a",
   "provenance": {
     "onset": {
       "training": {
         "run_name": "open_gdelt_wdi_logit_30d_v2",
         "artifact_path": "scripts/refresh_open_snapshot.py",
-        "completed_at": "2026-12-25T04:03:09.479382Z",
+        "completed_at": "2026-12-25T11:49:54.580716Z",
         "model_name": "open_logit"
       },
       "sources": {
-        "gdelt_export": "http://data.gdeltproject.org/gdeltv2/20261225040000.export.CSV.zip",
+        "gdelt_export": "http://data.gdeltproject.org/gdeltv2/20261225120000.export.CSV.zip",
         "world_bank_wdi": "https://api.worldbank.org/v2",
         "sdcofa_wti": "https://raw.githubusercontent.com/SDCofA/world-threat-index/main/wti_data.json"
       }

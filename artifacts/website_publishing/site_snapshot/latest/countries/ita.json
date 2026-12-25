@@ -3,22 +3,22 @@
   "country_name": "Italy",
   "region_name": "Europe",
   "report_slug": "ita-latest",
-  "summary": "Italy carries an open-data 30-day conflict-onset estimate of 2.5% as of 2026-12-25, driven by live WTI pressure (1.95/10) and GDELT conflict activity.",
+  "summary": "Italy carries an open-data 30-day conflict-onset estimate of 3.6% as of 2026-12-25, driven by live WTI pressure (2.57/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-25: live WTI reading 1.95 (STABLE).",
+    "Snapshot 2026-12-25: live WTI reading 2.57 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: From Machinery to Missiles: Italy\u2019s Gulf Entanglement - ORF Middle East"
+    "Latest attributed headline: Italy denies report it will send 12 Eurofighter jets to Ukraine - IntelliNews"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 1.95/10 (15 recent signals)",
+    "WTI live threat pressure: 2.57/10 (15 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 1.5%",
     "World Bank GDP growth: 0.6%"
   ],
   "forecast": {
-    "score": 0.0252,
-    "delta": 0.0,
-    "rank": 45,
+    "score": 0.0357,
+    "delta": 0.0105,
+    "rank": 32,
     "forecast_as_of": "2026-12-25",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
@@ -26,5 +26,5 @@
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "728764b3cc8d385fb6d56692347d428cbb2534186a7ce43d5fd685153be02e14"
+  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a"
 }

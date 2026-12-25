@@ -3,20 +3,20 @@
   "country_name": "Syria",
   "region_name": "Middle East",
   "report_slug": "syr-latest",
-  "summary": "Syria carries an open-data 30-day conflict-onset estimate of 1.5% as of 2026-12-25, driven by live WTI pressure (1.00/10) and GDELT conflict activity.",
+  "summary": "Syria carries an open-data 30-day conflict-onset estimate of 2.7% as of 2026-12-25, driven by live WTI pressure (2.08/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-25: live WTI reading 1.00 (STABLE).",
+    "Snapshot 2026-12-25: live WTI reading 2.08 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: US Lawmakers Urge Support for Investment in Syria - Enab Baladi - Enab Baladi"
+    "Latest attributed headline: Trump Backs Israeli Military Action Against Hamas, Expects Land Return to Syria - Politics Today"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 1.00/10 (15 recent signals)",
+    "WTI live threat pressure: 2.08/10 (15 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total"
   ],
   "forecast": {
-    "score": 0.0147,
-    "delta": 0.0,
-    "rank": 60,
+    "score": 0.0271,
+    "delta": 0.0124,
+    "rank": 38,
     "forecast_as_of": "2026-12-25",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
@@ -24,5 +24,5 @@
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "728764b3cc8d385fb6d56692347d428cbb2534186a7ce43d5fd685153be02e14"
+  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a"
 }

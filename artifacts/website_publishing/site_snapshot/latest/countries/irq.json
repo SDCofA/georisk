@@ -3,22 +3,22 @@
   "country_name": "Iraq",
   "region_name": "Middle East",
   "report_slug": "irq-latest",
-  "summary": "Iraq carries an open-data 30-day conflict-onset estimate of 24.3% as of 2026-12-25, driven by live WTI pressure (5.55/10) and GDELT conflict activity.",
+  "summary": "Iraq carries an open-data 30-day conflict-onset estimate of 19.1% as of 2026-12-25, driven by live WTI pressure (5.02/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-25: live WTI reading 5.55 (ELEVATED).",
+    "Snapshot 2026-12-25: live WTI reading 5.02 (ELEVATED).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Iran Update, December 23, 2026 - Critical Threats"
+    "Latest attributed headline: Iran Urges UN to Condemn US Drone Strike in Iraq - Tasnim"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 5.55/10 (15 recent signals)",
+    "WTI live threat pressure: 5.02/10 (15 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 0.3%",
     "World Bank GDP growth: -2.2%"
   ],
   "forecast": {
-    "score": 0.2431,
-    "delta": 0.0,
-    "rank": 5,
+    "score": 0.191,
+    "delta": -0.0521,
+    "rank": 7,
     "forecast_as_of": "2026-12-25",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
@@ -26,5 +26,5 @@
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "728764b3cc8d385fb6d56692347d428cbb2534186a7ce43d5fd685153be02e14"
+  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a"
 }

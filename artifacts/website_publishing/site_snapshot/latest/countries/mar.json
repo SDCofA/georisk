@@ -3,22 +3,22 @@
   "country_name": "Morocco",
   "region_name": "Africa",
   "report_slug": "mar-latest",
-  "summary": "Morocco carries an open-data 30-day conflict-onset estimate of 1.5% as of 2026-12-25, driven by live WTI pressure (1.00/10) and GDELT conflict activity.",
+  "summary": "Morocco carries an open-data 30-day conflict-onset estimate of 2.2% as of 2026-12-25, driven by live WTI pressure (1.69/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-25: live WTI reading 1.00 (STABLE).",
+    "Snapshot 2026-12-25: live WTI reading 1.69 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Morocco\u2013Spain, The Strategic Interdependence of the Two Countries\u2019 National Security - Atalayar"
+    "Latest attributed headline: The New Composition of the Cortes Generales: What Does the Future Hold for Parliamentary Cooperation Between Spain and Morocco? - Atalayar"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 1.00/10 (15 recent signals)",
+    "WTI live threat pressure: 1.69/10 (15 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 0.7%",
     "World Bank GDP growth: 4.9%"
   ],
   "forecast": {
-    "score": 0.0147,
-    "delta": 0.0,
-    "rank": 58,
+    "score": 0.0218,
+    "delta": 0.0071,
+    "rank": 49,
     "forecast_as_of": "2026-12-25",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
@@ -26,5 +26,5 @@
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "728764b3cc8d385fb6d56692347d428cbb2534186a7ce43d5fd685153be02e14"
+  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a"
 }

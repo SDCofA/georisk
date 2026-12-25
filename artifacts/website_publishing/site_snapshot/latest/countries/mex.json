@@ -3,22 +3,22 @@
   "country_name": "Mexico",
   "region_name": "Americas",
   "report_slug": "mex-latest",
-  "summary": "Mexico carries an open-data 30-day conflict-onset estimate of 8.0% as of 2026-12-25, driven by live WTI pressure (3.03/10) and GDELT conflict activity.",
+  "summary": "Mexico carries an open-data 30-day conflict-onset estimate of 1.5% as of 2026-12-25, driven by live WTI pressure (1.00/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-25: live WTI reading 3.03 (STABLE).",
-    "GDELT 2.0 live batch: 4 conflict-coded events observed.",
+    "Snapshot 2026-12-25: live WTI reading 1.00 (STABLE).",
+    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
     "Latest attributed headline: Mexico\u2019s Place in Latin America\u2019s Economy: Per-Capita GDP and New Growth Signals - International Business Times"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 3.03/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 4 material conflict events / 4 total",
+    "WTI live threat pressure: 1.00/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 3.8%",
     "World Bank GDP growth: 0.5%"
   ],
   "forecast": {
-    "score": 0.0795,
-    "delta": 0.0,
-    "rank": 22,
+    "score": 0.0147,
+    "delta": -0.0648,
+    "rank": 58,
     "forecast_as_of": "2026-12-25",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
@@ -26,5 +26,5 @@
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "728764b3cc8d385fb6d56692347d428cbb2534186a7ce43d5fd685153be02e14"
+  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a"
 }

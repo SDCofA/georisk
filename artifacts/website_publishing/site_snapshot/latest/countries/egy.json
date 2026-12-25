@@ -3,22 +3,22 @@
   "country_name": "Egypt",
   "region_name": "Middle East",
   "report_slug": "egy-latest",
-  "summary": "Egypt carries an open-data 30-day conflict-onset estimate of 10.3% as of 2026-12-25, driven by live WTI pressure (3.67/10) and GDELT conflict activity.",
+  "summary": "Egypt carries an open-data 30-day conflict-onset estimate of 3.4% as of 2026-12-25, driven by live WTI pressure (2.08/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-25: live WTI reading 3.67 (STABLE).",
-    "GDELT 2.0 live batch: 1 conflict-coded events observed.",
-    "Latest attributed headline: Israel sets up first 'security' settlement near Egypt border - The New Arab"
+    "Snapshot 2026-12-25: live WTI reading 2.08 (STABLE).",
+    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
+    "Latest attributed headline: Egypt Finished Its International Monetary Fund Program, but Its Economy Still Leaves Millions Behind - Middle East Forum"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 3.67/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 1 material conflict events / 4 total",
+    "WTI live threat pressure: 2.08/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 14.1%",
     "World Bank GDP growth: 4.4%"
   ],
   "forecast": {
-    "score": 0.1029,
-    "delta": 0.0,
-    "rank": 15,
+    "score": 0.0343,
+    "delta": -0.0686,
+    "rank": 34,
     "forecast_as_of": "2026-12-25",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
@@ -26,5 +26,5 @@
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "728764b3cc8d385fb6d56692347d428cbb2534186a7ce43d5fd685153be02e14"
+  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a"
 }

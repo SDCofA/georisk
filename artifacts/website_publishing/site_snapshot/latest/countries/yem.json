@@ -3,20 +3,20 @@
   "country_name": "Yemen",
   "region_name": "Middle East",
   "report_slug": "yem-latest",
-  "summary": "Yemen carries an open-data 30-day conflict-onset estimate of 5.5% as of 2026-12-25, driven by live WTI pressure (3.36/10) and GDELT conflict activity.",
+  "summary": "Yemen carries an open-data 30-day conflict-onset estimate of 4.6% as of 2026-12-25, driven by live WTI pressure (3.03/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-25: live WTI reading 3.36 (STABLE).",
+    "Snapshot 2026-12-25: live WTI reading 3.03 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Today's top news: Yemen, Occupied Palestinian Territory - OCHA"
+    "Latest attributed headline: Yemen\u2019s children take on the burden of feeding families as war rages - Al Jazeera"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 3.36/10 (15 recent signals)",
+    "WTI live threat pressure: 3.03/10 (15 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total"
   ],
   "forecast": {
-    "score": 0.0553,
-    "delta": 0.0,
-    "rank": 29,
+    "score": 0.0462,
+    "delta": -0.0091,
+    "rank": 28,
     "forecast_as_of": "2026-12-25",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
@@ -24,5 +24,5 @@
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "728764b3cc8d385fb6d56692347d428cbb2534186a7ce43d5fd685153be02e14"
+  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a"
 }

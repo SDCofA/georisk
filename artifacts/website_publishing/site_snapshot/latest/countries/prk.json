@@ -3,20 +3,20 @@
   "country_name": "North Korea",
   "region_name": "Asia",
   "report_slug": "prk-latest",
-  "summary": "North Korea carries an open-data 30-day conflict-onset estimate of 19.1% as of 2026-12-25, driven by live WTI pressure (5.76/10) and GDELT conflict activity.",
+  "summary": "North Korea carries an open-data 30-day conflict-onset estimate of 14.9% as of 2026-12-25, driven by live WTI pressure (5.25/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-25: live WTI reading 5.76 (ELEVATED).",
+    "Snapshot 2026-12-25: live WTI reading 5.25 (ELEVATED).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: North Korea accuses Japan of escalating tensions with \u2018reckless\u2019 military buildup - The Guardian"
+    "Latest attributed headline: Prospects for a U.S.-North Korea Summit Move Further Out of Reach - \ub274\uc2a41"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 5.76/10 (15 recent signals)",
+    "WTI live threat pressure: 5.25/10 (15 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total"
   ],
   "forecast": {
-    "score": 0.1907,
-    "delta": 0.0,
-    "rank": 8,
+    "score": 0.1492,
+    "delta": -0.0415,
+    "rank": 10,
     "forecast_as_of": "2026-12-25",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
@@ -24,5 +24,5 @@
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "728764b3cc8d385fb6d56692347d428cbb2534186a7ce43d5fd685153be02e14"
+  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a"
 }
