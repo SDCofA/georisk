@@ -3,28 +3,28 @@
   "country_name": "United States",
   "region_name": "Americas",
   "report_slug": "usa-latest",
-  "summary": "United States carries an open-data 30-day conflict-onset estimate of 7.1% as of 2026-12-25, driven by live WTI pressure (3.82/10) and GDELT conflict activity.",
+  "summary": "United States carries an open-data 30-day conflict-onset estimate of 5.4% as of 2026-12-26, driven by live WTI pressure (3.31/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-25: live WTI reading 3.82 (STABLE).",
+    "Snapshot 2026-12-26: live WTI reading 3.31 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: The United States, China, and the Race for Strategic Renewal - Hudson Institute"
+    "Latest attributed headline: Germany says it can tie research grants to security rules, warns China uses guest researchers - CASRAI"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 3.82/10 (15 recent signals)",
+    "WTI live threat pressure: 3.31/10 (15 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 2.9%",
     "World Bank GDP growth: 2.2%"
   ],
   "forecast": {
-    "score": 0.0711,
-    "delta": -0.0345,
-    "rank": 21,
-    "forecast_as_of": "2026-12-25",
+    "score": 0.0538,
+    "delta": -0.0173,
+    "rank": 40,
+    "forecast_as_of": "2026-12-26",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a"
+  "source_snapshot_hash": "901e03d62fa68f953a2a10fe8c1b2494d9f7b88fe9f6ae91cd1672f7d93f804f"
 }

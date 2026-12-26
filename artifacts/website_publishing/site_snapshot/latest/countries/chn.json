@@ -3,28 +3,28 @@
   "country_name": "China",
   "region_name": "Asia",
   "report_slug": "chn-latest",
-  "summary": "China carries an open-data 30-day conflict-onset estimate of 10.3% as of 2026-12-25, driven by live WTI pressure (4.52/10) and GDELT conflict activity.",
+  "summary": "China carries an open-data 30-day conflict-onset estimate of 13.6% as of 2026-12-26, driven by live WTI pressure (5.06/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-25: live WTI reading 4.52 (ELEVATED).",
+    "Snapshot 2026-12-26: live WTI reading 5.06 (ELEVATED).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: The United States, China, and the Race for Strategic Renewal - Hudson Institute"
+    "Latest attributed headline: China warns of \"chaos\" if Trump signs chip exports bill - Yahoo"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 4.52/10 (15 recent signals)",
+    "WTI live threat pressure: 5.06/10 (19 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 0.1%",
     "World Bank GDP growth: 5.0%"
   ],
   "forecast": {
-    "score": 0.103,
-    "delta": -0.0203,
-    "rank": 12,
-    "forecast_as_of": "2026-12-25",
+    "score": 0.1357,
+    "delta": 0.0327,
+    "rank": 22,
+    "forecast_as_of": "2026-12-26",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a"
+  "source_snapshot_hash": "901e03d62fa68f953a2a10fe8c1b2494d9f7b88fe9f6ae91cd1672f7d93f804f"
 }

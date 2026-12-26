@@ -3,28 +3,28 @@
   "country_name": "Nigeria",
   "region_name": "Africa",
   "report_slug": "nga-latest",
-  "summary": "Nigeria carries an open-data 30-day conflict-onset estimate of 16.6% as of 2026-12-25, driven by live WTI pressure (4.43/10) and GDELT conflict activity.",
+  "summary": "Nigeria carries an open-data 30-day conflict-onset estimate of 7.2% as of 2026-12-26, driven by live WTI pressure (2.81/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-25: live WTI reading 4.43 (ELEVATED).",
+    "Snapshot 2026-12-26: live WTI reading 2.81 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Nigeria Lassa Fever Situation Report through December 6 - Outbreak News Today"
+    "Latest attributed headline: Musa admits Nigeria needs more equipment to detect, prevent terror attacks - PM News Nigeria"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 4.43/10 (15 recent signals)",
+    "WTI live threat pressure: 2.81/10 (15 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 23.0%",
     "World Bank GDP growth: 4.0%"
   ],
   "forecast": {
-    "score": 0.1657,
-    "delta": 0.1269,
-    "rank": 9,
-    "forecast_as_of": "2026-12-25",
+    "score": 0.072,
+    "delta": -0.0937,
+    "rank": 37,
+    "forecast_as_of": "2026-12-26",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a"
+  "source_snapshot_hash": "901e03d62fa68f953a2a10fe8c1b2494d9f7b88fe9f6ae91cd1672f7d93f804f"
 }

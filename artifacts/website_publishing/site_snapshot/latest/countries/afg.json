@@ -3,28 +3,28 @@
   "country_name": "Afghanistan",
   "region_name": "Asia",
   "report_slug": "afg-latest",
-  "summary": "Afghanistan carries an open-data 30-day conflict-onset estimate of 44.9% as of 2026-12-25, driven by live WTI pressure (7.90/10) and GDELT conflict activity.",
+  "summary": "Afghanistan carries an open-data 30-day conflict-onset estimate of 23.0% as of 2026-12-26, driven by live WTI pressure (6.17/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-25: live WTI reading 7.90 (CRITICAL).",
+    "Snapshot 2026-12-26: live WTI reading 6.17 (ELEVATED).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates - France 24"
+    "Latest attributed headline: 2 armed men killed, 1 arrested in clash with security forces in Parwan - Pajhwok Afghan News"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 7.90/10 (15 recent signals)",
+    "WTI live threat pressure: 6.17/10 (9 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: -6.6%",
     "World Bank GDP growth: 1.9%"
   ],
   "forecast": {
-    "score": 0.4492,
-    "delta": 0.2022,
-    "rank": 1,
-    "forecast_as_of": "2026-12-25",
+    "score": 0.2302,
+    "delta": -0.219,
+    "rank": 13,
+    "forecast_as_of": "2026-12-26",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a"
+  "source_snapshot_hash": "901e03d62fa68f953a2a10fe8c1b2494d9f7b88fe9f6ae91cd1672f7d93f804f"
 }

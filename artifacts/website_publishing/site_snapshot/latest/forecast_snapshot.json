@@ -1,17 +1,17 @@
 {
-  "forecast_as_of": "2026-12-25",
-  "lead_country_iso3": "AFG",
-  "lead_country_name": "Afghanistan",
+  "forecast_as_of": "2026-12-26",
+  "lead_country_iso3": "IRN",
+  "lead_country_name": "Iran",
   "predicted_conflict": {
-    "label": "Afghanistan",
+    "label": "Iran",
     "countries": [
       {
-        "iso3": "AFG",
-        "country_name": "Afghanistan"
+        "iso3": "IRN",
+        "country_name": "Iran"
       }
     ],
-    "summary": "Afghanistan leads the 60-nation 30-day open-data onset watch at 44.9% as of 2026-12-25 (GDELT 2.0 + World Bank WDI + live WTI).",
-    "report_slug": "afg-latest",
+    "summary": "Iran leads the 60-nation 30-day open-data onset watch at 46.8% as of 2026-12-26 (GDELT 2.0 + World Bank WDI + live WTI).",
+    "report_slug": "irn-latest",
     "reason_source": "open_live_feeds",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
@@ -22,44 +22,134 @@
   "coverage_count": 60,
   "countries": [
     {
-      "iso3": "AFG",
-      "country_name": "Afghanistan",
-      "region_name": "Asia",
-      "score": 0.4492,
-      "delta": 0.2022,
-      "forecast_as_of": "2026-12-25",
+      "iso3": "IRN",
+      "country_name": "Iran",
+      "region_name": "Middle East",
+      "score": 0.4676,
+      "delta": 0.2262,
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
       "rank": 1
+    },
+    {
+      "iso3": "YEM",
+      "country_name": "Yemen",
+      "region_name": "Middle East",
+      "score": 0.4477,
+      "delta": 0.4015,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 2
     },
     {
       "iso3": "PAK",
       "country_name": "Pakistan",
       "region_name": "Asia",
-      "score": 0.3223,
-      "delta": 0.2784,
-      "forecast_as_of": "2026-12-25",
+      "score": 0.4221,
+      "delta": 0.0998,
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
-      "rank": 2
+      "rank": 3
+    },
+    {
+      "iso3": "IRQ",
+      "country_name": "Iraq",
+      "region_name": "Middle East",
+      "score": 0.4155,
+      "delta": 0.2245,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 4
     },
     {
       "iso3": "VEN",
       "country_name": "Venezuela",
       "region_name": "Americas",
-      "score": 0.2865,
-      "delta": 0.2018,
-      "forecast_as_of": "2026-12-25",
+      "score": 0.4135,
+      "delta": 0.127,
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
-      "rank": 3
+      "rank": 5
     },
     {
-      "iso3": "IRN",
-      "country_name": "Iran",
-      "region_name": "Middle East",
-      "score": 0.2414,
-      "delta": -0.4124,
-      "forecast_as_of": "2026-12-25",
+      "iso3": "ETH",
+      "country_name": "Ethiopia",
+      "region_name": "Africa",
+      "score": 0.3709,
+      "delta": 0.2296,
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
-      "rank": 4
+      "rank": 6
+    },
+    {
+      "iso3": "MMR",
+      "country_name": "Myanmar",
+      "region_name": "Asia",
+      "score": 0.3659,
+      "delta": 0.2715,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 7
+    },
+    {
+      "iso3": "ARG",
+      "country_name": "Argentina",
+      "region_name": "Americas",
+      "score": 0.3599,
+      "delta": 0.3127,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 8
+    },
+    {
+      "iso3": "LBN",
+      "country_name": "Lebanon",
+      "region_name": "Middle East",
+      "score": 0.3474,
+      "delta": 0.3124,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 9
+    },
+    {
+      "iso3": "ISR",
+      "country_name": "Israel",
+      "region_name": "Middle East",
+      "score": 0.2647,
+      "delta": 0.25,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 10
+    },
+    {
+      "iso3": "HTI",
+      "country_name": "Haiti",
+      "region_name": "Americas",
+      "score": 0.2601,
+      "delta": 0.1614,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 11
+    },
+    {
+      "iso3": "SOM",
+      "country_name": "Somalia",
+      "region_name": "Africa",
+      "score": 0.2449,
+      "delta": 0.2041,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 12
+    },
+    {
+      "iso3": "AFG",
+      "country_name": "Afghanistan",
+      "region_name": "Asia",
+      "score": 0.2302,
+      "delta": -0.219,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 13
     },
     {
       "iso3": "POL",
@@ -67,207 +157,117 @@
       "region_name": "Europe",
       "score": 0.2151,
       "delta": 0.0,
-      "forecast_as_of": "2026-12-25",
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
-      "rank": 5
-    },
-    {
-      "iso3": "SDN",
-      "country_name": "Sudan",
-      "region_name": "Africa",
-      "score": 0.2027,
-      "delta": -0.0183,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 6
-    },
-    {
-      "iso3": "IRQ",
-      "country_name": "Iraq",
-      "region_name": "Middle East",
-      "score": 0.191,
-      "delta": -0.0521,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 7
-    },
-    {
-      "iso3": "UKR",
-      "country_name": "Ukraine",
-      "region_name": "Europe",
-      "score": 0.1816,
-      "delta": -0.1556,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 8
-    },
-    {
-      "iso3": "NGA",
-      "country_name": "Nigeria",
-      "region_name": "Africa",
-      "score": 0.1657,
-      "delta": 0.1269,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 9
-    },
-    {
-      "iso3": "PRK",
-      "country_name": "North Korea",
-      "region_name": "Asia",
-      "score": 0.1492,
-      "delta": -0.0415,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 10
-    },
-    {
-      "iso3": "ETH",
-      "country_name": "Ethiopia",
-      "region_name": "Africa",
-      "score": 0.1413,
-      "delta": -0.0433,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 11
-    },
-    {
-      "iso3": "CHN",
-      "country_name": "China",
-      "region_name": "Asia",
-      "score": 0.103,
-      "delta": -0.0203,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 12
+      "rank": 14
     },
     {
       "iso3": "RUS",
       "country_name": "Russia",
       "region_name": "Europe",
-      "score": 0.1009,
-      "delta": -0.0864,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 13
-    },
-    {
-      "iso3": "HTI",
-      "country_name": "Haiti",
-      "region_name": "Americas",
-      "score": 0.0987,
-      "delta": -0.061,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 14
-    },
-    {
-      "iso3": "MMR",
-      "country_name": "Myanmar",
-      "region_name": "Asia",
-      "score": 0.0944,
-      "delta": 0.0138,
-      "forecast_as_of": "2026-12-25",
+      "score": 0.1998,
+      "delta": 0.0989,
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
       "rank": 15
     },
     {
-      "iso3": "FRA",
-      "country_name": "France",
-      "region_name": "Europe",
-      "score": 0.0937,
-      "delta": 0.0043,
-      "forecast_as_of": "2026-12-25",
+      "iso3": "BRA",
+      "country_name": "Brazil",
+      "region_name": "Americas",
+      "score": 0.1507,
+      "delta": 0.1255,
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
       "rank": 16
     },
     {
-      "iso3": "BFA",
-      "country_name": "Burkina Faso",
+      "iso3": "DZA",
+      "country_name": "Algeria",
       "region_name": "Africa",
-      "score": 0.0894,
-      "delta": 0.0,
-      "forecast_as_of": "2026-12-25",
+      "score": 0.1441,
+      "delta": 0.1294,
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
       "rank": 17
     },
     {
-      "iso3": "MDA",
-      "country_name": "Moldova",
-      "region_name": "Europe",
-      "score": 0.0808,
-      "delta": 0.0,
-      "forecast_as_of": "2026-12-25",
+      "iso3": "SYR",
+      "country_name": "Syria",
+      "region_name": "Middle East",
+      "score": 0.1441,
+      "delta": 0.117,
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
       "rank": 18
     },
     {
-      "iso3": "TUR",
-      "country_name": "T\u00fcrkiye",
-      "region_name": "Europe & Middle East",
-      "score": 0.0756,
-      "delta": 0.0,
-      "forecast_as_of": "2026-12-25",
+      "iso3": "SDN",
+      "country_name": "Sudan",
+      "region_name": "Africa",
+      "score": 0.1385,
+      "delta": -0.0642,
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
       "rank": 19
     },
     {
-      "iso3": "LBY",
-      "country_name": "Libya",
-      "region_name": "Africa",
-      "score": 0.073,
-      "delta": 0.0,
-      "forecast_as_of": "2026-12-25",
+      "iso3": "UKR",
+      "country_name": "Ukraine",
+      "region_name": "Europe",
+      "score": 0.1362,
+      "delta": -0.0454,
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
       "rank": 20
     },
     {
-      "iso3": "USA",
-      "country_name": "United States",
-      "region_name": "Americas",
-      "score": 0.0711,
-      "delta": -0.0345,
-      "forecast_as_of": "2026-12-25",
+      "iso3": "AUS",
+      "country_name": "Australia",
+      "region_name": "Oceania",
+      "score": 0.1357,
+      "delta": 0.121,
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
       "rank": 21
     },
     {
-      "iso3": "CAN",
-      "country_name": "Canada",
-      "region_name": "Americas",
-      "score": 0.0655,
-      "delta": -0.0037,
-      "forecast_as_of": "2026-12-25",
+      "iso3": "CHN",
+      "country_name": "China",
+      "region_name": "Asia",
+      "score": 0.1357,
+      "delta": 0.0327,
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
       "rank": 22
     },
     {
-      "iso3": "KEN",
-      "country_name": "Kenya",
-      "region_name": "Africa",
-      "score": 0.0553,
-      "delta": 0.0,
-      "forecast_as_of": "2026-12-25",
+      "iso3": "SAU",
+      "country_name": "Saudi Arabia",
+      "region_name": "Middle East",
+      "score": 0.1278,
+      "delta": 0.1026,
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
       "rank": 23
     },
     {
-      "iso3": "ECU",
-      "country_name": "Ecuador",
-      "region_name": "Americas",
-      "score": 0.0536,
-      "delta": 0.0,
-      "forecast_as_of": "2026-12-25",
+      "iso3": "PRK",
+      "country_name": "North Korea",
+      "region_name": "Asia",
+      "score": 0.1202,
+      "delta": -0.029,
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
       "rank": 24
     },
     {
-      "iso3": "ARG",
-      "country_name": "Argentina",
-      "region_name": "Americas",
-      "score": 0.0472,
-      "delta": 0.0,
-      "forecast_as_of": "2026-12-25",
+      "iso3": "GBR",
+      "country_name": "United Kingdom",
+      "region_name": "Europe",
+      "score": 0.1074,
+      "delta": 0.0803,
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
       "rank": 25
     },
@@ -275,11 +275,171 @@
       "iso3": "DEU",
       "country_name": "Germany",
       "region_name": "Europe",
-      "score": 0.0462,
-      "delta": 0.0191,
-      "forecast_as_of": "2026-12-25",
+      "score": 0.0952,
+      "delta": 0.049,
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
       "rank": 26
+    },
+    {
+      "iso3": "MEX",
+      "country_name": "Mexico",
+      "region_name": "Americas",
+      "score": 0.0899,
+      "delta": 0.0752,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 27
+    },
+    {
+      "iso3": "BFA",
+      "country_name": "Burkina Faso",
+      "region_name": "Africa",
+      "score": 0.0894,
+      "delta": 0.0,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 28
+    },
+    {
+      "iso3": "COL",
+      "country_name": "Colombia",
+      "region_name": "Americas",
+      "score": 0.0889,
+      "delta": 0.0592,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 29
+    },
+    {
+      "iso3": "IDN",
+      "country_name": "Indonesia",
+      "region_name": "Asia",
+      "score": 0.0871,
+      "delta": 0.0724,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 30
+    },
+    {
+      "iso3": "IND",
+      "country_name": "India",
+      "region_name": "Asia",
+      "score": 0.0821,
+      "delta": 0.0569,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 31
+    },
+    {
+      "iso3": "JPN",
+      "country_name": "Japan",
+      "region_name": "Asia",
+      "score": 0.0808,
+      "delta": 0.0374,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 32
+    },
+    {
+      "iso3": "MDA",
+      "country_name": "Moldova",
+      "region_name": "Europe",
+      "score": 0.0808,
+      "delta": 0.0,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 33
+    },
+    {
+      "iso3": "TUR",
+      "country_name": "T\u00fcrkiye",
+      "region_name": "Europe & Middle East",
+      "score": 0.0756,
+      "delta": 0.0,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 34
+    },
+    {
+      "iso3": "COD",
+      "country_name": "DR Congo",
+      "region_name": "Africa",
+      "score": 0.073,
+      "delta": 0.0459,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 35
+    },
+    {
+      "iso3": "LBY",
+      "country_name": "Libya",
+      "region_name": "Africa",
+      "score": 0.073,
+      "delta": 0.0,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 36
+    },
+    {
+      "iso3": "NGA",
+      "country_name": "Nigeria",
+      "region_name": "Africa",
+      "score": 0.072,
+      "delta": -0.0937,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 37
+    },
+    {
+      "iso3": "FRA",
+      "country_name": "France",
+      "region_name": "Europe",
+      "score": 0.0621,
+      "delta": -0.0316,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 38
+    },
+    {
+      "iso3": "KEN",
+      "country_name": "Kenya",
+      "region_name": "Africa",
+      "score": 0.0553,
+      "delta": 0.0,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 39
+    },
+    {
+      "iso3": "USA",
+      "country_name": "United States",
+      "region_name": "Americas",
+      "score": 0.0538,
+      "delta": -0.0173,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 40
+    },
+    {
+      "iso3": "ECU",
+      "country_name": "Ecuador",
+      "region_name": "Americas",
+      "score": 0.0536,
+      "delta": 0.0,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 41
+    },
+    {
+      "iso3": "ITA",
+      "country_name": "Italy",
+      "region_name": "Europe",
+      "score": 0.0482,
+      "delta": 0.0125,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 42
     },
     {
       "iso3": "MLI",
@@ -287,167 +447,7 @@
       "region_name": "Africa",
       "score": 0.0462,
       "delta": 0.0,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 27
-    },
-    {
-      "iso3": "YEM",
-      "country_name": "Yemen",
-      "region_name": "Middle East",
-      "score": 0.0462,
-      "delta": -0.0091,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 28
-    },
-    {
-      "iso3": "JPN",
-      "country_name": "Japan",
-      "region_name": "Asia",
-      "score": 0.0434,
-      "delta": 0.0287,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 29
-    },
-    {
-      "iso3": "SOM",
-      "country_name": "Somalia",
-      "region_name": "Africa",
-      "score": 0.0408,
-      "delta": -0.04,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 30
-    },
-    {
-      "iso3": "FIN",
-      "country_name": "Finland",
-      "region_name": "Europe",
-      "score": 0.0382,
-      "delta": 0.0,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 31
-    },
-    {
-      "iso3": "ITA",
-      "country_name": "Italy",
-      "region_name": "Europe",
-      "score": 0.0357,
-      "delta": 0.0105,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 32
-    },
-    {
-      "iso3": "LBN",
-      "country_name": "Lebanon",
-      "region_name": "Middle East",
-      "score": 0.035,
-      "delta": -0.0243,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 33
-    },
-    {
-      "iso3": "EGY",
-      "country_name": "Egypt",
-      "region_name": "Middle East",
-      "score": 0.0343,
-      "delta": -0.0686,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 34
-    },
-    {
-      "iso3": "COL",
-      "country_name": "Colombia",
-      "region_name": "Americas",
-      "score": 0.0297,
-      "delta": -0.0137,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 35
-    },
-    {
-      "iso3": "COD",
-      "country_name": "DR Congo",
-      "region_name": "Africa",
-      "score": 0.0271,
-      "delta": 0.0,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 36
-    },
-    {
-      "iso3": "GRC",
-      "country_name": "Greece",
-      "region_name": "Europe",
-      "score": 0.0271,
-      "delta": 0.0,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 37
-    },
-    {
-      "iso3": "SYR",
-      "country_name": "Syria",
-      "region_name": "Middle East",
-      "score": 0.0271,
-      "delta": 0.0124,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 38
-    },
-    {
-      "iso3": "TWN",
-      "country_name": "Taiwan",
-      "region_name": "Asia",
-      "score": 0.0271,
-      "delta": -0.0075,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 39
-    },
-    {
-      "iso3": "GBR",
-      "country_name": "United Kingdom",
-      "region_name": "Europe",
-      "score": 0.0271,
-      "delta": 0.0054,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 40
-    },
-    {
-      "iso3": "BRA",
-      "country_name": "Brazil",
-      "region_name": "Americas",
-      "score": 0.0252,
-      "delta": 0.0105,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 41
-    },
-    {
-      "iso3": "IND",
-      "country_name": "India",
-      "region_name": "Asia",
-      "score": 0.0252,
-      "delta": -0.0089,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 42
-    },
-    {
-      "iso3": "SAU",
-      "country_name": "Saudi Arabia",
-      "region_name": "Middle East",
-      "score": 0.0252,
-      "delta": -0.1474,
-      "forecast_as_of": "2026-12-25",
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
       "rank": 43
     },
@@ -455,21 +455,71 @@
       "iso3": "ZAF",
       "country_name": "South Africa",
       "region_name": "Africa",
-      "score": 0.0252,
-      "delta": -0.0094,
-      "forecast_as_of": "2026-12-25",
+      "score": 0.0462,
+      "delta": 0.021,
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
       "rank": 44
+    },
+    {
+      "iso3": "FIN",
+      "country_name": "Finland",
+      "region_name": "Europe",
+      "score": 0.0382,
+      "delta": 0.0,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 45
+    },
+    {
+      "iso3": "KOR",
+      "country_name": "South Korea",
+      "region_name": "Asia",
+      "score": 0.034,
+      "delta": 0.0193,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 46
+    },
+    {
+      "iso3": "BGD",
+      "country_name": "Bangladesh",
+      "region_name": "Asia",
+      "score": 0.0322,
+      "delta": 0.0171,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 47
+    },
+    {
+      "iso3": "TWN",
+      "country_name": "Taiwan",
+      "region_name": "Asia",
+      "score": 0.0318,
+      "delta": 0.0047,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 48
+    },
+    {
+      "iso3": "GRC",
+      "country_name": "Greece",
+      "region_name": "Europe",
+      "score": 0.0271,
+      "delta": 0.0,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 49
     },
     {
       "iso3": "ESP",
       "country_name": "Spain",
       "region_name": "Europe",
       "score": 0.0252,
-      "delta": -0.0069,
-      "forecast_as_of": "2026-12-25",
+      "delta": 0.0,
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
-      "rank": 45
+      "rank": 50
     },
     {
       "iso3": "LKA",
@@ -477,9 +527,19 @@
       "region_name": "Asia",
       "score": 0.0252,
       "delta": 0.0,
-      "forecast_as_of": "2026-12-25",
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
-      "rank": 46
+      "rank": 51
+    },
+    {
+      "iso3": "MAR",
+      "country_name": "Morocco",
+      "region_name": "Africa",
+      "score": 0.0226,
+      "delta": 0.0008,
+      "forecast_as_of": "2026-12-26",
+      "freshness_tier": "fresh",
+      "rank": 52
     },
     {
       "iso3": "AZE",
@@ -487,9 +547,9 @@
       "region_name": "Caucasus",
       "score": 0.0218,
       "delta": 0.0,
-      "forecast_as_of": "2026-12-25",
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
-      "rank": 47
+      "rank": 53
     },
     {
       "iso3": "EST",
@@ -497,19 +557,9 @@
       "region_name": "Europe",
       "score": 0.0218,
       "delta": 0.0,
-      "forecast_as_of": "2026-12-25",
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
-      "rank": 48
-    },
-    {
-      "iso3": "MAR",
-      "country_name": "Morocco",
-      "region_name": "Africa",
-      "score": 0.0218,
-      "delta": 0.0071,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 49
+      "rank": 54
     },
     {
       "iso3": "NER",
@@ -517,29 +567,29 @@
       "region_name": "Africa",
       "score": 0.0218,
       "delta": 0.0,
-      "forecast_as_of": "2026-12-25",
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
-      "rank": 50
+      "rank": 55
     },
     {
-      "iso3": "BGD",
-      "country_name": "Bangladesh",
-      "region_name": "Asia",
-      "score": 0.0151,
-      "delta": -0.0042,
-      "forecast_as_of": "2026-12-25",
+      "iso3": "EGY",
+      "country_name": "Egypt",
+      "region_name": "Middle East",
+      "score": 0.0187,
+      "delta": -0.0156,
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
-      "rank": 51
+      "rank": 56
     },
     {
-      "iso3": "DZA",
-      "country_name": "Algeria",
-      "region_name": "Africa",
-      "score": 0.0147,
-      "delta": 0.0,
-      "forecast_as_of": "2026-12-25",
+      "iso3": "CAN",
+      "country_name": "Canada",
+      "region_name": "Americas",
+      "score": 0.0182,
+      "delta": -0.0473,
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
-      "rank": 52
+      "rank": 57
     },
     {
       "iso3": "ARM",
@@ -547,19 +597,9 @@
       "region_name": "Caucasus",
       "score": 0.0147,
       "delta": 0.0,
-      "forecast_as_of": "2026-12-25",
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
-      "rank": 53
-    },
-    {
-      "iso3": "AUS",
-      "country_name": "Australia",
-      "region_name": "Oceania",
-      "score": 0.0147,
-      "delta": -0.2889,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 54
+      "rank": 58
     },
     {
       "iso3": "GEO",
@@ -567,39 +607,9 @@
       "region_name": "Caucasus",
       "score": 0.0147,
       "delta": 0.0,
-      "forecast_as_of": "2026-12-25",
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
-      "rank": 55
-    },
-    {
-      "iso3": "IDN",
-      "country_name": "Indonesia",
-      "region_name": "Asia",
-      "score": 0.0147,
-      "delta": -0.0071,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 56
-    },
-    {
-      "iso3": "ISR",
-      "country_name": "Israel",
-      "region_name": "Middle East",
-      "score": 0.0147,
-      "delta": -0.0583,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 57
-    },
-    {
-      "iso3": "MEX",
-      "country_name": "Mexico",
-      "region_name": "Americas",
-      "score": 0.0147,
-      "delta": -0.0648,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 58
+      "rank": 59
     },
     {
       "iso3": "PHL",
@@ -607,17 +617,7 @@
       "region_name": "Asia",
       "score": 0.0147,
       "delta": 0.0,
-      "forecast_as_of": "2026-12-25",
-      "freshness_tier": "fresh",
-      "rank": 59
-    },
-    {
-      "iso3": "KOR",
-      "country_name": "South Korea",
-      "region_name": "Asia",
-      "score": 0.0147,
-      "delta": -0.0124,
-      "forecast_as_of": "2026-12-25",
+      "forecast_as_of": "2026-12-26",
       "freshness_tier": "fresh",
       "rank": 60
     }

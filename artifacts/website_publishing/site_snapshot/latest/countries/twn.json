@@ -3,26 +3,26 @@
   "country_name": "Taiwan",
   "region_name": "Asia",
   "report_slug": "twn-latest",
-  "summary": "Taiwan carries an open-data 30-day conflict-onset estimate of 2.7% as of 2026-12-25, driven by live WTI pressure (2.08/10) and GDELT conflict activity.",
+  "summary": "Taiwan carries an open-data 30-day conflict-onset estimate of 3.2% as of 2026-12-26, driven by live WTI pressure (2.36/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-25: live WTI reading 2.08 (STABLE).",
+    "Snapshot 2026-12-26: live WTI reading 2.36 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Housing market likely to remain subdued in 2027 - Taipei Times"
+    "Latest attributed headline: AI Demand Drives Export Growth as Taiwan Forecasts 13.54% Economic Expansion in 2026 - International Business Times"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 2.08/10 (15 recent signals)",
+    "WTI live threat pressure: 2.36/10 (11 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total"
   ],
   "forecast": {
-    "score": 0.0271,
-    "delta": -0.0075,
-    "rank": 39,
-    "forecast_as_of": "2026-12-25",
+    "score": 0.0318,
+    "delta": 0.0047,
+    "rank": 48,
+    "forecast_as_of": "2026-12-26",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a"
+  "source_snapshot_hash": "901e03d62fa68f953a2a10fe8c1b2494d9f7b88fe9f6ae91cd1672f7d93f804f"
 }

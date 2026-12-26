@@ -3,28 +3,28 @@
   "country_name": "Ethiopia",
   "region_name": "Africa",
   "report_slug": "eth-latest",
-  "summary": "Ethiopia carries an open-data 30-day conflict-onset estimate of 14.1% as of 2026-12-25, driven by live WTI pressure (4.78/10) and GDELT conflict activity.",
+  "summary": "Ethiopia carries an open-data 30-day conflict-onset estimate of 37.1% as of 2026-12-26, driven by live WTI pressure (6.98/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-25: live WTI reading 4.78 (ELEVATED).",
+    "Snapshot 2026-12-26: live WTI reading 6.98 (ELEVATED).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Contemporary Memory Politics in Ethiopia: Transcendental Nationalism and Mnemonic Agency - Rift Valley Institute"
+    "Latest attributed headline: UN Security Council to hold emergency meeting Monday on Sudan-Ethiopia tensions - Anadolu Ajans\u0131"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 4.78/10 (15 recent signals)",
+    "WTI live threat pressure: 6.98/10 (11 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 13.2%",
     "World Bank GDP growth: 9.8%"
   ],
   "forecast": {
-    "score": 0.1413,
-    "delta": -0.0433,
-    "rank": 11,
-    "forecast_as_of": "2026-12-25",
+    "score": 0.3709,
+    "delta": 0.2296,
+    "rank": 6,
+    "forecast_as_of": "2026-12-26",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a"
+  "source_snapshot_hash": "901e03d62fa68f953a2a10fe8c1b2494d9f7b88fe9f6ae91cd1672f7d93f804f"
 }

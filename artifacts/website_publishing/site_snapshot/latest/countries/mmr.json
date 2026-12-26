@@ -3,27 +3,27 @@
   "country_name": "Myanmar",
   "region_name": "Asia",
   "report_slug": "mmr-latest",
-  "summary": "Myanmar carries an open-data 30-day conflict-onset estimate of 9.4% as of 2026-12-25, driven by live WTI pressure (3.66/10) and GDELT conflict activity.",
+  "summary": "Myanmar carries an open-data 30-day conflict-onset estimate of 36.6% as of 2026-12-26, driven by live WTI pressure (6.61/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-25: live WTI reading 3.66 (STABLE).",
+    "Snapshot 2026-12-26: live WTI reading 6.61 (ELEVATED).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Myanmar\u2019s Civil War Passed a Grim Milestone in 2026 - Bloomberg.com"
+    "Latest attributed headline: Myanmar\u2019s military-backed leader announces 36-hour unilateral ceasefire for Christmas - \u671d\u65e5\u65b0\u805e"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 3.66/10 (13 recent signals)",
+    "WTI live threat pressure: 6.61/10 (8 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank GDP growth: -2.0%"
   ],
   "forecast": {
-    "score": 0.0944,
-    "delta": 0.0138,
-    "rank": 15,
-    "forecast_as_of": "2026-12-25",
+    "score": 0.3659,
+    "delta": 0.2715,
+    "rank": 7,
+    "forecast_as_of": "2026-12-26",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a"
+  "source_snapshot_hash": "901e03d62fa68f953a2a10fe8c1b2494d9f7b88fe9f6ae91cd1672f7d93f804f"
 }

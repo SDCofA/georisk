@@ -3,28 +3,28 @@
   "country_name": "Russia",
   "region_name": "Europe",
   "report_slug": "rus-latest",
-  "summary": "Russia carries an open-data 30-day conflict-onset estimate of 10.1% as of 2026-12-25, driven by live WTI pressure (4.43/10) and GDELT conflict activity.",
+  "summary": "Russia carries an open-data 30-day conflict-onset estimate of 20.0% as of 2026-12-26, driven by live WTI pressure (5.81/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-25: live WTI reading 4.43 (ELEVATED).",
+    "Snapshot 2026-12-26: live WTI reading 5.81 (ELEVATED).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Even if Putin Ends the War in Ukraine, Russia\u2019s Economy Could Suffer for Decades - GV Wire"
+    "Latest attributed headline: Russia's FSB Council Calls Video Games a National Security Issue, Demands State Control - UNITED24 Media"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 4.43/10 (15 recent signals)",
+    "WTI live threat pressure: 5.81/10 (8 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 8.7%",
     "World Bank GDP growth: 1.0%"
   ],
   "forecast": {
-    "score": 0.1009,
-    "delta": -0.0864,
-    "rank": 13,
-    "forecast_as_of": "2026-12-25",
+    "score": 0.1998,
+    "delta": 0.0989,
+    "rank": 15,
+    "forecast_as_of": "2026-12-26",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a"
+  "source_snapshot_hash": "901e03d62fa68f953a2a10fe8c1b2494d9f7b88fe9f6ae91cd1672f7d93f804f"
 }

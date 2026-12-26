@@ -3,28 +3,28 @@
   "country_name": "South Africa",
   "region_name": "Africa",
   "report_slug": "zaf-latest",
-  "summary": "South Africa carries an open-data 30-day conflict-onset estimate of 2.5% as of 2026-12-25, driven by live WTI pressure (1.95/10) and GDELT conflict activity.",
+  "summary": "South Africa carries an open-data 30-day conflict-onset estimate of 4.6% as of 2026-12-26, driven by live WTI pressure (3.03/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-25: live WTI reading 1.95 (STABLE).",
+    "Snapshot 2026-12-26: live WTI reading 3.03 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: From boardroom power to diplomatic friction: Our top 10 South Africa stories in 2026 - The Africa Report"
+    "Latest attributed headline: OPINION | Reclaiming non-indifference: African security challenges - SABC News"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 1.95/10 (15 recent signals)",
+    "WTI live threat pressure: 3.03/10 (15 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 3.2%",
     "World Bank GDP growth: 0.9%"
   ],
   "forecast": {
-    "score": 0.0252,
-    "delta": -0.0094,
+    "score": 0.0462,
+    "delta": 0.021,
     "rank": 44,
-    "forecast_as_of": "2026-12-25",
+    "forecast_as_of": "2026-12-26",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a"
+  "source_snapshot_hash": "901e03d62fa68f953a2a10fe8c1b2494d9f7b88fe9f6ae91cd1672f7d93f804f"
 }

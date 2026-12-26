@@ -3,28 +3,28 @@
   "country_name": "Japan",
   "region_name": "Asia",
   "report_slug": "jpn-latest",
-  "summary": "Japan carries an open-data 30-day conflict-onset estimate of 4.3% as of 2026-12-25, driven by live WTI pressure (2.92/10) and GDELT conflict activity.",
+  "summary": "Japan carries an open-data 30-day conflict-onset estimate of 8.1% as of 2026-12-26, driven by live WTI pressure (4.06/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-25: live WTI reading 2.92 (STABLE).",
+    "Snapshot 2026-12-26: live WTI reading 4.06 (ELEVATED).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Japan's public statues reveal the politics behind national heroes - Phys.org"
+    "Latest attributed headline: Will Japan\u2019s submarine push trigger a Northeast Asian underwater arms race? - South China Morning Post"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 2.92/10 (15 recent signals)",
+    "WTI live threat pressure: 4.06/10 (15 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 3.2%",
     "World Bank GDP growth: 1.2%"
   ],
   "forecast": {
-    "score": 0.0434,
-    "delta": 0.0287,
-    "rank": 29,
-    "forecast_as_of": "2026-12-25",
+    "score": 0.0808,
+    "delta": 0.0374,
+    "rank": 32,
+    "forecast_as_of": "2026-12-26",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "66c5db68937d65a2678c6d225071aadccf3cdfc6f5434f047466dbfe93308e9a"
+  "source_snapshot_hash": "901e03d62fa68f953a2a10fe8c1b2494d9f7b88fe9f6ae91cd1672f7d93f804f"
 }
