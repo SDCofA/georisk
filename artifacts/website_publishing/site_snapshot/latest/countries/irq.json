@@ -3,28 +3,28 @@
   "country_name": "Iraq",
   "region_name": "Middle East",
   "report_slug": "irq-latest",
-  "summary": "Iraq carries an open-data 30-day conflict-onset estimate of 41.5% as of 2026-12-26, driven by live WTI pressure (6.92/10) and GDELT conflict activity.",
+  "summary": "Iraq carries an open-data 30-day conflict-onset estimate of 43.6% as of 2026-12-27, driven by live WTI pressure (6.38/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-26: live WTI reading 6.92 (ELEVATED).",
-    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Explosions rock former Kataib Hezbollah stronghold in Iraq - Al Jazeera"
+    "Snapshot 2026-12-27: live WTI reading 6.38 (ELEVATED).",
+    "GDELT 2.0 live batch: 2 conflict-coded events observed.",
+    "Latest attributed headline: Iraq\u2019s prime minister says army to be deployed across country - Yahoo"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 6.92/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
+    "WTI live threat pressure: 6.38/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 2 material conflict events / 10 total",
     "World Bank CPI inflation: 0.3%",
     "World Bank GDP growth: -2.2%"
   ],
   "forecast": {
-    "score": 0.4155,
-    "delta": 0.2245,
+    "score": 0.4356,
+    "delta": 0.0201,
     "rank": 4,
-    "forecast_as_of": "2026-12-26",
+    "forecast_as_of": "2026-12-27",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "901e03d62fa68f953a2a10fe8c1b2494d9f7b88fe9f6ae91cd1672f7d93f804f"
+  "source_snapshot_hash": "8d290ed52bc8cb41e061038c3a7e68f3f5a6dcf6a6fc2542aab9a658008ead96"
 }

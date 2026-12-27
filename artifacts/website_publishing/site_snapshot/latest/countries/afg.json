@@ -3,28 +3,28 @@
   "country_name": "Afghanistan",
   "region_name": "Asia",
   "report_slug": "afg-latest",
-  "summary": "Afghanistan carries an open-data 30-day conflict-onset estimate of 23.0% as of 2026-12-26, driven by live WTI pressure (6.17/10) and GDELT conflict activity.",
+  "summary": "Afghanistan carries an open-data 30-day conflict-onset estimate of 17.8% as of 2026-12-27, driven by live WTI pressure (4.62/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-26: live WTI reading 6.17 (ELEVATED).",
-    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: 2 armed men killed, 1 arrested in clash with security forces in Parwan - Pajhwok Afghan News"
+    "Snapshot 2026-12-27: live WTI reading 4.62 (ELEVATED).",
+    "GDELT 2.0 live batch: 4 conflict-coded events observed.",
+    "Latest attributed headline: 28 Million in Poverty as Afghanistan Crisis Deepens Amid Returns, Drought and Aid Cuts - thekabultribune.com"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 6.17/10 (9 recent signals)",
-    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
+    "WTI live threat pressure: 4.62/10 (14 recent signals)",
+    "GDELT conflict-coded pulse: 4 material conflict events / 18 total",
     "World Bank CPI inflation: -6.6%",
     "World Bank GDP growth: 1.9%"
   ],
   "forecast": {
-    "score": 0.2302,
-    "delta": -0.219,
-    "rank": 13,
-    "forecast_as_of": "2026-12-26",
+    "score": 0.1784,
+    "delta": -0.0518,
+    "rank": 16,
+    "forecast_as_of": "2026-12-27",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "901e03d62fa68f953a2a10fe8c1b2494d9f7b88fe9f6ae91cd1672f7d93f804f"
+  "source_snapshot_hash": "8d290ed52bc8cb41e061038c3a7e68f3f5a6dcf6a6fc2542aab9a658008ead96"
 }

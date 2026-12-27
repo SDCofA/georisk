@@ -3,27 +3,27 @@
   "country_name": "Myanmar",
   "region_name": "Asia",
   "report_slug": "mmr-latest",
-  "summary": "Myanmar carries an open-data 30-day conflict-onset estimate of 36.6% as of 2026-12-26, driven by live WTI pressure (6.61/10) and GDELT conflict activity.",
+  "summary": "Myanmar carries an open-data 30-day conflict-onset estimate of 8.5% as of 2026-12-27, driven by live WTI pressure (3.46/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-26: live WTI reading 6.61 (ELEVATED).",
+    "Snapshot 2026-12-27: live WTI reading 3.46 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Myanmar\u2019s military-backed leader announces 36-hour unilateral ceasefire for Christmas - \u671d\u65e5\u65b0\u805e"
+    "Latest attributed headline: Anwar discusses peace process with Myanmar president by phone - Free Malaysia Today"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 6.61/10 (8 recent signals)",
+    "WTI live threat pressure: 3.46/10 (9 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank GDP growth: -2.0%"
   ],
   "forecast": {
-    "score": 0.3659,
-    "delta": 0.2715,
-    "rank": 7,
-    "forecast_as_of": "2026-12-26",
+    "score": 0.085,
+    "delta": -0.2809,
+    "rank": 29,
+    "forecast_as_of": "2026-12-27",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "901e03d62fa68f953a2a10fe8c1b2494d9f7b88fe9f6ae91cd1672f7d93f804f"
+  "source_snapshot_hash": "8d290ed52bc8cb41e061038c3a7e68f3f5a6dcf6a6fc2542aab9a658008ead96"
 }

@@ -3,28 +3,28 @@
   "country_name": "India",
   "region_name": "Asia",
   "report_slug": "ind-latest",
-  "summary": "India carries an open-data 30-day conflict-onset estimate of 8.2% as of 2026-12-26, driven by live WTI pressure (4.09/10) and GDELT conflict activity.",
+  "summary": "India carries an open-data 30-day conflict-onset estimate of 24.9% as of 2026-12-27, driven by live WTI pressure (4.98/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-26: live WTI reading 4.09 (ELEVATED).",
-    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Hours Before She Was Beheaded, Coimbatore Techie Seen With Suspect Boyfriend - NDTV"
+    "Snapshot 2026-12-27: live WTI reading 4.98 (ELEVATED).",
+    "GDELT 2.0 live batch: 8 conflict-coded events observed.",
+    "Latest attributed headline: 2026: Protests, viral one-liners and cricket - what got India talking this year - BBC"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 4.09/10 (12 recent signals)",
-    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
+    "WTI live threat pressure: 4.98/10 (7 recent signals)",
+    "GDELT conflict-coded pulse: 8 material conflict events / 33 total",
     "World Bank CPI inflation: 2.4%",
     "World Bank GDP growth: 7.8%"
   ],
   "forecast": {
-    "score": 0.0821,
-    "delta": 0.0569,
-    "rank": 31,
-    "forecast_as_of": "2026-12-26",
+    "score": 0.2485,
+    "delta": 0.1664,
+    "rank": 13,
+    "forecast_as_of": "2026-12-27",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "901e03d62fa68f953a2a10fe8c1b2494d9f7b88fe9f6ae91cd1672f7d93f804f"
+  "source_snapshot_hash": "8d290ed52bc8cb41e061038c3a7e68f3f5a6dcf6a6fc2542aab9a658008ead96"
 }

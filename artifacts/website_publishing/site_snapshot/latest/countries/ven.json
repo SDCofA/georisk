@@ -3,28 +3,28 @@
   "country_name": "Venezuela",
   "region_name": "Americas",
   "report_slug": "ven-latest",
-  "summary": "Venezuela carries an open-data 30-day conflict-onset estimate of 41.3% as of 2026-12-26, driven by live WTI pressure (5.58/10) and GDELT conflict activity.",
+  "summary": "Venezuela carries an open-data 30-day conflict-onset estimate of 13.8% as of 2026-12-27, driven by live WTI pressure (3.03/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-26: live WTI reading 5.58 (ELEVATED).",
+    "Snapshot 2026-12-27: live WTI reading 3.03 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: The Venezuela Custody Account: Options for Congress - Every CRS Report"
+    "Latest attributed headline: Venezuela Reform Tracker - Atlantic Council"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 5.58/10 (13 recent signals)",
-    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
+    "WTI live threat pressure: 3.03/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 1 total",
     "World Bank CPI inflation: 252.0%",
     "World Bank GDP growth: 1.6%"
   ],
   "forecast": {
-    "score": 0.4135,
-    "delta": 0.127,
-    "rank": 5,
-    "forecast_as_of": "2026-12-26",
+    "score": 0.1384,
+    "delta": -0.2751,
+    "rank": 21,
+    "forecast_as_of": "2026-12-27",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "901e03d62fa68f953a2a10fe8c1b2494d9f7b88fe9f6ae91cd1672f7d93f804f"
+  "source_snapshot_hash": "8d290ed52bc8cb41e061038c3a7e68f3f5a6dcf6a6fc2542aab9a658008ead96"
 }

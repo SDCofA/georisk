@@ -1,12 +1,12 @@
 {
   "schema_version": "1.1.0",
-  "snapshot_id": "site_snapshot-2026-12-26",
-  "published_at": "2026-12-26T11:17:55.088792Z",
-  "fresh_until": "2027-01-05T11:17:55.088792Z",
-  "stale_after": "2027-01-16T11:17:55.088792Z",
+  "snapshot_id": "site_snapshot-2026-12-27",
+  "published_at": "2026-12-27T11:28:09.511886Z",
+  "fresh_until": "2027-01-06T11:28:09.511886Z",
+  "stale_after": "2027-01-17T11:28:09.511886Z",
   "baseline_used": false,
-  "forecast_as_of": "2026-12-26",
-  "generated_at": "2026-12-26T11:17:55.088792Z",
+  "forecast_as_of": "2026-12-27",
+  "generated_at": "2026-12-27T11:28:09.511886Z",
   "coverage_count": 60,
   "top_country_iso3": "IRN",
   "top_country_name": "Iran",
@@ -18,7 +18,7 @@
         "country_name": "Iran"
       }
     ],
-    "summary": "Iran leads the 60-nation 30-day open-data onset watch at 46.8% as of 2026-12-26 (GDELT 2.0 + World Bank WDI + live WTI).",
+    "summary": "Iran leads the 60-nation 30-day open-data onset watch at 74.0% as of 2026-12-27 (GDELT 2.0 + World Bank WDI + live WTI).",
     "report_slug": "irn-latest",
     "reason_source": "open_live_feeds",
     "target_name": "country_week_onset_30d",
@@ -28,17 +28,17 @@
   "alert_type": "Elevated Onset Watch",
   "model_status": "open_live_production",
   "no_clear_leader": false,
-  "source_snapshot_hash": "901e03d62fa68f953a2a10fe8c1b2494d9f7b88fe9f6ae91cd1672f7d93f804f",
+  "source_snapshot_hash": "8d290ed52bc8cb41e061038c3a7e68f3f5a6dcf6a6fc2542aab9a658008ead96",
   "provenance": {
     "onset": {
       "training": {
         "run_name": "open_gdelt_wdi_logit_30d_v2",
         "artifact_path": "scripts/refresh_open_snapshot.py",
-        "completed_at": "2026-12-26T11:17:55.088792Z",
+        "completed_at": "2026-12-27T11:28:09.511886Z",
         "model_name": "open_logit"
       },
       "sources": {
-        "gdelt_export": "http://data.gdeltproject.org/gdeltv2/20261226111500.export.CSV.zip",
+        "gdelt_export": "http://data.gdeltproject.org/gdeltv2/20261227113000.export.CSV.zip",
         "world_bank_wdi": "https://api.worldbank.org/v2",
         "sdcofa_wti": "https://raw.githubusercontent.com/SDCofA/world-threat-index/main/wti_data.json"
       }

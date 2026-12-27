@@ -3,27 +3,27 @@
   "country_name": "Sudan",
   "region_name": "Africa",
   "report_slug": "sdn-latest",
-  "summary": "Sudan carries an open-data 30-day conflict-onset estimate of 13.9% as of 2026-12-26, driven by live WTI pressure (5.10/10) and GDELT conflict activity.",
+  "summary": "Sudan carries an open-data 30-day conflict-onset estimate of 32.2% as of 2026-12-27, driven by live WTI pressure (5.33/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-26: live WTI reading 5.10 (ELEVATED).",
-    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Sudan\u2019s town-country disparities revealed as annual food inflation tops 100% - Dabanga Radio TV Online"
+    "Snapshot 2026-12-27: live WTI reading 5.33 (ELEVATED).",
+    "GDELT 2.0 live batch: 13 conflict-coded events observed.",
+    "Latest attributed headline: Sudan's military and rival RSF battle near Ethiopian border - Reuters"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 5.10/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
+    "WTI live threat pressure: 5.33/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 13 material conflict events / 15 total",
     "World Bank GDP growth: 3.1%"
   ],
   "forecast": {
-    "score": 0.1385,
-    "delta": -0.0642,
-    "rank": 19,
-    "forecast_as_of": "2026-12-26",
+    "score": 0.322,
+    "delta": 0.1835,
+    "rank": 10,
+    "forecast_as_of": "2026-12-27",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "901e03d62fa68f953a2a10fe8c1b2494d9f7b88fe9f6ae91cd1672f7d93f804f"
+  "source_snapshot_hash": "8d290ed52bc8cb41e061038c3a7e68f3f5a6dcf6a6fc2542aab9a658008ead96"
 }

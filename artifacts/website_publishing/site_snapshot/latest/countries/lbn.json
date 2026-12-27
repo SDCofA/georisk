@@ -3,28 +3,28 @@
   "country_name": "Lebanon",
   "region_name": "Middle East",
   "report_slug": "lbn-latest",
-  "summary": "Lebanon carries an open-data 30-day conflict-onset estimate of 34.7% as of 2026-12-26, driven by live WTI pressure (6.71/10) and GDELT conflict activity.",
+  "summary": "Lebanon carries an open-data 30-day conflict-onset estimate of 71.5% as of 2026-12-27, driven by live WTI pressure (8.09/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-26: live WTI reading 6.71 (ELEVATED).",
-    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Analysis \u2022 Hezbollah's growing isolation opens door for Israeli-Lebanese security deal - Haaretz"
+    "Snapshot 2026-12-27: live WTI reading 8.09 (CRITICAL).",
+    "GDELT 2.0 live batch: 7 conflict-coded events observed.",
+    "Latest attributed headline: IDF says it struck senior Hezbollah commander in Lebanon to \u2018remove imminent threat\u2019 - The Times of Israel"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 6.71/10 (13 recent signals)",
-    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
+    "WTI live threat pressure: 8.09/10 (14 recent signals)",
+    "GDELT conflict-coded pulse: 7 material conflict events / 12 total",
     "World Bank CPI inflation: 14.6%",
     "World Bank GDP growth: 4.2%"
   ],
   "forecast": {
-    "score": 0.3474,
-    "delta": 0.3124,
-    "rank": 9,
-    "forecast_as_of": "2026-12-26",
+    "score": 0.7148,
+    "delta": 0.3674,
+    "rank": 2,
+    "forecast_as_of": "2026-12-27",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "901e03d62fa68f953a2a10fe8c1b2494d9f7b88fe9f6ae91cd1672f7d93f804f"
+  "source_snapshot_hash": "8d290ed52bc8cb41e061038c3a7e68f3f5a6dcf6a6fc2542aab9a658008ead96"
 }
