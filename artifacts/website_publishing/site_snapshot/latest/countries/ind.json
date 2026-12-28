@@ -3,28 +3,28 @@
   "country_name": "India",
   "region_name": "Asia",
   "report_slug": "ind-latest",
-  "summary": "India carries an open-data 30-day conflict-onset estimate of 24.9% as of 2026-12-27, driven by live WTI pressure (4.98/10) and GDELT conflict activity.",
+  "summary": "India carries an open-data 30-day conflict-onset estimate of 7.3% as of 2026-12-28, driven by live WTI pressure (2.08/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-27: live WTI reading 4.98 (ELEVATED).",
-    "GDELT 2.0 live batch: 8 conflict-coded events observed.",
-    "Latest attributed headline: 2026: Protests, viral one-liners and cricket - what got India talking this year - BBC"
+    "Snapshot 2026-12-28: live WTI reading 2.08 (STABLE).",
+    "GDELT 2.0 live batch: 17 conflict-coded events observed.",
+    "Latest attributed headline: India's economy grew nearly 8% despite global challenges: PM Modi - Big News Network.com"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 4.98/10 (7 recent signals)",
-    "GDELT conflict-coded pulse: 8 material conflict events / 33 total",
+    "WTI live threat pressure: 2.08/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 17 material conflict events / 71 total",
     "World Bank CPI inflation: 2.4%",
     "World Bank GDP growth: 7.8%"
   ],
   "forecast": {
-    "score": 0.2485,
-    "delta": 0.1664,
-    "rank": 13,
-    "forecast_as_of": "2026-12-27",
+    "score": 0.0732,
+    "delta": -0.1753,
+    "rank": 24,
+    "forecast_as_of": "2026-12-28",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "8d290ed52bc8cb41e061038c3a7e68f3f5a6dcf6a6fc2542aab9a658008ead96"
+  "source_snapshot_hash": "d527998fb92a8460b05539156a7e112f168f329e602995545987a18680124ac0"
 }

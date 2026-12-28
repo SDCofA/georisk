@@ -3,28 +3,28 @@
   "country_name": "Canada",
   "region_name": "Americas",
   "report_slug": "can-latest",
-  "summary": "Canada carries an open-data 30-day conflict-onset estimate of 7.9% as of 2026-12-27, driven by live WTI pressure (3.59/10) and GDELT conflict activity.",
+  "summary": "Canada carries an open-data 30-day conflict-onset estimate of 26.4% as of 2026-12-28, driven by live WTI pressure (5.62/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-27: live WTI reading 3.59 (STABLE).",
-    "GDELT 2.0 live batch: 1 conflict-coded events observed.",
-    "Latest attributed headline: Canadians claimed $460M in EV rebates through November, but EV sales still lag - CBC"
+    "Snapshot 2026-12-28: live WTI reading 5.62 (ELEVATED).",
+    "GDELT 2.0 live batch: 3 conflict-coded events observed.",
+    "Latest attributed headline: Amnesty conference calls for the abolition of Canada\u2019s anti-terror laws - Juno News"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 3.59/10 (12 recent signals)",
-    "GDELT conflict-coded pulse: 1 material conflict events / 6 total",
+    "WTI live threat pressure: 5.62/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 3 material conflict events / 13 total",
     "World Bank CPI inflation: 2.1%",
     "World Bank GDP growth: 1.9%"
   ],
   "forecast": {
-    "score": 0.0791,
-    "delta": 0.0609,
-    "rank": 32,
-    "forecast_as_of": "2026-12-27",
+    "score": 0.2636,
+    "delta": 0.1845,
+    "rank": 6,
+    "forecast_as_of": "2026-12-28",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "8d290ed52bc8cb41e061038c3a7e68f3f5a6dcf6a6fc2542aab9a658008ead96"
+  "source_snapshot_hash": "d527998fb92a8460b05539156a7e112f168f329e602995545987a18680124ac0"
 }

@@ -3,28 +3,28 @@
   "country_name": "Ethiopia",
   "region_name": "Africa",
   "report_slug": "eth-latest",
-  "summary": "Ethiopia carries an open-data 30-day conflict-onset estimate of 13.9% as of 2026-12-27, driven by live WTI pressure (4.06/10) and GDELT conflict activity.",
+  "summary": "Ethiopia carries an open-data 30-day conflict-onset estimate of 23.9% as of 2026-12-28, driven by live WTI pressure (5.89/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-27: live WTI reading 4.06 (ELEVATED).",
-    "GDELT 2.0 live batch: 2 conflict-coded events observed.",
-    "Latest attributed headline: Ethiopia Looks to Nigeria\u2019s Stock Market to Build Its Own Investment Benchmark - The Voice of Africa"
+    "Snapshot 2026-12-28: live WTI reading 5.89 (ELEVATED).",
+    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
+    "Latest attributed headline: Sudan declares Ethiopia an aggressor state as thousands flee Gallabat - Al Jazeera"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 4.06/10 (13 recent signals)",
-    "GDELT conflict-coded pulse: 2 material conflict events / 4 total",
+    "WTI live threat pressure: 5.89/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 13.2%",
     "World Bank GDP growth: 9.8%"
   ],
   "forecast": {
-    "score": 0.1387,
-    "delta": -0.2322,
-    "rank": 20,
-    "forecast_as_of": "2026-12-27",
+    "score": 0.2386,
+    "delta": 0.0999,
+    "rank": 7,
+    "forecast_as_of": "2026-12-28",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "8d290ed52bc8cb41e061038c3a7e68f3f5a6dcf6a6fc2542aab9a658008ead96"
+  "source_snapshot_hash": "d527998fb92a8460b05539156a7e112f168f329e602995545987a18680124ac0"
 }

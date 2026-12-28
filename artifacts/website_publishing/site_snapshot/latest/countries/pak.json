@@ -3,28 +3,28 @@
   "country_name": "Pakistan",
   "region_name": "Asia",
   "report_slug": "pak-latest",
-  "summary": "Pakistan carries an open-data 30-day conflict-onset estimate of 43.4% as of 2026-12-27, driven by live WTI pressure (6.07/10) and GDELT conflict activity.",
+  "summary": "Pakistan carries an open-data 30-day conflict-onset estimate of 4.3% as of 2026-12-28, driven by live WTI pressure (2.92/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-27: live WTI reading 6.07 (ELEVATED).",
-    "GDELT 2.0 live batch: 15 conflict-coded events observed.",
-    "Latest attributed headline: Pakistan's Biggest Economic Deficit Is Investment In Its People - The Friday Times"
+    "Snapshot 2026-12-28: live WTI reading 2.92 (STABLE).",
+    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
+    "Latest attributed headline: Pakistan: Navigating internal fault lines, regional conflicts, and economic reality - The Pioneer"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 6.07/10 (10 recent signals)",
-    "GDELT conflict-coded pulse: 15 material conflict events / 56 total",
+    "WTI live threat pressure: 2.92/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 2 total",
     "World Bank CPI inflation: 3.5%",
     "World Bank GDP growth: 3.7%"
   ],
   "forecast": {
-    "score": 0.4336,
-    "delta": 0.0115,
-    "rank": 5,
-    "forecast_as_of": "2026-12-27",
+    "score": 0.0434,
+    "delta": -0.3902,
+    "rank": 40,
+    "forecast_as_of": "2026-12-28",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "8d290ed52bc8cb41e061038c3a7e68f3f5a6dcf6a6fc2542aab9a658008ead96"
+  "source_snapshot_hash": "d527998fb92a8460b05539156a7e112f168f329e602995545987a18680124ac0"
 }

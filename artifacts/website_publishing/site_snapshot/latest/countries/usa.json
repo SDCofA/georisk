@@ -3,28 +3,28 @@
   "country_name": "United States",
   "region_name": "Americas",
   "report_slug": "usa-latest",
-  "summary": "United States carries an open-data 30-day conflict-onset estimate of 15.9% as of 2026-12-27, driven by live WTI pressure (3.89/10) and GDELT conflict activity.",
+  "summary": "United States carries an open-data 30-day conflict-onset estimate of 23.8% as of 2026-12-28, driven by live WTI pressure (3.57/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-27: live WTI reading 3.89 (STABLE).",
-    "GDELT 2.0 live batch: 10 conflict-coded events observed.",
-    "Latest attributed headline: The U.S. jobs market is frozen. When it will thaw is anyone\u2019s guess. - NBC News"
+    "Snapshot 2026-12-28: live WTI reading 3.57 (STABLE).",
+    "GDELT 2.0 live batch: 74 conflict-coded events observed.",
+    "Latest attributed headline: Why U.S. Growth May Miss the 2.3% Consensus in 2027 But Still Deliver a Good Outcome? - Substack"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 3.89/10 (9 recent signals)",
-    "GDELT conflict-coded pulse: 10 material conflict events / 81 total",
+    "WTI live threat pressure: 3.57/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 74 material conflict events / 249 total",
     "World Bank CPI inflation: 2.9%",
     "World Bank GDP growth: 2.2%"
   ],
   "forecast": {
-    "score": 0.1589,
-    "delta": 0.1051,
-    "rank": 18,
-    "forecast_as_of": "2026-12-27",
+    "score": 0.2385,
+    "delta": 0.0796,
+    "rank": 8,
+    "forecast_as_of": "2026-12-28",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "8d290ed52bc8cb41e061038c3a7e68f3f5a6dcf6a6fc2542aab9a658008ead96"
+  "source_snapshot_hash": "d527998fb92a8460b05539156a7e112f168f329e602995545987a18680124ac0"
 }

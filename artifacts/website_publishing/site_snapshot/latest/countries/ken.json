@@ -3,28 +3,28 @@
   "country_name": "Kenya",
   "region_name": "Africa",
   "report_slug": "ken-latest",
-  "summary": "Kenya carries an open-data 30-day conflict-onset estimate of 7.4% as of 2026-12-27, driven by live WTI pressure (3.03/10) and GDELT conflict activity.",
+  "summary": "Kenya carries an open-data 30-day conflict-onset estimate of 35.0% as of 2026-12-28, driven by live WTI pressure (5.98/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-27: live WTI reading 3.03 (STABLE).",
-    "GDELT 2.0 live batch: 3 conflict-coded events observed.",
-    "Latest attributed headline: Kenya appoints first ambassador to Ukraine since 2021 as war drives security ties - The Kenyan Diaspora Media"
+    "Snapshot 2026-12-28: live WTI reading 5.98 (ELEVATED).",
+    "GDELT 2.0 live batch: 6 conflict-coded events observed.",
+    "Latest attributed headline: Gachoka warns Gachagua against boxing Sifuna into Western Kenya politics - People Daily"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 3.03/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 3 material conflict events / 34 total",
+    "WTI live threat pressure: 5.98/10 (14 recent signals)",
+    "GDELT conflict-coded pulse: 6 material conflict events / 10 total",
     "World Bank CPI inflation: 4.1%",
     "World Bank GDP growth: 4.6%"
   ],
   "forecast": {
-    "score": 0.0738,
-    "delta": 0.0185,
-    "rank": 33,
-    "forecast_as_of": "2026-12-27",
+    "score": 0.3504,
+    "delta": 0.2766,
+    "rank": 3,
+    "forecast_as_of": "2026-12-28",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "8d290ed52bc8cb41e061038c3a7e68f3f5a6dcf6a6fc2542aab9a658008ead96"
+  "source_snapshot_hash": "d527998fb92a8460b05539156a7e112f168f329e602995545987a18680124ac0"
 }

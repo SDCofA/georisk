@@ -3,28 +3,28 @@
   "country_name": "Afghanistan",
   "region_name": "Asia",
   "report_slug": "afg-latest",
-  "summary": "Afghanistan carries an open-data 30-day conflict-onset estimate of 17.8% as of 2026-12-27, driven by live WTI pressure (4.62/10) and GDELT conflict activity.",
+  "summary": "Afghanistan carries an open-data 30-day conflict-onset estimate of 8.5% as of 2026-12-28, driven by live WTI pressure (4.16/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-27: live WTI reading 4.62 (ELEVATED).",
-    "GDELT 2.0 live batch: 4 conflict-coded events observed.",
-    "Latest attributed headline: 28 Million in Poverty as Afghanistan Crisis Deepens Amid Returns, Drought and Aid Cuts - thekabultribune.com"
+    "Snapshot 2026-12-28: live WTI reading 4.16 (ELEVATED).",
+    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
+    "Latest attributed headline: Afghanistan Is Not What the West Thinks It Is | Opinion - Newsweek"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 4.62/10 (14 recent signals)",
-    "GDELT conflict-coded pulse: 4 material conflict events / 18 total",
+    "WTI live threat pressure: 4.16/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: -6.6%",
     "World Bank GDP growth: 1.9%"
   ],
   "forecast": {
-    "score": 0.1784,
-    "delta": -0.0518,
-    "rank": 16,
-    "forecast_as_of": "2026-12-27",
+    "score": 0.0852,
+    "delta": -0.0932,
+    "rank": 22,
+    "forecast_as_of": "2026-12-28",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "8d290ed52bc8cb41e061038c3a7e68f3f5a6dcf6a6fc2542aab9a658008ead96"
+  "source_snapshot_hash": "d527998fb92a8460b05539156a7e112f168f329e602995545987a18680124ac0"
 }

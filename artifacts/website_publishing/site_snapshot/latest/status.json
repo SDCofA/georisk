@@ -1,20 +1,20 @@
 {
   "status": "ok",
   "freshness_tier": "fresh",
-  "published_at": "2026-12-27T11:28:09.511886+00:00",
-  "forecast_as_of": "2026-12-27",
+  "published_at": "2026-12-28T13:43:14.625705+00:00",
+  "forecast_as_of": "2026-12-28",
   "baseline_used": false,
   "coverage_count": 60,
   "predicted_conflict": {
-    "label": "Iran",
+    "label": "Lebanon",
     "countries": [
       {
-        "iso3": "IRN",
-        "country_name": "Iran"
+        "iso3": "LBN",
+        "country_name": "Lebanon"
       }
     ],
-    "summary": "Iran leads the 60-nation 30-day open-data onset watch at 74.0% as of 2026-12-27 (GDELT 2.0 + World Bank WDI + live WTI).",
-    "report_slug": "irn-latest",
+    "summary": "Lebanon leads the 60-nation 30-day open-data onset watch at 72.2% as of 2026-12-28 (GDELT 2.0 + World Bank WDI + live WTI).",
+    "report_slug": "lbn-latest",
     "reason_source": "open_live_feeds",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
@@ -25,8 +25,8 @@
   "no_clear_leader": false,
   "publish_threshold": 0.15,
   "alert_threshold": 0.35,
-  "lead_country_iso3": "IRN",
-  "lead_country_name": "Iran",
+  "lead_country_iso3": "LBN",
+  "lead_country_name": "Lebanon",
   "prediction_file": "artifacts/website_publishing/site_snapshot/latest/forecast_snapshot.json",
   "lead_tie_count": 1
 }

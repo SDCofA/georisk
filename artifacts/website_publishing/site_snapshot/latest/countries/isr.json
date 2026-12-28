@@ -3,28 +3,28 @@
   "country_name": "Israel",
   "region_name": "Middle East",
   "report_slug": "isr-latest",
-  "summary": "Israel carries an open-data 30-day conflict-onset estimate of 39.6% as of 2026-12-27, driven by live WTI pressure (5.55/10) and GDELT conflict activity.",
+  "summary": "Israel carries an open-data 30-day conflict-onset estimate of 33.1% as of 2026-12-28, driven by live WTI pressure (5.18/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-27: live WTI reading 5.55 (ELEVATED).",
-    "GDELT 2.0 live batch: 23 conflict-coded events observed.",
-    "Latest attributed headline: Israeli protest against new government turns violent as Eisenkot warns against incitement - NPR"
+    "Snapshot 2026-12-28: live WTI reading 5.18 (ELEVATED).",
+    "GDELT 2.0 live batch: 19 conflict-coded events observed.",
+    "Latest attributed headline: Report: Turkey upped Hamas head's security at end of Netanyahu tenure due to intel on hit attempt - The Times of Israel"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 5.55/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 23 material conflict events / 48 total",
+    "WTI live threat pressure: 5.18/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 19 material conflict events / 35 total",
     "World Bank CPI inflation: 3.0%",
     "World Bank GDP growth: 3.5%"
   ],
   "forecast": {
-    "score": 0.3958,
-    "delta": 0.1311,
-    "rank": 7,
-    "forecast_as_of": "2026-12-27",
+    "score": 0.3311,
+    "delta": -0.0647,
+    "rank": 4,
+    "forecast_as_of": "2026-12-28",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "8d290ed52bc8cb41e061038c3a7e68f3f5a6dcf6a6fc2542aab9a658008ead96"
+  "source_snapshot_hash": "d527998fb92a8460b05539156a7e112f168f329e602995545987a18680124ac0"
 }

@@ -3,26 +3,26 @@
   "country_name": "Syria",
   "region_name": "Middle East",
   "report_slug": "syr-latest",
-  "summary": "Syria carries an open-data 30-day conflict-onset estimate of 34.9% as of 2026-12-27, driven by live WTI pressure (6.75/10) and GDELT conflict activity.",
+  "summary": "Syria carries an open-data 30-day conflict-onset estimate of 9.2% as of 2026-12-28, driven by live WTI pressure (3.87/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-27: live WTI reading 6.75 (ELEVATED).",
+    "Snapshot 2026-12-28: live WTI reading 3.87 (STABLE).",
     "GDELT 2.0 live batch: 1 conflict-coded events observed.",
-    "Latest attributed headline: Israel weighs Mount Hermon withdrawal in potential security agreement with Syria - The Jerusalem Post"
+    "Latest attributed headline: Shafaq News..ISX weekly trading tops $5.2M - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 6.75/10 (14 recent signals)",
-    "GDELT conflict-coded pulse: 1 material conflict events / 3 total"
+    "WTI live threat pressure: 3.87/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 1 material conflict events / 1 total"
   ],
   "forecast": {
-    "score": 0.3494,
-    "delta": 0.2053,
-    "rank": 8,
-    "forecast_as_of": "2026-12-27",
+    "score": 0.0918,
+    "delta": -0.2576,
+    "rank": 20,
+    "forecast_as_of": "2026-12-28",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "8d290ed52bc8cb41e061038c3a7e68f3f5a6dcf6a6fc2542aab9a658008ead96"
+  "source_snapshot_hash": "d527998fb92a8460b05539156a7e112f168f329e602995545987a18680124ac0"
 }
