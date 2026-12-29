@@ -3,28 +3,28 @@
   "country_name": "Afghanistan",
   "region_name": "Asia",
   "report_slug": "afg-latest",
-  "summary": "Afghanistan carries an open-data 30-day conflict-onset estimate of 8.5% as of 2026-12-28, driven by live WTI pressure (4.16/10) and GDELT conflict activity.",
+  "summary": "Afghanistan carries an open-data 30-day conflict-onset estimate of 6.9% as of 2026-12-29, driven by live WTI pressure (3.77/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-28: live WTI reading 4.16 (ELEVATED).",
+    "Snapshot 2026-12-29: live WTI reading 3.77 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Afghanistan Is Not What the West Thinks It Is | Opinion - Newsweek"
+    "Latest attributed headline: Today in History: December 28, U.S. Afghan war formally ends - WTOP News"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 4.16/10 (15 recent signals)",
+    "WTI live threat pressure: 3.77/10 (15 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: -6.6%",
     "World Bank GDP growth: 1.9%"
   ],
   "forecast": {
-    "score": 0.0852,
-    "delta": -0.0932,
-    "rank": 22,
-    "forecast_as_of": "2026-12-28",
+    "score": 0.0692,
+    "delta": -0.016,
+    "rank": 27,
+    "forecast_as_of": "2026-12-29",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "d527998fb92a8460b05539156a7e112f168f329e602995545987a18680124ac0"
+  "source_snapshot_hash": "d9ab6a2022401d759b18a2fe045f6fd8c41379586665ef47e969fe719926d585"
 }

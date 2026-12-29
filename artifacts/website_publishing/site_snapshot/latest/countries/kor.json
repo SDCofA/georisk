@@ -3,28 +3,28 @@
   "country_name": "South Korea",
   "region_name": "Asia",
   "report_slug": "kor-latest",
-  "summary": "South Korea carries an open-data 30-day conflict-onset estimate of 1.5% as of 2026-12-28, driven by live WTI pressure (1.00/10) and GDELT conflict activity.",
+  "summary": "South Korea carries an open-data 30-day conflict-onset estimate of 1.9% as of 2026-12-29, driven by live WTI pressure (1.00/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-28: live WTI reading 1.00 (STABLE).",
-    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: GT Voice: S.Korea\u2019s memory chip advances bode well for regional cooperation - Global Times"
+    "Snapshot 2026-12-29: live WTI reading 1.00 (STABLE).",
+    "GDELT 2.0 live batch: 1 conflict-coded events observed.",
+    "Latest attributed headline: South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll - The Mighty 790 KFGO"
   ],
   "top_drivers": [
     "WTI live threat pressure: 1.00/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 0 material conflict events / 2 total",
+    "GDELT conflict-coded pulse: 1 material conflict events / 1 total",
     "World Bank CPI inflation: 2.1%",
     "World Bank GDP growth: 1.1%"
   ],
   "forecast": {
-    "score": 0.0147,
-    "delta": -0.0661,
-    "rank": 60,
-    "forecast_as_of": "2026-12-28",
+    "score": 0.0188,
+    "delta": 0.0041,
+    "rank": 55,
+    "forecast_as_of": "2026-12-29",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "d527998fb92a8460b05539156a7e112f168f329e602995545987a18680124ac0"
+  "source_snapshot_hash": "d9ab6a2022401d759b18a2fe045f6fd8c41379586665ef47e969fe719926d585"
 }

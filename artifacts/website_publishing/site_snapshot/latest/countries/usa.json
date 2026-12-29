@@ -3,28 +3,28 @@
   "country_name": "United States",
   "region_name": "Americas",
   "report_slug": "usa-latest",
-  "summary": "United States carries an open-data 30-day conflict-onset estimate of 23.8% as of 2026-12-28, driven by live WTI pressure (3.57/10) and GDELT conflict activity.",
+  "summary": "United States carries an open-data 30-day conflict-onset estimate of 68.9% as of 2026-12-29, driven by live WTI pressure (6.61/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-28: live WTI reading 3.57 (STABLE).",
-    "GDELT 2.0 live batch: 74 conflict-coded events observed.",
-    "Latest attributed headline: Why U.S. Growth May Miss the 2.3% Consensus in 2027 But Still Deliver a Good Outcome? - Substack"
+    "Snapshot 2026-12-29: live WTI reading 6.61 (ELEVATED).",
+    "GDELT 2.0 live batch: 128 conflict-coded events observed.",
+    "Latest attributed headline: Were Cuba\u2019s drones actually a national security threat to the United States? | Editors Call - The Hill"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 3.57/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 74 material conflict events / 249 total",
+    "WTI live threat pressure: 6.61/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 128 material conflict events / 366 total",
     "World Bank CPI inflation: 2.9%",
     "World Bank GDP growth: 2.2%"
   ],
   "forecast": {
-    "score": 0.2385,
-    "delta": 0.0796,
-    "rank": 8,
-    "forecast_as_of": "2026-12-28",
+    "score": 0.6894,
+    "delta": 0.4509,
+    "rank": 1,
+    "forecast_as_of": "2026-12-29",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "d527998fb92a8460b05539156a7e112f168f329e602995545987a18680124ac0"
+  "source_snapshot_hash": "d9ab6a2022401d759b18a2fe045f6fd8c41379586665ef47e969fe719926d585"
 }

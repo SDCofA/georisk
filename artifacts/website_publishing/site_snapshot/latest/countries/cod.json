@@ -3,11 +3,11 @@
   "country_name": "DR Congo",
   "region_name": "Africa",
   "report_slug": "cod-latest",
-  "summary": "DR Congo carries an open-data 30-day conflict-onset estimate of 1.5% as of 2026-12-28, driven by live WTI pressure (1.00/10) and GDELT conflict activity.",
+  "summary": "DR Congo carries an open-data 30-day conflict-onset estimate of 1.5% as of 2026-12-29, driven by live WTI pressure (1.00/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-28: live WTI reading 1.00 (STABLE).",
+    "Snapshot 2026-12-29: live WTI reading 1.00 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Security Council LIVE: Continued fighting in DR Congo impacts Ebola response - UN News"
+    "Latest attributed headline: Democratic Republic of Congo | AfDB - African Development Bank Group"
   ],
   "top_drivers": [
     "WTI live threat pressure: 1.00/10 (15 recent signals)",
@@ -16,14 +16,14 @@
   ],
   "forecast": {
     "score": 0.0147,
-    "delta": -0.0705,
+    "delta": 0.0,
     "rank": 56,
-    "forecast_as_of": "2026-12-28",
+    "forecast_as_of": "2026-12-29",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "d527998fb92a8460b05539156a7e112f168f329e602995545987a18680124ac0"
+  "source_snapshot_hash": "d9ab6a2022401d759b18a2fe045f6fd8c41379586665ef47e969fe719926d585"
 }

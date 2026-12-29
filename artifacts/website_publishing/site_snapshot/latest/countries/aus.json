@@ -3,28 +3,28 @@
   "country_name": "Australia",
   "region_name": "Oceania",
   "report_slug": "aus-latest",
-  "summary": "Australia carries an open-data 30-day conflict-onset estimate of 5.1% as of 2026-12-28, driven by live WTI pressure (2.08/10) and GDELT conflict activity.",
+  "summary": "Australia carries an open-data 30-day conflict-onset estimate of 16.4% as of 2026-12-29, driven by live WTI pressure (5.02/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-28: live WTI reading 2.08 (STABLE).",
-    "GDELT 2.0 live batch: 5 conflict-coded events observed.",
-    "Latest attributed headline: Like Australia, New Zealand must get serious about security - The Post NZ"
+    "Snapshot 2026-12-29: live WTI reading 5.02 (ELEVATED).",
+    "GDELT 2.0 live batch: 1 conflict-coded events observed.",
+    "Latest attributed headline: Australia says criminal groups, not state actors, are behind a wave of cyberattacks - WHEC.com"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 2.08/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 5 material conflict events / 5 total",
+    "WTI live threat pressure: 5.02/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 1 material conflict events / 14 total",
     "World Bank CPI inflation: 2.9%",
     "World Bank GDP growth: 1.6%"
   ],
   "forecast": {
-    "score": 0.0505,
-    "delta": 0.0017,
-    "rank": 34,
-    "forecast_as_of": "2026-12-28",
+    "score": 0.1645,
+    "delta": 0.114,
+    "rank": 16,
+    "forecast_as_of": "2026-12-29",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "d527998fb92a8460b05539156a7e112f168f329e602995545987a18680124ac0"
+  "source_snapshot_hash": "d9ab6a2022401d759b18a2fe045f6fd8c41379586665ef47e969fe719926d585"
 }

@@ -3,28 +3,28 @@
   "country_name": "Japan",
   "region_name": "Asia",
   "report_slug": "jpn-latest",
-  "summary": "Japan carries an open-data 30-day conflict-onset estimate of 4.0% as of 2026-12-28, driven by live WTI pressure (2.08/10) and GDELT conflict activity.",
+  "summary": "Japan carries an open-data 30-day conflict-onset estimate of 2.4% as of 2026-12-29, driven by live WTI pressure (1.00/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-28: live WTI reading 2.08 (STABLE).",
-    "GDELT 2.0 live batch: 2 conflict-coded events observed.",
-    "Latest attributed headline: Japan, Inc. can thrive in the age of AI - Noahpinion"
+    "Snapshot 2026-12-29: live WTI reading 1.00 (STABLE).",
+    "GDELT 2.0 live batch: 3 conflict-coded events observed.",
+    "Latest attributed headline: New Japan Education Min. Takagai Vows Clean Politics - Nippon.com"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 2.08/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 2 material conflict events / 11 total",
+    "WTI live threat pressure: 1.00/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 3 material conflict events / 4 total",
     "World Bank CPI inflation: 3.2%",
     "World Bank GDP growth: 1.2%"
   ],
   "forecast": {
-    "score": 0.0398,
-    "delta": 0.0136,
-    "rank": 42,
-    "forecast_as_of": "2026-12-28",
+    "score": 0.024,
+    "delta": -0.0158,
+    "rank": 49,
+    "forecast_as_of": "2026-12-29",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "d527998fb92a8460b05539156a7e112f168f329e602995545987a18680124ac0"
+  "source_snapshot_hash": "d9ab6a2022401d759b18a2fe045f6fd8c41379586665ef47e969fe719926d585"
 }

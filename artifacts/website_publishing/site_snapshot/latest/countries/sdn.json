@@ -3,27 +3,27 @@
   "country_name": "Sudan",
   "region_name": "Africa",
   "report_slug": "sdn-latest",
-  "summary": "Sudan carries an open-data 30-day conflict-onset estimate of 22.1% as of 2026-12-28, driven by live WTI pressure (6.08/10) and GDELT conflict activity.",
+  "summary": "Sudan carries an open-data 30-day conflict-onset estimate of 26.6% as of 2026-12-29, driven by live WTI pressure (6.50/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-28: live WTI reading 6.08 (ELEVATED).",
+    "Snapshot 2026-12-29: live WTI reading 6.50 (ELEVATED).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Sudanese Nutritional Supplements Association (SNNPA): A Step Towards Establishing A National Industry That Harnesses Sud - Mena FN"
+    "Latest attributed headline: Security Council LIVE: \u2018Devastating consequences\u2019 for civilians as conflict in Sudan threatens to spread - UN News"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 6.08/10 (15 recent signals)",
+    "WTI live threat pressure: 6.50/10 (15 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank GDP growth: 3.1%"
   ],
   "forecast": {
-    "score": 0.221,
-    "delta": -0.101,
-    "rank": 9,
-    "forecast_as_of": "2026-12-28",
+    "score": 0.2658,
+    "delta": 0.0448,
+    "rank": 6,
+    "forecast_as_of": "2026-12-29",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "d527998fb92a8460b05539156a7e112f168f329e602995545987a18680124ac0"
+  "source_snapshot_hash": "d9ab6a2022401d759b18a2fe045f6fd8c41379586665ef47e969fe719926d585"
 }

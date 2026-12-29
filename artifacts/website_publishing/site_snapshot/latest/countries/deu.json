@@ -3,28 +3,28 @@
   "country_name": "Germany",
   "region_name": "Europe",
   "report_slug": "deu-latest",
-  "summary": "Germany carries an open-data 30-day conflict-onset estimate of 3.7% as of 2026-12-28, driven by live WTI pressure (1.95/10) and GDELT conflict activity.",
+  "summary": "Germany carries an open-data 30-day conflict-onset estimate of 6.0% as of 2026-12-29, driven by live WTI pressure (3.51/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-28: live WTI reading 1.95 (STABLE).",
-    "GDELT 2.0 live batch: 2 conflict-coded events observed.",
-    "Latest attributed headline: Germany news: Second homophobic attack reported in Berlin within a week - DW.com"
+    "Snapshot 2026-12-29: live WTI reading 3.51 (STABLE).",
+    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
+    "Latest attributed headline: How did Germany end up importing more machinery from China than it exports? - South China Morning Post"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 1.95/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 2 material conflict events / 5 total",
+    "WTI live threat pressure: 3.51/10 (11 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 2 total",
     "World Bank CPI inflation: 2.2%",
     "World Bank GDP growth: 0.2%"
   ],
   "forecast": {
-    "score": 0.037,
-    "delta": 0.003,
-    "rank": 44,
-    "forecast_as_of": "2026-12-28",
+    "score": 0.0601,
+    "delta": 0.0231,
+    "rank": 31,
+    "forecast_as_of": "2026-12-29",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "d527998fb92a8460b05539156a7e112f168f329e602995545987a18680124ac0"
+  "source_snapshot_hash": "d9ab6a2022401d759b18a2fe045f6fd8c41379586665ef47e969fe719926d585"
 }

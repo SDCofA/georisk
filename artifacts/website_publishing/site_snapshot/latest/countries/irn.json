@@ -3,28 +3,28 @@
   "country_name": "Iran",
   "region_name": "Middle East",
   "report_slug": "irn-latest",
-  "summary": "Iran carries an open-data 30-day conflict-onset estimate of 35.6% as of 2026-12-28, driven by live WTI pressure (3.03/10) and GDELT conflict activity.",
+  "summary": "Iran carries an open-data 30-day conflict-onset estimate of 60.9% as of 2026-12-29, driven by live WTI pressure (5.18/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-28: live WTI reading 3.03 (STABLE).",
-    "GDELT 2.0 live batch: 17 conflict-coded events observed.",
-    "Latest attributed headline: Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad - The Hill"
+    "Snapshot 2026-12-29: live WTI reading 5.18 (ELEVATED).",
+    "GDELT 2.0 live batch: 9 conflict-coded events observed.",
+    "Latest attributed headline: In Cuba, the White House could have a simpler economic picture than in Iran - Yahoo Finance"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 3.03/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 17 material conflict events / 38 total",
+    "WTI live threat pressure: 5.18/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 9 material conflict events / 15 total",
     "World Bank CPI inflation: 42.2%",
     "World Bank GDP growth: -1.0%"
   ],
   "forecast": {
-    "score": 0.3563,
-    "delta": -0.384,
+    "score": 0.6092,
+    "delta": 0.2529,
     "rank": 2,
-    "forecast_as_of": "2026-12-28",
+    "forecast_as_of": "2026-12-29",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "d527998fb92a8460b05539156a7e112f168f329e602995545987a18680124ac0"
+  "source_snapshot_hash": "d9ab6a2022401d759b18a2fe045f6fd8c41379586665ef47e969fe719926d585"
 }

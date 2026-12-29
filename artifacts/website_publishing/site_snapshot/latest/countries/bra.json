@@ -3,28 +3,28 @@
   "country_name": "Brazil",
   "region_name": "Americas",
   "report_slug": "bra-latest",
-  "summary": "Brazil carries an open-data 30-day conflict-onset estimate of 1.5% as of 2026-12-28, driven by live WTI pressure (1.00/10) and GDELT conflict activity.",
+  "summary": "Brazil carries an open-data 30-day conflict-onset estimate of 4.6% as of 2026-12-29, driven by live WTI pressure (3.03/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-28: live WTI reading 1.00 (STABLE).",
+    "Snapshot 2026-12-29: live WTI reading 3.03 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: The challenges after a historic turnaround in Brazil - International Viewpoint"
+    "Latest attributed headline: Trump tensions and economy loom large as Brazil\u2019s Lula begins fourth term - The Japan Times"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 1.00/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 0 material conflict events / 6 total",
+    "WTI live threat pressure: 3.03/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 5.0%",
     "World Bank GDP growth: 2.3%"
   ],
   "forecast": {
-    "score": 0.0147,
-    "delta": -0.1036,
-    "rank": 55,
-    "forecast_as_of": "2026-12-28",
+    "score": 0.0462,
+    "delta": 0.0315,
+    "rank": 36,
+    "forecast_as_of": "2026-12-29",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "d527998fb92a8460b05539156a7e112f168f329e602995545987a18680124ac0"
+  "source_snapshot_hash": "d9ab6a2022401d759b18a2fe045f6fd8c41379586665ef47e969fe719926d585"
 }

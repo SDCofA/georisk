@@ -3,26 +3,26 @@
   "country_name": "Taiwan",
   "region_name": "Asia",
   "report_slug": "twn-latest",
-  "summary": "Taiwan carries an open-data 30-day conflict-onset estimate of 16.4% as of 2026-12-28, driven by live WTI pressure (5.02/10) and GDELT conflict activity.",
+  "summary": "Taiwan carries an open-data 30-day conflict-onset estimate of 6.3% as of 2026-12-29, driven by live WTI pressure (2.92/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-28: live WTI reading 5.02 (ELEVATED).",
-    "GDELT 2.0 live batch: 1 conflict-coded events observed.",
-    "Latest attributed headline: Why Taiwan matters to America's national security as experts weigh threats from China - Fox News"
+    "Snapshot 2026-12-29: live WTI reading 2.92 (STABLE).",
+    "GDELT 2.0 live batch: 2 conflict-coded events observed.",
+    "Latest attributed headline: Taiwan Rejects Trump\u2019s Claim That Island Is Part of China - The New York Times"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 5.02/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 1 material conflict events / 4 total"
+    "WTI live threat pressure: 2.92/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 2 material conflict events / 3 total"
   ],
   "forecast": {
-    "score": 0.1645,
-    "delta": 0.132,
-    "rank": 13,
-    "forecast_as_of": "2026-12-28",
+    "score": 0.0632,
+    "delta": -0.1013,
+    "rank": 29,
+    "forecast_as_of": "2026-12-29",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "d527998fb92a8460b05539156a7e112f168f329e602995545987a18680124ac0"
+  "source_snapshot_hash": "d9ab6a2022401d759b18a2fe045f6fd8c41379586665ef47e969fe719926d585"
 }

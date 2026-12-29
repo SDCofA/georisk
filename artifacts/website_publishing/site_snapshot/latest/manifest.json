@@ -1,25 +1,25 @@
 {
   "schema_version": "1.1.0",
-  "snapshot_id": "site_snapshot-2026-12-28",
-  "published_at": "2026-12-28T13:43:14.625705Z",
-  "fresh_until": "2027-01-07T13:43:14.625705Z",
-  "stale_after": "2027-01-18T13:43:14.625705Z",
+  "snapshot_id": "site_snapshot-2026-12-29",
+  "published_at": "2026-12-29T13:07:47.783578Z",
+  "fresh_until": "2027-01-08T13:07:47.783578Z",
+  "stale_after": "2027-01-19T13:07:47.783578Z",
   "baseline_used": false,
-  "forecast_as_of": "2026-12-28",
-  "generated_at": "2026-12-28T13:43:14.625705Z",
+  "forecast_as_of": "2026-12-29",
+  "generated_at": "2026-12-29T13:07:47.783578Z",
   "coverage_count": 60,
-  "top_country_iso3": "LBN",
-  "top_country_name": "Lebanon",
+  "top_country_iso3": "USA",
+  "top_country_name": "United States",
   "predicted_conflict": {
-    "label": "Lebanon",
+    "label": "United States",
     "countries": [
       {
-        "iso3": "LBN",
-        "country_name": "Lebanon"
+        "iso3": "USA",
+        "country_name": "United States"
       }
     ],
-    "summary": "Lebanon leads the 60-nation 30-day open-data onset watch at 72.2% as of 2026-12-28 (GDELT 2.0 + World Bank WDI + live WTI).",
-    "report_slug": "lbn-latest",
+    "summary": "United States leads the 60-nation 30-day open-data onset watch at 68.9% as of 2026-12-29 (GDELT 2.0 + World Bank WDI + live WTI).",
+    "report_slug": "usa-latest",
     "reason_source": "open_live_feeds",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
@@ -28,17 +28,17 @@
   "alert_type": "Elevated Onset Watch",
   "model_status": "open_live_production",
   "no_clear_leader": false,
-  "source_snapshot_hash": "d527998fb92a8460b05539156a7e112f168f329e602995545987a18680124ac0",
+  "source_snapshot_hash": "d9ab6a2022401d759b18a2fe045f6fd8c41379586665ef47e969fe719926d585",
   "provenance": {
     "onset": {
       "training": {
         "run_name": "open_gdelt_wdi_logit_30d_v2",
         "artifact_path": "scripts/refresh_open_snapshot.py",
-        "completed_at": "2026-12-28T13:43:14.625705Z",
+        "completed_at": "2026-12-29T13:07:47.783578Z",
         "model_name": "open_logit"
       },
       "sources": {
-        "gdelt_export": "http://data.gdeltproject.org/gdeltv2/20261228134500.export.CSV.zip",
+        "gdelt_export": "http://data.gdeltproject.org/gdeltv2/20261229131500.export.CSV.zip",
         "world_bank_wdi": "https://api.worldbank.org/v2",
         "sdcofa_wti": "https://raw.githubusercontent.com/SDCofA/world-threat-index/main/wti_data.json"
       }

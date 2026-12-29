@@ -3,28 +3,28 @@
   "country_name": "Pakistan",
   "region_name": "Asia",
   "report_slug": "pak-latest",
-  "summary": "Pakistan carries an open-data 30-day conflict-onset estimate of 4.3% as of 2026-12-28, driven by live WTI pressure (2.92/10) and GDELT conflict activity.",
+  "summary": "Pakistan carries an open-data 30-day conflict-onset estimate of 3.7% as of 2026-12-29, driven by live WTI pressure (1.95/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-28: live WTI reading 2.92 (STABLE).",
-    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Pakistan: Navigating internal fault lines, regional conflicts, and economic reality - The Pioneer"
+    "Snapshot 2026-12-29: live WTI reading 1.95 (STABLE).",
+    "GDELT 2.0 live batch: 2 conflict-coded events observed.",
+    "Latest attributed headline: Who killed Benazir Bhutto? 19 years later, Pakistan still has no answers - Ynetnews"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 2.92/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 0 material conflict events / 2 total",
+    "WTI live threat pressure: 1.95/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 2 material conflict events / 13 total",
     "World Bank CPI inflation: 3.5%",
     "World Bank GDP growth: 3.7%"
   ],
   "forecast": {
-    "score": 0.0434,
-    "delta": -0.3902,
-    "rank": 40,
-    "forecast_as_of": "2026-12-28",
+    "score": 0.037,
+    "delta": -0.0064,
+    "rank": 42,
+    "forecast_as_of": "2026-12-29",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "d527998fb92a8460b05539156a7e112f168f329e602995545987a18680124ac0"
+  "source_snapshot_hash": "d9ab6a2022401d759b18a2fe045f6fd8c41379586665ef47e969fe719926d585"
 }

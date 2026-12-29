@@ -3,9 +3,9 @@
   "country_name": "Poland",
   "region_name": "Europe",
   "report_slug": "pol-latest",
-  "summary": "Poland carries an open-data 30-day conflict-onset estimate of 9.8% as of 2026-12-28, driven by live WTI pressure (4.43/10) and GDELT conflict activity.",
+  "summary": "Poland carries an open-data 30-day conflict-onset estimate of 9.8% as of 2026-12-29, driven by live WTI pressure (4.43/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-28: live WTI reading 4.43 (ELEVATED).",
+    "Snapshot 2026-12-29: live WTI reading 4.43 (ELEVATED).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
     "Latest attributed headline: Poland enters election year with no room for new spending as growth slows to 3% - IntelliNews"
   ],
@@ -17,14 +17,14 @@
   ],
   "forecast": {
     "score": 0.0983,
-    "delta": 0.0836,
-    "rank": 16,
-    "forecast_as_of": "2026-12-28",
+    "delta": 0.0,
+    "rank": 22,
+    "forecast_as_of": "2026-12-29",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "d527998fb92a8460b05539156a7e112f168f329e602995545987a18680124ac0"
+  "source_snapshot_hash": "d9ab6a2022401d759b18a2fe045f6fd8c41379586665ef47e969fe719926d585"
 }

@@ -3,28 +3,28 @@
   "country_name": "Armenia",
   "region_name": "Caucasus",
   "report_slug": "arm-latest",
-  "summary": "Armenia carries an open-data 30-day conflict-onset estimate of 16.9% as of 2026-12-28, driven by live WTI pressure (5.50/10) and GDELT conflict activity.",
+  "summary": "Armenia carries an open-data 30-day conflict-onset estimate of 25.0% as of 2026-12-29, driven by live WTI pressure (5.50/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-28: live WTI reading 5.50 (ELEVATED).",
-    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
+    "Snapshot 2026-12-29: live WTI reading 5.50 (ELEVATED).",
+    "GDELT 2.0 live batch: 3 conflict-coded events observed.",
     "Latest attributed headline: Armenian Security Chief Asks Russia If It Plans to Bomb Yerevan - Kyiv Post"
   ],
   "top_drivers": [
     "WTI live threat pressure: 5.50/10 (9 recent signals)",
-    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
+    "GDELT conflict-coded pulse: 3 material conflict events / 70 total",
     "World Bank CPI inflation: 3.3%",
     "World Bank GDP growth: 7.1%"
   ],
   "forecast": {
-    "score": 0.1685,
-    "delta": 0.1414,
-    "rank": 12,
-    "forecast_as_of": "2026-12-28",
+    "score": 0.2503,
+    "delta": 0.0818,
+    "rank": 8,
+    "forecast_as_of": "2026-12-29",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "d527998fb92a8460b05539156a7e112f168f329e602995545987a18680124ac0"
+  "source_snapshot_hash": "d9ab6a2022401d759b18a2fe045f6fd8c41379586665ef47e969fe719926d585"
 }

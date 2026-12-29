@@ -3,28 +3,28 @@
   "country_name": "Bangladesh",
   "region_name": "Asia",
   "report_slug": "bgd-latest",
-  "summary": "Bangladesh carries an open-data 30-day conflict-onset estimate of 15.4% as of 2026-12-28, driven by live WTI pressure (3.77/10) and GDELT conflict activity.",
+  "summary": "Bangladesh carries an open-data 30-day conflict-onset estimate of 7.7% as of 2026-12-29, driven by live WTI pressure (2.08/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-28: live WTI reading 3.77 (STABLE).",
-    "GDELT 2.0 live batch: 10 conflict-coded events observed.",
-    "Latest attributed headline: Why Sheikh Hasina wants to return to Bangladesh despite a death sentence - Al Jazeera"
+    "Snapshot 2026-12-29: live WTI reading 2.08 (STABLE).",
+    "GDELT 2.0 live batch: 18 conflict-coded events observed.",
+    "Latest attributed headline: Sheikh Hasina's failed return threatens India's Bangladesh reset - Reuters"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 3.77/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 10 material conflict events / 17 total",
+    "WTI live threat pressure: 2.08/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 18 material conflict events / 59 total",
     "World Bank CPI inflation: 8.8%",
     "World Bank GDP growth: 3.5%"
   ],
   "forecast": {
-    "score": 0.1538,
-    "delta": -0.2945,
-    "rank": 14,
-    "forecast_as_of": "2026-12-28",
+    "score": 0.0766,
+    "delta": -0.0772,
+    "rank": 26,
+    "forecast_as_of": "2026-12-29",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "d527998fb92a8460b05539156a7e112f168f329e602995545987a18680124ac0"
+  "source_snapshot_hash": "d9ab6a2022401d759b18a2fe045f6fd8c41379586665ef47e969fe719926d585"
 }
