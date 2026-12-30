@@ -3,9 +3,9 @@
   "country_name": "Moldova",
   "region_name": "Europe",
   "report_slug": "mda-latest",
-  "summary": "Moldova carries an open-data 30-day conflict-onset estimate of 2.2% as of 2026-12-29, driven by live WTI pressure (1.69/10) and GDELT conflict activity.",
+  "summary": "Moldova carries an open-data 30-day conflict-onset estimate of 2.2% as of 2026-12-30, driven by live WTI pressure (1.69/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-29: live WTI reading 1.69 (STABLE).",
+    "Snapshot 2026-12-30: live WTI reading 1.69 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
     "Latest attributed headline: Moldova\u2019s European Future Begins at Home - Carnegie Endowment for International Peace"
   ],
@@ -18,13 +18,13 @@
   "forecast": {
     "score": 0.0218,
     "delta": 0.0,
-    "rank": 51,
-    "forecast_as_of": "2026-12-29",
+    "rank": 54,
+    "forecast_as_of": "2026-12-30",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "d9ab6a2022401d759b18a2fe045f6fd8c41379586665ef47e969fe719926d585"
+  "source_snapshot_hash": "142c4d007b914ae0da63236fcf02641ba2f21862333d72dd1526f8a1eb99b03b"
 }

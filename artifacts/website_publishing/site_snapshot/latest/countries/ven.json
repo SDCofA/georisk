@@ -3,28 +3,28 @@
   "country_name": "Venezuela",
   "region_name": "Americas",
   "report_slug": "ven-latest",
-  "summary": "Venezuela carries an open-data 30-day conflict-onset estimate of 34.0% as of 2026-12-29, driven by live WTI pressure (4.61/10) and GDELT conflict activity.",
+  "summary": "Venezuela carries an open-data 30-day conflict-onset estimate of 57.7% as of 2026-12-30, driven by live WTI pressure (6.72/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-29: live WTI reading 4.61 (ELEVATED).",
-    "GDELT 2.0 live batch: 1 conflict-coded events observed.",
-    "Latest attributed headline: Unclear What Comes Next For Cuba\u2019s Leaders - The New York Times"
+    "Snapshot 2026-12-30: live WTI reading 6.72 (ELEVATED).",
+    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
+    "Latest attributed headline: Why US strike on Cuba won't play out like its attack on Venezuela - BBC"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 4.61/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 1 material conflict events / 3 total",
+    "WTI live threat pressure: 6.72/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 1 total",
     "World Bank CPI inflation: 252.0%",
     "World Bank GDP growth: 1.6%"
   ],
   "forecast": {
-    "score": 0.3401,
-    "delta": 0.0139,
-    "rank": 4,
-    "forecast_as_of": "2026-12-29",
+    "score": 0.5773,
+    "delta": 0.2372,
+    "rank": 3,
+    "forecast_as_of": "2026-12-30",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "d9ab6a2022401d759b18a2fe045f6fd8c41379586665ef47e969fe719926d585"
+  "source_snapshot_hash": "142c4d007b914ae0da63236fcf02641ba2f21862333d72dd1526f8a1eb99b03b"
 }

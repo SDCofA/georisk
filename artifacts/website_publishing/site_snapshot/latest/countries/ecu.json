@@ -3,28 +3,28 @@
   "country_name": "Ecuador",
   "region_name": "Americas",
   "report_slug": "ecu-latest",
-  "summary": "Ecuador carries an open-data 30-day conflict-onset estimate of 1.5% as of 2026-12-29, driven by live WTI pressure (1.00/10) and GDELT conflict activity.",
+  "summary": "Ecuador carries an open-data 30-day conflict-onset estimate of 15.4% as of 2026-12-30, driven by live WTI pressure (5.32/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-29: live WTI reading 1.00 (STABLE).",
+    "Snapshot 2026-12-30: live WTI reading 5.32 (ELEVATED).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Ecuador - Crops, Livestock, Fisheries - Britannica"
+    "Latest attributed headline: Ecuador says no citizen data was leaked after cyberattack, but ID and passport services remain suspended - Latin Times"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 1.00/10 (9 recent signals)",
+    "WTI live threat pressure: 5.32/10 (11 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 0.7%",
     "World Bank GDP growth: 3.7%"
   ],
   "forecast": {
-    "score": 0.0147,
-    "delta": 0.0,
-    "rank": 57,
-    "forecast_as_of": "2026-12-29",
+    "score": 0.1544,
+    "delta": 0.1397,
+    "rank": 20,
+    "forecast_as_of": "2026-12-30",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "d9ab6a2022401d759b18a2fe045f6fd8c41379586665ef47e969fe719926d585"
+  "source_snapshot_hash": "142c4d007b914ae0da63236fcf02641ba2f21862333d72dd1526f8a1eb99b03b"
 }

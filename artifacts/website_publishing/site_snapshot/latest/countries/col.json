@@ -3,28 +3,28 @@
   "country_name": "Colombia",
   "region_name": "Americas",
   "report_slug": "col-latest",
-  "summary": "Colombia carries an open-data 30-day conflict-onset estimate of 21.1% as of 2026-12-29, driven by live WTI pressure (5.55/10) and GDELT conflict activity.",
+  "summary": "Colombia carries an open-data 30-day conflict-onset estimate of 13.9% as of 2026-12-30, driven by live WTI pressure (5.10/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-29: live WTI reading 5.55 (ELEVATED).",
-    "GDELT 2.0 live batch: 1 conflict-coded events observed.",
-    "Latest attributed headline: De la Espriella Urges Private Sector to Hire Workers Affected by Colombia\u2019s Budget Cuts - ColombiaOne.com"
+    "Snapshot 2026-12-30: live WTI reading 5.10 (ELEVATED).",
+    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
+    "Latest attributed headline: Colombia\u2019s Inflation Expected to Keep Rising Through First Half of 2027 - ColombiaOne.com"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 5.55/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 1 material conflict events / 1 total",
+    "WTI live threat pressure: 5.10/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 5.1%",
     "World Bank GDP growth: 2.6%"
   ],
   "forecast": {
-    "score": 0.2112,
-    "delta": 0.1721,
-    "rank": 9,
-    "forecast_as_of": "2026-12-29",
+    "score": 0.1385,
+    "delta": -0.0727,
+    "rank": 22,
+    "forecast_as_of": "2026-12-30",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "d9ab6a2022401d759b18a2fe045f6fd8c41379586665ef47e969fe719926d585"
+  "source_snapshot_hash": "142c4d007b914ae0da63236fcf02641ba2f21862333d72dd1526f8a1eb99b03b"
 }

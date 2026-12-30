@@ -3,28 +3,28 @@
   "country_name": "Greece",
   "region_name": "Europe",
   "report_slug": "grc-latest",
-  "summary": "Greece carries an open-data 30-day conflict-onset estimate of 9.4% as of 2026-12-29, driven by live WTI pressure (3.49/10) and GDELT conflict activity.",
+  "summary": "Greece carries an open-data 30-day conflict-onset estimate of 2.5% as of 2026-12-30, driven by live WTI pressure (1.95/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-29: live WTI reading 3.49 (STABLE).",
-    "GDELT 2.0 live batch: 3 conflict-coded events observed.",
-    "Latest attributed headline: Second cyberattack on Sklavenitis supermarkets within six days - Customer contact details exposed - Ink.com"
+    "Snapshot 2026-12-30: live WTI reading 1.95 (STABLE).",
+    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
+    "Latest attributed headline: Greece calls for restraint, diplomatic solution to Cuba crisis at UN - eKathimerini.com"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 3.49/10 (10 recent signals)",
-    "GDELT conflict-coded pulse: 3 material conflict events / 20 total",
+    "WTI live threat pressure: 1.95/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 2 total",
     "World Bank CPI inflation: 2.5%",
     "World Bank GDP growth: 2.1%"
   ],
   "forecast": {
-    "score": 0.0943,
-    "delta": 0.0349,
-    "rank": 23,
-    "forecast_as_of": "2026-12-29",
+    "score": 0.0252,
+    "delta": -0.0691,
+    "rank": 53,
+    "forecast_as_of": "2026-12-30",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "d9ab6a2022401d759b18a2fe045f6fd8c41379586665ef47e969fe719926d585"
+  "source_snapshot_hash": "142c4d007b914ae0da63236fcf02641ba2f21862333d72dd1526f8a1eb99b03b"
 }

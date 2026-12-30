@@ -1,8 +1,8 @@
 {
   "status": "ok",
   "freshness_tier": "fresh",
-  "published_at": "2026-12-29T13:07:47.783578+00:00",
-  "forecast_as_of": "2026-12-29",
+  "published_at": "2026-12-30T12:20:08.171553+00:00",
+  "forecast_as_of": "2026-12-30",
   "baseline_used": false,
   "coverage_count": 60,
   "predicted_conflict": {
@@ -13,7 +13,7 @@
         "country_name": "United States"
       }
     ],
-    "summary": "United States leads the 60-nation 30-day open-data onset watch at 68.9% as of 2026-12-29 (GDELT 2.0 + World Bank WDI + live WTI).",
+    "summary": "United States leads the 60-nation 30-day open-data onset watch at 64.3% as of 2026-12-30 (GDELT 2.0 + World Bank WDI + live WTI).",
     "report_slug": "usa-latest",
     "reason_source": "open_live_feeds",
     "target_name": "country_week_onset_30d",
