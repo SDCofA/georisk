@@ -3,28 +3,28 @@
   "country_name": "Afghanistan",
   "region_name": "Asia",
   "report_slug": "afg-latest",
-  "summary": "Afghanistan carries an open-data 30-day conflict-onset estimate of 13.9% as of 2026-12-30, driven by live WTI pressure (5.10/10) and GDELT conflict activity.",
+  "summary": "Afghanistan carries an open-data 30-day conflict-onset estimate of 26.5% as of 2026-12-31, driven by live WTI pressure (6.06/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-30: live WTI reading 5.10 (ELEVATED).",
-    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Today in History: December 28, U.S. Afghan war formally ends - WTOP News"
+    "Snapshot 2026-12-31: live WTI reading 6.06 (ELEVATED).",
+    "GDELT 2.0 live batch: 1 conflict-coded events observed.",
+    "Latest attributed headline: Taliban Foreign Policy: Failing Afghanistan\u2019s National Interests - 8AM Media"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 5.10/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 0 material conflict events / 1 total",
+    "WTI live threat pressure: 6.06/10 (8 recent signals)",
+    "GDELT conflict-coded pulse: 1 material conflict events / 2 total",
     "World Bank CPI inflation: -6.6%",
     "World Bank GDP growth: 1.9%"
   ],
   "forecast": {
-    "score": 0.1385,
-    "delta": 0.0693,
-    "rank": 21,
-    "forecast_as_of": "2026-12-30",
+    "score": 0.2647,
+    "delta": 0.1262,
+    "rank": 14,
+    "forecast_as_of": "2026-12-31",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "142c4d007b914ae0da63236fcf02641ba2f21862333d72dd1526f8a1eb99b03b"
+  "source_snapshot_hash": "2e2ac9ccc70e5060c866051fe4ea91a84fffa06da462e2cbbad5b4bf3f75dec9"
 }

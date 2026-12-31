@@ -3,28 +3,28 @@
   "country_name": "Italy",
   "region_name": "Europe",
   "report_slug": "ita-latest",
-  "summary": "Italy carries an open-data 30-day conflict-onset estimate of 6.7% as of 2026-12-30, driven by live WTI pressure (3.03/10) and GDELT conflict activity.",
+  "summary": "Italy carries an open-data 30-day conflict-onset estimate of 7.0% as of 2026-12-31, driven by live WTI pressure (3.78/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-30: live WTI reading 3.03 (STABLE).",
-    "GDELT 2.0 live batch: 2 conflict-coded events observed.",
-    "Latest attributed headline: Today in Italy: A roundup of the latest news on Tuesday - The Local Italy"
+    "Snapshot 2026-12-31: live WTI reading 3.78 (STABLE).",
+    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
+    "Latest attributed headline: Italy raises cyber alert as AI accelerates attacks on critical infrastructure - Decode39"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 3.03/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 2 material conflict events / 10 total",
+    "WTI live threat pressure: 3.78/10 (12 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 5 total",
     "World Bank CPI inflation: 1.5%",
     "World Bank GDP growth: 0.6%"
   ],
   "forecast": {
-    "score": 0.067,
-    "delta": 0.0399,
-    "rank": 34,
-    "forecast_as_of": "2026-12-30",
+    "score": 0.0696,
+    "delta": 0.0026,
+    "rank": 38,
+    "forecast_as_of": "2026-12-31",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "142c4d007b914ae0da63236fcf02641ba2f21862333d72dd1526f8a1eb99b03b"
+  "source_snapshot_hash": "2e2ac9ccc70e5060c866051fe4ea91a84fffa06da462e2cbbad5b4bf3f75dec9"
 }

@@ -3,28 +3,28 @@
   "country_name": "Sri Lanka",
   "region_name": "Asia",
   "report_slug": "lka-latest",
-  "summary": "Sri Lanka carries an open-data 30-day conflict-onset estimate of 4.6% as of 2026-12-30, driven by live WTI pressure (3.03/10) and GDELT conflict activity.",
+  "summary": "Sri Lanka carries an open-data 30-day conflict-onset estimate of 3.5% as of 2026-12-31, driven by live WTI pressure (2.08/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-30: live WTI reading 3.03 (STABLE).",
-    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Which agricultural crops are most important to Sri Lanka\u2019s economy? - Britannica"
+    "Snapshot 2026-12-31: live WTI reading 2.08 (STABLE).",
+    "GDELT 2.0 live batch: 1 conflict-coded events observed.",
+    "Latest attributed headline: Sri Lanka: The JVP\u2019s two-faced response to the US bombing of Cuba - World Socialist Web Site"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 3.03/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
+    "WTI live threat pressure: 2.08/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 1 material conflict events / 10 total",
     "World Bank CPI inflation: -4.8%",
     "World Bank GDP growth: 5.0%"
   ],
   "forecast": {
-    "score": 0.0462,
-    "delta": 0.0,
-    "rank": 40,
-    "forecast_as_of": "2026-12-30",
+    "score": 0.0346,
+    "delta": -0.0116,
+    "rank": 52,
+    "forecast_as_of": "2026-12-31",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "142c4d007b914ae0da63236fcf02641ba2f21862333d72dd1526f8a1eb99b03b"
+  "source_snapshot_hash": "2e2ac9ccc70e5060c866051fe4ea91a84fffa06da462e2cbbad5b4bf3f75dec9"
 }

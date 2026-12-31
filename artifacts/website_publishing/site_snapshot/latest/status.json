@@ -1,20 +1,20 @@
 {
   "status": "ok",
   "freshness_tier": "fresh",
-  "published_at": "2026-12-30T12:20:08.171553+00:00",
-  "forecast_as_of": "2026-12-30",
+  "published_at": "2026-12-31T12:44:43.109971+00:00",
+  "forecast_as_of": "2026-12-31",
   "baseline_used": false,
   "coverage_count": 60,
   "predicted_conflict": {
-    "label": "United States",
+    "label": "Iran",
     "countries": [
       {
-        "iso3": "USA",
-        "country_name": "United States"
+        "iso3": "IRN",
+        "country_name": "Iran"
       }
     ],
-    "summary": "United States leads the 60-nation 30-day open-data onset watch at 64.3% as of 2026-12-30 (GDELT 2.0 + World Bank WDI + live WTI).",
-    "report_slug": "usa-latest",
+    "summary": "Iran leads the 60-nation 30-day open-data onset watch at 77.6% as of 2026-12-31 (GDELT 2.0 + World Bank WDI + live WTI).",
+    "report_slug": "irn-latest",
     "reason_source": "open_live_feeds",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
@@ -25,8 +25,8 @@
   "no_clear_leader": false,
   "publish_threshold": 0.15,
   "alert_threshold": 0.35,
-  "lead_country_iso3": "USA",
-  "lead_country_name": "United States",
+  "lead_country_iso3": "IRN",
+  "lead_country_name": "Iran",
   "prediction_file": "artifacts/website_publishing/site_snapshot/latest/forecast_snapshot.json",
   "lead_tie_count": 1
 }

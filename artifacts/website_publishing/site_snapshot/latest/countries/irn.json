@@ -3,28 +3,28 @@
   "country_name": "Iran",
   "region_name": "Middle East",
   "report_slug": "irn-latest",
-  "summary": "Iran carries an open-data 30-day conflict-onset estimate of 59.1% as of 2026-12-30, driven by live WTI pressure (5.62/10) and GDELT conflict activity.",
+  "summary": "Iran carries an open-data 30-day conflict-onset estimate of 77.6% as of 2026-12-31, driven by live WTI pressure (6.50/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-30: live WTI reading 5.62 (ELEVATED).",
-    "GDELT 2.0 live batch: 3 conflict-coded events observed.",
-    "Latest attributed headline: In Cuba, the White House could have a simpler economic picture than in Iran - Yahoo Finance"
+    "Snapshot 2026-12-31: live WTI reading 6.50 (ELEVATED).",
+    "GDELT 2.0 live batch: 10 conflict-coded events observed.",
+    "Latest attributed headline: Iran Offers to Cooperate in Afghanistan\u2019s Mining Sector - 8AM Media"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 5.62/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 3 material conflict events / 8 total",
+    "WTI live threat pressure: 6.50/10 (17 recent signals)",
+    "GDELT conflict-coded pulse: 10 material conflict events / 57 total",
     "World Bank CPI inflation: 42.2%",
     "World Bank GDP growth: -1.0%"
   ],
   "forecast": {
-    "score": 0.5913,
-    "delta": -0.0179,
-    "rank": 2,
-    "forecast_as_of": "2026-12-30",
+    "score": 0.7762,
+    "delta": 0.1849,
+    "rank": 1,
+    "forecast_as_of": "2026-12-31",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "142c4d007b914ae0da63236fcf02641ba2f21862333d72dd1526f8a1eb99b03b"
+  "source_snapshot_hash": "2e2ac9ccc70e5060c866051fe4ea91a84fffa06da462e2cbbad5b4bf3f75dec9"
 }
