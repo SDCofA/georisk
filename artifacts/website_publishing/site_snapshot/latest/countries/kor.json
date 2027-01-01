@@ -3,28 +3,28 @@
   "country_name": "South Korea",
   "region_name": "Asia",
   "report_slug": "kor-latest",
-  "summary": "South Korea carries an open-data 30-day conflict-onset estimate of 1.9% as of 2026-12-31, driven by live WTI pressure (1.41/10) and GDELT conflict activity.",
+  "summary": "South Korea carries an open-data 30-day conflict-onset estimate of 1.5% as of 2027-01-01, driven by live WTI pressure (1.00/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-31: live WTI reading 1.41 (STABLE).",
+    "Snapshot 2027-01-01: live WTI reading 1.00 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: South Korea\u2019s Annual Inflation Accelerates in 2026 - WSJ"
+    "Latest attributed headline: South Korea exports post best year in more than half a century on AI boom - Reuters"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 1.41/10 (13 recent signals)",
+    "WTI live threat pressure: 1.00/10 (15 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 2.1%",
     "World Bank GDP growth: 1.1%"
   ],
   "forecast": {
-    "score": 0.0186,
-    "delta": -0.0002,
-    "rank": 57,
-    "forecast_as_of": "2026-12-31",
+    "score": 0.0147,
+    "delta": -0.0039,
+    "rank": 60,
+    "forecast_as_of": "2027-01-01",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "2e2ac9ccc70e5060c866051fe4ea91a84fffa06da462e2cbbad5b4bf3f75dec9"
+  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
 }

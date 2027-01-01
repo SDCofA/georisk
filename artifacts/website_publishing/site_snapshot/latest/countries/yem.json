@@ -3,26 +3,26 @@
   "country_name": "Yemen",
   "region_name": "Middle East",
   "report_slug": "yem-latest",
-  "summary": "Yemen carries an open-data 30-day conflict-onset estimate of 42.5% as of 2026-12-31, driven by live WTI pressure (7.73/10) and GDELT conflict activity.",
+  "summary": "Yemen carries an open-data 30-day conflict-onset estimate of 33.8% as of 2027-01-01, driven by live WTI pressure (7.09/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-31: live WTI reading 7.73 (CRITICAL).",
+    "Snapshot 2027-01-01: live WTI reading 7.09 (CRITICAL).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Airstrikes reported across Yemen and Saudi Arabia - Pittsburgh Post-Gazette"
+    "Latest attributed headline: Today's top news: Sudan, Ukraine, Occupied Palestinian Territory, Yemen - OCHA"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 7.73/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 0 material conflict events / 4 total"
+    "WTI live threat pressure: 7.09/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 3 total"
   ],
   "forecast": {
-    "score": 0.4249,
-    "delta": 0.1843,
-    "rank": 7,
-    "forecast_as_of": "2026-12-31",
+    "score": 0.3376,
+    "delta": -0.0873,
+    "rank": 2,
+    "forecast_as_of": "2027-01-01",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "2e2ac9ccc70e5060c866051fe4ea91a84fffa06da462e2cbbad5b4bf3f75dec9"
+  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
 }

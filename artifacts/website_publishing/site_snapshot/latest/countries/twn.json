@@ -3,26 +3,26 @@
   "country_name": "Taiwan",
   "region_name": "Asia",
   "report_slug": "twn-latest",
-  "summary": "Taiwan carries an open-data 30-day conflict-onset estimate of 6.7% as of 2026-12-31, driven by live WTI pressure (3.03/10) and GDELT conflict activity.",
+  "summary": "Taiwan carries an open-data 30-day conflict-onset estimate of 2.2% as of 2027-01-01, driven by live WTI pressure (1.00/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-31: live WTI reading 3.03 (STABLE).",
+    "Snapshot 2027-01-01: live WTI reading 1.00 (STABLE).",
     "GDELT 2.0 live batch: 2 conflict-coded events observed.",
-    "Latest attributed headline: Why does Trump keep calling Taiwan part of China? - CNN"
+    "Latest attributed headline: Is Trump\u2019s Taiwan Remark Testing the Limits of US Support for the Island? - Modern Diplomacy"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 3.03/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 2 material conflict events / 7 total"
+    "WTI live threat pressure: 1.00/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 2 material conflict events / 6 total"
   ],
   "forecast": {
-    "score": 0.067,
-    "delta": 0.0085,
-    "rank": 40,
-    "forecast_as_of": "2026-12-31",
+    "score": 0.0217,
+    "delta": -0.0453,
+    "rank": 52,
+    "forecast_as_of": "2027-01-01",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "2e2ac9ccc70e5060c866051fe4ea91a84fffa06da462e2cbbad5b4bf3f75dec9"
+  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
 }

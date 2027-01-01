@@ -3,26 +3,26 @@
   "country_name": "Syria",
   "region_name": "Middle East",
   "report_slug": "syr-latest",
-  "summary": "Syria carries an open-data 30-day conflict-onset estimate of 18.1% as of 2026-12-31, driven by live WTI pressure (5.65/10) and GDELT conflict activity.",
+  "summary": "Syria carries an open-data 30-day conflict-onset estimate of 3.6% as of 2027-01-01, driven by live WTI pressure (2.57/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-31: live WTI reading 5.65 (ELEVATED).",
+    "Snapshot 2027-01-01: live WTI reading 2.57 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Syria Reportedly Reaches Out to Israel to Hold Direct Talks Aimed at Reaching Security Deal - Yahoo"
+    "Latest attributed headline: Damascus signals interest in renewing security negotiations with Jerusalem - The Jerusalem Post"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 5.65/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 0 material conflict events / 4 total"
+    "WTI live threat pressure: 2.57/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 0 total"
   ],
   "forecast": {
-    "score": 0.1811,
-    "delta": 0.1349,
-    "rank": 19,
-    "forecast_as_of": "2026-12-31",
+    "score": 0.0357,
+    "delta": -0.1454,
+    "rank": 38,
+    "forecast_as_of": "2027-01-01",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "2e2ac9ccc70e5060c866051fe4ea91a84fffa06da462e2cbbad5b4bf3f75dec9"
+  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
 }

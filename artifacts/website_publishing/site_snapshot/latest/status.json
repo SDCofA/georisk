@@ -1,8 +1,8 @@
 {
   "status": "ok",
   "freshness_tier": "fresh",
-  "published_at": "2026-12-31T12:44:43.109971+00:00",
-  "forecast_as_of": "2026-12-31",
+  "published_at": "2027-01-01T13:14:47.622826+00:00",
+  "forecast_as_of": "2027-01-01",
   "baseline_used": false,
   "coverage_count": 60,
   "predicted_conflict": {
@@ -13,7 +13,7 @@
         "country_name": "Iran"
       }
     ],
-    "summary": "Iran leads the 60-nation 30-day open-data onset watch at 77.6% as of 2026-12-31 (GDELT 2.0 + World Bank WDI + live WTI).",
+    "summary": "Iran leads the 60-nation 30-day open-data onset watch at 65.3% as of 2027-01-01 (GDELT 2.0 + World Bank WDI + live WTI).",
     "report_slug": "irn-latest",
     "reason_source": "open_live_feeds",
     "target_name": "country_week_onset_30d",

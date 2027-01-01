@@ -3,9 +3,9 @@
   "country_name": "Libya",
   "region_name": "Africa",
   "report_slug": "lby-latest",
-  "summary": "Libya carries an open-data 30-day conflict-onset estimate of 15.7% as of 2026-12-31, driven by live WTI pressure (5.35/10) and GDELT conflict activity.",
+  "summary": "Libya carries an open-data 30-day conflict-onset estimate of 15.7% as of 2027-01-01, driven by live WTI pressure (5.35/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-31: live WTI reading 5.35 (ELEVATED).",
+    "Snapshot 2027-01-01: live WTI reading 5.35 (ELEVATED).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
     "Latest attributed headline: Libya, Sudan agree to bolster border security, condemn foreign interference - US Muslims"
   ],
@@ -18,13 +18,13 @@
   "forecast": {
     "score": 0.1567,
     "delta": 0.0,
-    "rank": 22,
-    "forecast_as_of": "2026-12-31",
+    "rank": 10,
+    "forecast_as_of": "2027-01-01",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "2e2ac9ccc70e5060c866051fe4ea91a84fffa06da462e2cbbad5b4bf3f75dec9"
+  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
 }

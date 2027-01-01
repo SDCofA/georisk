@@ -3,27 +3,27 @@
   "country_name": "Sudan",
   "region_name": "Africa",
   "report_slug": "sdn-latest",
-  "summary": "Sudan carries an open-data 30-day conflict-onset estimate of 32.8% as of 2026-12-31, driven by live WTI pressure (6.33/10) and GDELT conflict activity.",
+  "summary": "Sudan carries an open-data 30-day conflict-onset estimate of 31.0% as of 2027-01-01, driven by live WTI pressure (6.87/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-31: live WTI reading 6.33 (ELEVATED).",
-    "GDELT 2.0 live batch: 2 conflict-coded events observed.",
-    "Latest attributed headline: Why does Gadarif matter in Sudan\u2019s war? - Al Jazeera"
+    "Snapshot 2027-01-01: live WTI reading 6.87 (ELEVATED).",
+    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
+    "Latest attributed headline: Today's top news: Sudan, Mozambique, Occupied Palestinian Territory, Lebanon - OCHA"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 6.33/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 2 material conflict events / 4 total",
+    "WTI live threat pressure: 6.87/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank GDP growth: 3.1%"
   ],
   "forecast": {
-    "score": 0.3276,
-    "delta": 0.1314,
-    "rank": 11,
-    "forecast_as_of": "2026-12-31",
+    "score": 0.3097,
+    "delta": -0.0179,
+    "rank": 3,
+    "forecast_as_of": "2027-01-01",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "2e2ac9ccc70e5060c866051fe4ea91a84fffa06da462e2cbbad5b4bf3f75dec9"
+  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
 }

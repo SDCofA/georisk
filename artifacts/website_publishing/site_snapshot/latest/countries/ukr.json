@@ -3,28 +3,28 @@
   "country_name": "Ukraine",
   "region_name": "Europe",
   "report_slug": "ukr-latest",
-  "summary": "Ukraine carries an open-data 30-day conflict-onset estimate of 29.3% as of 2026-12-31, driven by live WTI pressure (6.41/10) and GDELT conflict activity.",
+  "summary": "Ukraine carries an open-data 30-day conflict-onset estimate of 9.4% as of 2027-01-01, driven by live WTI pressure (3.03/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-31: live WTI reading 6.41 (ELEVATED).",
-    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Russia idles Ukraine's steel giants and blockades Odesa's ports. 2026 economic slump will likely be deeper than forecast in October, Kyiv think tank says - Euromaidan Press"
+    "Snapshot 2027-01-01: live WTI reading 3.03 (STABLE).",
+    "GDELT 2.0 live batch: 4 conflict-coded events observed.",
+    "Latest attributed headline: Ukraine and its Armed Forces to become central to future European security architecture \u2013 diplomat - Ukrinform"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 6.41/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 0 material conflict events / 7 total",
+    "WTI live threat pressure: 3.03/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 4 material conflict events / 11 total",
     "World Bank CPI inflation: 12.7%",
     "World Bank GDP growth: 1.8%"
   ],
   "forecast": {
-    "score": 0.2934,
-    "delta": -0.0492,
-    "rank": 12,
-    "forecast_as_of": "2026-12-31",
+    "score": 0.0945,
+    "delta": -0.1989,
+    "rank": 20,
+    "forecast_as_of": "2027-01-01",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "2e2ac9ccc70e5060c866051fe4ea91a84fffa06da462e2cbbad5b4bf3f75dec9"
+  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
 }

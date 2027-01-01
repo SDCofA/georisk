@@ -3,28 +3,28 @@
   "country_name": "Mexico",
   "region_name": "Americas",
   "report_slug": "mex-latest",
-  "summary": "Mexico carries an open-data 30-day conflict-onset estimate of 16.8% as of 2026-12-31, driven by live WTI pressure (5.49/10) and GDELT conflict activity.",
+  "summary": "Mexico carries an open-data 30-day conflict-onset estimate of 1.5% as of 2027-01-01, driven by live WTI pressure (1.00/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-31: live WTI reading 5.49 (ELEVATED).",
+    "Snapshot 2027-01-01: live WTI reading 1.00 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Mexico deploys special forces to Sinaloa after surge in killings - upi"
+    "Latest attributed headline: From security to the superpeso: MND\u2019s best CEO perspectives of 2026 - Mexico News Daily"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 5.49/10 (12 recent signals)",
-    "GDELT conflict-coded pulse: 0 material conflict events / 4 total",
+    "WTI live threat pressure: 1.00/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 3.8%",
     "World Bank GDP growth: 0.5%"
   ],
   "forecast": {
-    "score": 0.1677,
-    "delta": -0.0729,
-    "rank": 20,
-    "forecast_as_of": "2026-12-31",
+    "score": 0.0147,
+    "delta": -0.153,
+    "rank": 58,
+    "forecast_as_of": "2027-01-01",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "2e2ac9ccc70e5060c866051fe4ea91a84fffa06da462e2cbbad5b4bf3f75dec9"
+  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
 }

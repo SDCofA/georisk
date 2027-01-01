@@ -3,28 +3,28 @@
   "country_name": "Colombia",
   "region_name": "Americas",
   "report_slug": "col-latest",
-  "summary": "Colombia carries an open-data 30-day conflict-onset estimate of 14.4% as of 2026-12-31, driven by live WTI pressure (5.18/10) and GDELT conflict activity.",
+  "summary": "Colombia carries an open-data 30-day conflict-onset estimate of 7.8% as of 2027-01-01, driven by live WTI pressure (4.00/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-31: live WTI reading 5.18 (ELEVATED).",
+    "Snapshot 2027-01-01: live WTI reading 4.00 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Colombia\u2019s Public Debt Rises to 63.6% of GDP in November - ColombiaOne.com"
+    "Latest attributed headline: Regional Security Alert: Caribbean - U.S. Embassy in Colombia (.gov)"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 5.18/10 (15 recent signals)",
+    "WTI live threat pressure: 4.00/10 (13 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 5.1%",
     "World Bank GDP growth: 2.6%"
   ],
   "forecast": {
-    "score": 0.1441,
-    "delta": 0.0056,
-    "rank": 27,
-    "forecast_as_of": "2026-12-31",
+    "score": 0.0783,
+    "delta": -0.0658,
+    "rank": 25,
+    "forecast_as_of": "2027-01-01",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "2e2ac9ccc70e5060c866051fe4ea91a84fffa06da462e2cbbad5b4bf3f75dec9"
+  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
 }

@@ -3,28 +3,28 @@
   "country_name": "Canada",
   "region_name": "Americas",
   "report_slug": "can-latest",
-  "summary": "Canada carries an open-data 30-day conflict-onset estimate of 24.7% as of 2026-12-31, driven by live WTI pressure (5.22/10) and GDELT conflict activity.",
+  "summary": "Canada carries an open-data 30-day conflict-onset estimate of 23.4% as of 2027-01-01, driven by live WTI pressure (5.10/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2026-12-31: live WTI reading 5.22 (ELEVATED).",
+    "Snapshot 2027-01-01: live WTI reading 5.10 (ELEVATED).",
     "GDELT 2.0 live batch: 5 conflict-coded events observed.",
-    "Latest attributed headline: America\u2019s Fight With Canada Has a Surprise Winner: China - WSJ"
+    "Latest attributed headline: New federal law puts U.S.-Canada border security under increased scrutiny - WGRZ"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 5.22/10 (11 recent signals)",
-    "GDELT conflict-coded pulse: 5 material conflict events / 36 total",
+    "WTI live threat pressure: 5.10/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 5 material conflict events / 12 total",
     "World Bank CPI inflation: 2.1%",
     "World Bank GDP growth: 1.9%"
   ],
   "forecast": {
-    "score": 0.2472,
-    "delta": -0.0086,
-    "rank": 16,
-    "forecast_as_of": "2026-12-31",
+    "score": 0.2345,
+    "delta": -0.0127,
+    "rank": 7,
+    "forecast_as_of": "2027-01-01",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "2e2ac9ccc70e5060c866051fe4ea91a84fffa06da462e2cbbad5b4bf3f75dec9"
+  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
 }
