@@ -3,28 +3,28 @@
   "country_name": "Pakistan",
   "region_name": "Asia",
   "report_slug": "pak-latest",
-  "summary": "Pakistan carries an open-data 30-day conflict-onset estimate of 13.9% as of 2027-01-01, driven by live WTI pressure (4.25/10) and GDELT conflict activity.",
+  "summary": "Pakistan carries an open-data 30-day conflict-onset estimate of 18.8% as of 2027-01-02, driven by live WTI pressure (4.24/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2027-01-01: live WTI reading 4.25 (ELEVATED).",
-    "GDELT 2.0 live batch: 3 conflict-coded events observed.",
-    "Latest attributed headline: Pakistan says 23 soldiers, 45 fighters killed in two provinces - Al Jazeera"
+    "Snapshot 2027-01-02: live WTI reading 4.24 (ELEVATED).",
+    "GDELT 2.0 live batch: 10 conflict-coded events observed.",
+    "Latest attributed headline: Pakistan says 23 soldiers, 45 fighters killed in two border provinces - Al Jazeera"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 4.25/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 3 material conflict events / 4 total",
+    "WTI live threat pressure: 4.24/10 (18 recent signals)",
+    "GDELT conflict-coded pulse: 10 material conflict events / 27 total",
     "World Bank CPI inflation: 3.5%",
     "World Bank GDP growth: 3.7%"
   ],
   "forecast": {
-    "score": 0.1392,
-    "delta": -0.01,
-    "rank": 13,
-    "forecast_as_of": "2027-01-01",
+    "score": 0.1879,
+    "delta": 0.0487,
+    "rank": 19,
+    "forecast_as_of": "2027-01-02",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
+  "source_snapshot_hash": "2abfe553d084286b9a296790bddebe4740cc270b557a09d0d05873e227993c7d"
 }

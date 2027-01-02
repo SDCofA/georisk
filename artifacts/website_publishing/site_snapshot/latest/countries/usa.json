@@ -3,28 +3,28 @@
   "country_name": "United States",
   "region_name": "Americas",
   "report_slug": "usa-latest",
-  "summary": "United States carries an open-data 30-day conflict-onset estimate of 14.1% as of 2027-01-01, driven by live WTI pressure (3.03/10) and GDELT conflict activity.",
+  "summary": "United States carries an open-data 30-day conflict-onset estimate of 35.7% as of 2027-01-02, driven by live WTI pressure (5.17/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2027-01-01: live WTI reading 3.03 (STABLE).",
-    "GDELT 2.0 live batch: 29 conflict-coded events observed.",
-    "Latest attributed headline: The real national security threat from Cuba isn\u2019t drones. It\u2019s societal collapse. - Atlantic Council"
+    "Snapshot 2027-01-02: live WTI reading 5.17 (ELEVATED).",
+    "GDELT 2.0 live batch: 27 conflict-coded events observed.",
+    "Latest attributed headline: Shafaq News..US renews calls to dismantle \"terrorist militias\" in Iraq - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 3.03/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 29 material conflict events / 177 total",
+    "WTI live threat pressure: 5.17/10 (11 recent signals)",
+    "GDELT conflict-coded pulse: 27 material conflict events / 152 total",
     "World Bank CPI inflation: 2.9%",
     "World Bank GDP growth: 2.2%"
   ],
   "forecast": {
-    "score": 0.1413,
-    "delta": -0.3394,
-    "rank": 12,
-    "forecast_as_of": "2027-01-01",
+    "score": 0.3571,
+    "delta": 0.2158,
+    "rank": 9,
+    "forecast_as_of": "2027-01-02",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
+  "source_snapshot_hash": "2abfe553d084286b9a296790bddebe4740cc270b557a09d0d05873e227993c7d"
 }

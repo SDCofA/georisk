@@ -3,28 +3,28 @@
   "country_name": "Ecuador",
   "region_name": "Americas",
   "report_slug": "ecu-latest",
-  "summary": "Ecuador carries an open-data 30-day conflict-onset estimate of 15.4% as of 2027-01-01, driven by live WTI pressure (5.32/10) and GDELT conflict activity.",
+  "summary": "Ecuador carries an open-data 30-day conflict-onset estimate of 7.1% as of 2027-01-02, driven by live WTI pressure (3.83/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2027-01-01: live WTI reading 5.32 (ELEVATED).",
+    "Snapshot 2027-01-02: live WTI reading 3.83 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Ecuador says no citizen data was leaked after cyberattack, but ID and passport services remain suspended - Latin Times"
+    "Latest attributed headline: What are the root causes of conflict? - A volunteer\u2019s voice from Ecuador | Umoja wa Mataifa - Welcome to the United Nations"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 5.32/10 (11 recent signals)",
+    "WTI live threat pressure: 3.83/10 (14 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 0.7%",
     "World Bank GDP growth: 3.7%"
   ],
   "forecast": {
-    "score": 0.1544,
-    "delta": 0.0,
-    "rank": 11,
-    "forecast_as_of": "2027-01-01",
+    "score": 0.0715,
+    "delta": -0.0829,
+    "rank": 33,
+    "forecast_as_of": "2027-01-02",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
+  "source_snapshot_hash": "2abfe553d084286b9a296790bddebe4740cc270b557a09d0d05873e227993c7d"
 }

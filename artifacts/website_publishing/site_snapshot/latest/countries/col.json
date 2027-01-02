@@ -3,28 +3,28 @@
   "country_name": "Colombia",
   "region_name": "Americas",
   "report_slug": "col-latest",
-  "summary": "Colombia carries an open-data 30-day conflict-onset estimate of 7.8% as of 2027-01-01, driven by live WTI pressure (4.00/10) and GDELT conflict activity.",
+  "summary": "Colombia carries an open-data 30-day conflict-onset estimate of 23.7% as of 2027-01-02, driven by live WTI pressure (6.24/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2027-01-01: live WTI reading 4.00 (STABLE).",
+    "Snapshot 2027-01-02: live WTI reading 6.24 (ELEVATED).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Regional Security Alert: Caribbean - U.S. Embassy in Colombia (.gov)"
+    "Latest attributed headline: The 10 Charts That Explain Colombia in 2026 - ColombiaOne.com"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 4.00/10 (13 recent signals)",
+    "WTI live threat pressure: 6.24/10 (11 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 5.1%",
     "World Bank GDP growth: 2.6%"
   ],
   "forecast": {
-    "score": 0.0783,
-    "delta": -0.0658,
-    "rank": 25,
-    "forecast_as_of": "2027-01-01",
+    "score": 0.2374,
+    "delta": 0.1591,
+    "rank": 13,
+    "forecast_as_of": "2027-01-02",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
+  "source_snapshot_hash": "2abfe553d084286b9a296790bddebe4740cc270b557a09d0d05873e227993c7d"
 }

@@ -3,28 +3,28 @@
   "country_name": "Iran",
   "region_name": "Middle East",
   "report_slug": "irn-latest",
-  "summary": "Iran carries an open-data 30-day conflict-onset estimate of 65.3% as of 2027-01-01, driven by live WTI pressure (5.82/10) and GDELT conflict activity.",
+  "summary": "Iran carries an open-data 30-day conflict-onset estimate of 84.1% as of 2027-01-02, driven by live WTI pressure (6.11/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2027-01-01: live WTI reading 5.82 (ELEVATED).",
-    "GDELT 2.0 live batch: 5 conflict-coded events observed.",
-    "Latest attributed headline: Jump in Oil Prices Serves as Reminder of Iran War\u2019s Economic Toll - The New York Times"
+    "Snapshot 2027-01-02: live WTI reading 6.11 (ELEVATED).",
+    "GDELT 2.0 live batch: 66 conflict-coded events observed.",
+    "Latest attributed headline: Iran\u2019s deputy national security chief Ali Bagheri Kani killed in strikes - Iran International"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 5.82/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 5 material conflict events / 13 total",
+    "WTI live threat pressure: 6.11/10 (11 recent signals)",
+    "GDELT conflict-coded pulse: 66 material conflict events / 161 total",
     "World Bank CPI inflation: 42.2%",
     "World Bank GDP growth: -1.0%"
   ],
   "forecast": {
-    "score": 0.6527,
-    "delta": -0.1235,
+    "score": 0.8413,
+    "delta": 0.1886,
     "rank": 1,
-    "forecast_as_of": "2027-01-01",
+    "forecast_as_of": "2027-01-02",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
+  "source_snapshot_hash": "2abfe553d084286b9a296790bddebe4740cc270b557a09d0d05873e227993c7d"
 }

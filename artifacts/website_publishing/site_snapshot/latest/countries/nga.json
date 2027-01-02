@@ -3,28 +3,28 @@
   "country_name": "Nigeria",
   "region_name": "Africa",
   "report_slug": "nga-latest",
-  "summary": "Nigeria carries an open-data 30-day conflict-onset estimate of 8.1% as of 2027-01-01, driven by live WTI pressure (3.03/10) and GDELT conflict activity.",
+  "summary": "Nigeria carries an open-data 30-day conflict-onset estimate of 38.6% as of 2027-01-02, driven by live WTI pressure (5.99/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2027-01-01: live WTI reading 3.03 (STABLE).",
-    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: DHQ Defends Nigeria\u2019s Security Record Against International Rankings - PRNigeria News"
+    "Snapshot 2027-01-02: live WTI reading 5.99 (ELEVATED).",
+    "GDELT 2.0 live batch: 1 conflict-coded events observed.",
+    "Latest attributed headline: APM condemns campaign violence, warns against do-or-die politics - Peoples Gazette Nigeria"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 3.03/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 0 material conflict events / 1 total",
+    "WTI live threat pressure: 5.99/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 1 material conflict events / 26 total",
     "World Bank CPI inflation: 23.0%",
     "World Bank GDP growth: 4.0%"
   ],
   "forecast": {
-    "score": 0.081,
-    "delta": -0.0738,
-    "rank": 24,
-    "forecast_as_of": "2027-01-01",
+    "score": 0.3865,
+    "delta": 0.3055,
+    "rank": 7,
+    "forecast_as_of": "2027-01-02",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
+  "source_snapshot_hash": "2abfe553d084286b9a296790bddebe4740cc270b557a09d0d05873e227993c7d"
 }

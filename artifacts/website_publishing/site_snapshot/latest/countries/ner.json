@@ -3,9 +3,9 @@
   "country_name": "Niger",
   "region_name": "Africa",
   "report_slug": "ner-latest",
-  "summary": "Niger carries an open-data 30-day conflict-onset estimate of 6.9% as of 2027-01-01, driven by live WTI pressure (3.77/10) and GDELT conflict activity.",
+  "summary": "Niger carries an open-data 30-day conflict-onset estimate of 6.9% as of 2027-01-02, driven by live WTI pressure (3.77/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2027-01-01: live WTI reading 3.77 (STABLE).",
+    "Snapshot 2027-01-02: live WTI reading 3.77 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
     "Latest attributed headline: Niger\u2019s Expulsion Deadline Arrives for Thousands of Mahamid Arabs - The Defense Post"
   ],
@@ -18,13 +18,13 @@
   "forecast": {
     "score": 0.0692,
     "delta": 0.0,
-    "rank": 28,
-    "forecast_as_of": "2027-01-01",
+    "rank": 35,
+    "forecast_as_of": "2027-01-02",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
+  "source_snapshot_hash": "2abfe553d084286b9a296790bddebe4740cc270b557a09d0d05873e227993c7d"
 }

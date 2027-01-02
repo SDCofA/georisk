@@ -3,9 +3,9 @@
   "country_name": "Mali",
   "region_name": "Africa",
   "report_slug": "mli-latest",
-  "summary": "Mali carries an open-data 30-day conflict-onset estimate of 3.6% as of 2027-01-01, driven by live WTI pressure (2.57/10) and GDELT conflict activity.",
+  "summary": "Mali carries an open-data 30-day conflict-onset estimate of 3.6% as of 2027-01-02, driven by live WTI pressure (2.57/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2027-01-01: live WTI reading 2.57 (STABLE).",
+    "Snapshot 2027-01-02: live WTI reading 2.57 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
     "Latest attributed headline: Mali: Concerns Mount Over Wave of Arrests By Mali's Intelligence Services - allAfrica.com"
   ],
@@ -18,13 +18,13 @@
   "forecast": {
     "score": 0.0357,
     "delta": 0.0,
-    "rank": 37,
-    "forecast_as_of": "2027-01-01",
+    "rank": 44,
+    "forecast_as_of": "2027-01-02",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
+  "source_snapshot_hash": "2abfe553d084286b9a296790bddebe4740cc270b557a09d0d05873e227993c7d"
 }

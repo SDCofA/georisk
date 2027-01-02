@@ -3,26 +3,26 @@
   "country_name": "Taiwan",
   "region_name": "Asia",
   "report_slug": "twn-latest",
-  "summary": "Taiwan carries an open-data 30-day conflict-onset estimate of 2.2% as of 2027-01-01, driven by live WTI pressure (1.00/10) and GDELT conflict activity.",
+  "summary": "Taiwan carries an open-data 30-day conflict-onset estimate of 1.5% as of 2027-01-02, driven by live WTI pressure (1.00/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2027-01-01: live WTI reading 1.00 (STABLE).",
-    "GDELT 2.0 live batch: 2 conflict-coded events observed.",
-    "Latest attributed headline: Is Trump\u2019s Taiwan Remark Testing the Limits of US Support for the Island? - Modern Diplomacy"
+    "Snapshot 2027-01-02: live WTI reading 1.00 (STABLE).",
+    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
+    "Latest attributed headline: Analysts say Trump aims to soothe China on US chips law - Yahoo"
   ],
   "top_drivers": [
     "WTI live threat pressure: 1.00/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 2 material conflict events / 6 total"
+    "GDELT conflict-coded pulse: 0 material conflict events / 0 total"
   ],
   "forecast": {
-    "score": 0.0217,
-    "delta": -0.0453,
-    "rank": 52,
-    "forecast_as_of": "2027-01-01",
+    "score": 0.0147,
+    "delta": -0.007,
+    "rank": 60,
+    "forecast_as_of": "2027-01-02",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
+  "source_snapshot_hash": "2abfe553d084286b9a296790bddebe4740cc270b557a09d0d05873e227993c7d"
 }

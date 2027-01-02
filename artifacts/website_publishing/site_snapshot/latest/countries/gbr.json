@@ -3,28 +3,28 @@
   "country_name": "United Kingdom",
   "region_name": "Europe",
   "report_slug": "gbr-latest",
-  "summary": "United Kingdom carries an open-data 30-day conflict-onset estimate of 2.6% as of 2027-01-01, driven by live WTI pressure (1.00/10) and GDELT conflict activity.",
+  "summary": "United Kingdom carries an open-data 30-day conflict-onset estimate of 20.3% as of 2027-01-02, driven by live WTI pressure (4.04/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2027-01-01: live WTI reading 1.00 (STABLE).",
-    "GDELT 2.0 live batch: 4 conflict-coded events observed.",
-    "Latest attributed headline: 12 Ridiculous Moments From British Politics In 2026 We Can't Stop Talking About - HuffPost UK"
+    "Snapshot 2027-01-02: live WTI reading 4.04 (ELEVATED).",
+    "GDELT 2.0 live batch: 19 conflict-coded events observed.",
+    "Latest attributed headline: UK slashes post-study work visa by six months: How it affects Nigerians - Legit.ng"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 1.00/10 (10 recent signals)",
-    "GDELT conflict-coded pulse: 4 material conflict events / 45 total",
+    "WTI live threat pressure: 4.04/10 (14 recent signals)",
+    "GDELT conflict-coded pulse: 19 material conflict events / 65 total",
     "World Bank CPI inflation: 3.9%",
     "World Bank GDP growth: 1.3%"
   ],
   "forecast": {
-    "score": 0.0259,
-    "delta": -0.1264,
-    "rank": 49,
-    "forecast_as_of": "2027-01-01",
+    "score": 0.2035,
+    "delta": 0.1776,
+    "rank": 17,
+    "forecast_as_of": "2027-01-02",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
+  "source_snapshot_hash": "2abfe553d084286b9a296790bddebe4740cc270b557a09d0d05873e227993c7d"
 }

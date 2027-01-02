@@ -3,28 +3,28 @@
   "country_name": "Spain",
   "region_name": "Europe",
   "report_slug": "esp-latest",
-  "summary": "Spain carries an open-data 30-day conflict-onset estimate of 10.8% as of 2027-01-01, driven by live WTI pressure (4.62/10) and GDELT conflict activity.",
+  "summary": "Spain carries an open-data 30-day conflict-onset estimate of 6.7% as of 2027-01-02, driven by live WTI pressure (3.72/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2027-01-01: live WTI reading 4.62 (ELEVATED).",
+    "Snapshot 2027-01-02: live WTI reading 3.72 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: A Spanish security operation uncovers a Muslim Brotherhood network suspected of financing Hamas - \u0635\u0648\u062a \u0627\u0644\u0625\u0645\u0627\u0631\u0627\u062a"
+    "Latest attributed headline: The ten economic challenges of Spain in 2027 - Dem\u00f3crata"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 4.62/10 (14 recent signals)",
+    "WTI live threat pressure: 3.72/10 (14 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 2.7%",
     "World Bank GDP growth: 2.6%"
   ],
   "forecast": {
-    "score": 0.1085,
-    "delta": 0.0,
-    "rank": 16,
-    "forecast_as_of": "2027-01-01",
+    "score": 0.0673,
+    "delta": -0.0412,
+    "rank": 36,
+    "forecast_as_of": "2027-01-02",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
+  "source_snapshot_hash": "2abfe553d084286b9a296790bddebe4740cc270b557a09d0d05873e227993c7d"
 }

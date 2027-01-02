@@ -3,28 +3,28 @@
   "country_name": "Libya",
   "region_name": "Africa",
   "report_slug": "lby-latest",
-  "summary": "Libya carries an open-data 30-day conflict-onset estimate of 15.7% as of 2027-01-01, driven by live WTI pressure (5.35/10) and GDELT conflict activity.",
+  "summary": "Libya carries an open-data 30-day conflict-onset estimate of 2.2% as of 2027-01-02, driven by live WTI pressure (1.00/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2027-01-01: live WTI reading 5.35 (ELEVATED).",
-    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Libya, Sudan agree to bolster border security, condemn foreign interference - US Muslims"
+    "Snapshot 2027-01-02: live WTI reading 1.00 (STABLE).",
+    "GDELT 2.0 live batch: 2 conflict-coded events observed.",
+    "Latest attributed headline: CBL to Provide Foreign Currency for Essential Ramadan Food Imports - Libya Herald"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 5.35/10 (10 recent signals)",
-    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
+    "WTI live threat pressure: 1.00/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 2 material conflict events / 4 total",
     "World Bank CPI inflation: 2.1%",
     "World Bank GDP growth: 15.9%"
   ],
   "forecast": {
-    "score": 0.1567,
-    "delta": 0.0,
-    "rank": 10,
-    "forecast_as_of": "2027-01-01",
+    "score": 0.0217,
+    "delta": -0.135,
+    "rank": 50,
+    "forecast_as_of": "2027-01-02",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
+  "source_snapshot_hash": "2abfe553d084286b9a296790bddebe4740cc270b557a09d0d05873e227993c7d"
 }

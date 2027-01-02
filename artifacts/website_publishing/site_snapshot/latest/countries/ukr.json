@@ -3,28 +3,28 @@
   "country_name": "Ukraine",
   "region_name": "Europe",
   "report_slug": "ukr-latest",
-  "summary": "Ukraine carries an open-data 30-day conflict-onset estimate of 9.4% as of 2027-01-01, driven by live WTI pressure (3.03/10) and GDELT conflict activity.",
+  "summary": "Ukraine carries an open-data 30-day conflict-onset estimate of 53.1% as of 2027-01-02, driven by live WTI pressure (7.71/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2027-01-01: live WTI reading 3.03 (STABLE).",
-    "GDELT 2.0 live batch: 4 conflict-coded events observed.",
-    "Latest attributed headline: Ukraine and its Armed Forces to become central to future European security architecture \u2013 diplomat - Ukrinform"
+    "Snapshot 2027-01-02: live WTI reading 7.71 (CRITICAL).",
+    "GDELT 2.0 live batch: 1 conflict-coded events observed.",
+    "Latest attributed headline: Ukraine\u2019s battle-hardened army can help bolster Europe\u2019s defenses, Zelenskyy says - TVP World"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 3.03/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 4 material conflict events / 11 total",
+    "WTI live threat pressure: 7.71/10 (12 recent signals)",
+    "GDELT conflict-coded pulse: 1 material conflict events / 9 total",
     "World Bank CPI inflation: 12.7%",
     "World Bank GDP growth: 1.8%"
   ],
   "forecast": {
-    "score": 0.0945,
-    "delta": -0.1989,
-    "rank": 20,
-    "forecast_as_of": "2027-01-01",
+    "score": 0.5311,
+    "delta": 0.4366,
+    "rank": 4,
+    "forecast_as_of": "2027-01-02",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
+  "source_snapshot_hash": "2abfe553d084286b9a296790bddebe4740cc270b557a09d0d05873e227993c7d"
 }

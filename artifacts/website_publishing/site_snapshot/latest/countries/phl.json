@@ -3,28 +3,28 @@
   "country_name": "Philippines",
   "region_name": "Asia",
   "report_slug": "phl-latest",
-  "summary": "Philippines carries an open-data 30-day conflict-onset estimate of 2.7% as of 2027-01-01, driven by live WTI pressure (2.08/10) and GDELT conflict activity.",
+  "summary": "Philippines carries an open-data 30-day conflict-onset estimate of 5.1% as of 2027-01-02, driven by live WTI pressure (2.08/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2027-01-01: live WTI reading 2.08 (STABLE).",
-    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: The peso ended 2026 as the second-worst performing currency in Asia, losing more than eight percent of its value against the dollar as elevated oil prices, persistent dollar demand and mounting concerns over the Philippine economy weighed on the local currency. http://tiny.cc/gtqf101 - Facebook"
+    "Snapshot 2027-01-02: live WTI reading 2.08 (STABLE).",
+    "GDELT 2.0 live batch: 5 conflict-coded events observed.",
+    "Latest attributed headline: The Philippine National Police (PNP) on Friday said the security and public safety measures put in place for the holiday travel rush will be sustained as millions return to Metro Manila and other parts of the country.\n\nFULL STORY:\nhttps://www.pna.gov.ph/article/police-retain-alert-status-for-post-holiday-rush - Facebook"
   ],
   "top_drivers": [
     "WTI live threat pressure: 2.08/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
+    "GDELT conflict-coded pulse: 5 material conflict events / 17 total",
     "World Bank CPI inflation: 1.7%",
     "World Bank GDP growth: 4.4%"
   ],
   "forecast": {
-    "score": 0.0271,
-    "delta": -0.0168,
-    "rank": 46,
-    "forecast_as_of": "2027-01-01",
+    "score": 0.0505,
+    "delta": 0.0234,
+    "rank": 38,
+    "forecast_as_of": "2027-01-02",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
+  "source_snapshot_hash": "2abfe553d084286b9a296790bddebe4740cc270b557a09d0d05873e227993c7d"
 }

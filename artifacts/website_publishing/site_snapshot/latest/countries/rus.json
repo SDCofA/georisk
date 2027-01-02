@@ -3,28 +3,28 @@
   "country_name": "Russia",
   "region_name": "Europe",
   "report_slug": "rus-latest",
-  "summary": "Russia carries an open-data 30-day conflict-onset estimate of 10.5% as of 2027-01-01, driven by live WTI pressure (3.82/10) and GDELT conflict activity.",
+  "summary": "Russia carries an open-data 30-day conflict-onset estimate of 17.4% as of 2027-01-02, driven by live WTI pressure (4.52/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2027-01-01: live WTI reading 3.82 (STABLE).",
-    "GDELT 2.0 live batch: 2 conflict-coded events observed.",
-    "Latest attributed headline: Russia kills six in violation of ceasefire, Ukraine says - TVP World"
+    "Snapshot 2027-01-02: live WTI reading 4.52 (ELEVATED).",
+    "GDELT 2.0 live batch: 4 conflict-coded events observed.",
+    "Latest attributed headline: The Russian Economy Continues To Deflate: Every Sector Is Suffering Except The Military - uatv.ua"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 3.82/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 2 material conflict events / 13 total",
+    "WTI live threat pressure: 4.52/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 4 material conflict events / 18 total",
     "World Bank CPI inflation: 8.7%",
     "World Bank GDP growth: 1.0%"
   ],
   "forecast": {
-    "score": 0.1047,
-    "delta": -0.2745,
-    "rank": 18,
-    "forecast_as_of": "2027-01-01",
+    "score": 0.1742,
+    "delta": 0.0695,
+    "rank": 21,
+    "forecast_as_of": "2027-01-02",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
+  "source_snapshot_hash": "2abfe553d084286b9a296790bddebe4740cc270b557a09d0d05873e227993c7d"
 }

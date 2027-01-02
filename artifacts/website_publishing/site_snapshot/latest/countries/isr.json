@@ -3,28 +3,28 @@
   "country_name": "Israel",
   "region_name": "Middle East",
   "report_slug": "isr-latest",
-  "summary": "Israel carries an open-data 30-day conflict-onset estimate of 8.4% as of 2027-01-01, driven by live WTI pressure (3.03/10) and GDELT conflict activity.",
+  "summary": "Israel carries an open-data 30-day conflict-onset estimate of 28.4% as of 2027-01-02, driven by live WTI pressure (4.61/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2027-01-01: live WTI reading 3.03 (STABLE).",
-    "GDELT 2.0 live batch: 5 conflict-coded events observed.",
-    "Latest attributed headline: Israel aims to revive India-Middle East-Europe economic corridor plan - Reuters"
+    "Snapshot 2027-01-02: live WTI reading 4.61 (ELEVATED).",
+    "GDELT 2.0 live batch: 26 conflict-coded events observed.",
+    "Latest attributed headline: US, Israel launch airstrikes against Iran in major escalation of conflict - Reuters"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 3.03/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 5 material conflict events / 28 total",
+    "WTI live threat pressure: 4.61/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 26 material conflict events / 98 total",
     "World Bank CPI inflation: 3.0%",
     "World Bank GDP growth: 3.5%"
   ],
   "forecast": {
-    "score": 0.0844,
-    "delta": -0.2021,
-    "rank": 22,
-    "forecast_as_of": "2027-01-01",
+    "score": 0.2838,
+    "delta": 0.1994,
+    "rank": 11,
+    "forecast_as_of": "2027-01-02",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
+  "source_snapshot_hash": "2abfe553d084286b9a296790bddebe4740cc270b557a09d0d05873e227993c7d"
 }

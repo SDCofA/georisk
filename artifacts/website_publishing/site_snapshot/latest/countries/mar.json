@@ -3,28 +3,28 @@
   "country_name": "Morocco",
   "region_name": "Africa",
   "report_slug": "mar-latest",
-  "summary": "Morocco carries an open-data 30-day conflict-onset estimate of 1.5% as of 2027-01-01, driven by live WTI pressure (1.00/10) and GDELT conflict activity.",
+  "summary": "Morocco carries an open-data 30-day conflict-onset estimate of 5.9% as of 2027-01-02, driven by live WTI pressure (3.46/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2027-01-01: live WTI reading 1.00 (STABLE).",
+    "Snapshot 2027-01-02: live WTI reading 3.46 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Morocco\u2019s economy grows 4.3% in the third quarter of 2026 - Yabiladi.com"
+    "Latest attributed headline: Morocco Steps Up Security Measures Ahead of New Year 2027 Celebrations - Morocco World News"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 1.00/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 0 material conflict events / 2 total",
+    "WTI live threat pressure: 3.46/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 0.7%",
     "World Bank GDP growth: 4.9%"
   ],
   "forecast": {
-    "score": 0.0147,
-    "delta": -0.0007,
-    "rank": 59,
-    "forecast_as_of": "2027-01-01",
+    "score": 0.0585,
+    "delta": 0.0438,
+    "rank": 37,
+    "forecast_as_of": "2027-01-02",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
+  "source_snapshot_hash": "2abfe553d084286b9a296790bddebe4740cc270b557a09d0d05873e227993c7d"
 }

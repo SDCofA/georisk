@@ -3,28 +3,28 @@
   "country_name": "Greece",
   "region_name": "Europe",
   "report_slug": "grc-latest",
-  "summary": "Greece carries an open-data 30-day conflict-onset estimate of 2.5% as of 2027-01-01, driven by live WTI pressure (1.95/10) and GDELT conflict activity.",
+  "summary": "Greece carries an open-data 30-day conflict-onset estimate of 19.6% as of 2027-01-02, driven by live WTI pressure (5.82/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2027-01-01: live WTI reading 1.95 (STABLE).",
+    "Snapshot 2027-01-02: live WTI reading 5.82 (ELEVATED).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Greece calls for restraint, diplomatic solution to Cuba crisis at UN - eKathimerini.com"
+    "Latest attributed headline: Greek cabinet ministers barred from testifying in Predator spyware trial - The Guardian"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 1.95/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
+    "WTI live threat pressure: 5.82/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 1 total",
     "World Bank CPI inflation: 2.5%",
     "World Bank GDP growth: 2.1%"
   ],
   "forecast": {
-    "score": 0.0252,
-    "delta": -0.0118,
-    "rank": 50,
-    "forecast_as_of": "2027-01-01",
+    "score": 0.1962,
+    "delta": 0.171,
+    "rank": 18,
+    "forecast_as_of": "2027-01-02",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
+  "source_snapshot_hash": "2abfe553d084286b9a296790bddebe4740cc270b557a09d0d05873e227993c7d"
 }

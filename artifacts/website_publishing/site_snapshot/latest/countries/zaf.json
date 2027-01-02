@@ -3,28 +3,28 @@
   "country_name": "South Africa",
   "region_name": "Africa",
   "report_slug": "zaf-latest",
-  "summary": "South Africa carries an open-data 30-day conflict-onset estimate of 1.9% as of 2027-01-01, driven by live WTI pressure (1.00/10) and GDELT conflict activity.",
+  "summary": "South Africa carries an open-data 30-day conflict-onset estimate of 1.5% as of 2027-01-02, driven by live WTI pressure (1.00/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2027-01-01: live WTI reading 1.00 (STABLE).",
-    "GDELT 2.0 live batch: 1 conflict-coded events observed.",
-    "Latest attributed headline: South Africa and Rwanda Lose Duty-Free U.S. Trade Access at Start of 2027 - Garowe Online"
+    "Snapshot 2027-01-02: live WTI reading 1.00 (STABLE).",
+    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
+    "Latest attributed headline: AU concerned over Rwanda and South Africa's loss of AGOA eligibility Staff Reporter The African Union (AU) Commission has welcomed the United States of America's (USA) decision to extend the African Growth and Opportunity Act (AGOA) through Decemb - Instagram"
   ],
   "top_drivers": [
     "WTI live threat pressure: 1.00/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 1 material conflict events / 1 total",
+    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 3.2%",
     "World Bank GDP growth: 0.9%"
   ],
   "forecast": {
-    "score": 0.0188,
-    "delta": -0.0439,
-    "rank": 53,
-    "forecast_as_of": "2027-01-01",
+    "score": 0.0147,
+    "delta": -0.0041,
+    "rank": 58,
+    "forecast_as_of": "2027-01-02",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
+  "source_snapshot_hash": "2abfe553d084286b9a296790bddebe4740cc270b557a09d0d05873e227993c7d"
 }

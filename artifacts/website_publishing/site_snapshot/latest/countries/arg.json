@@ -3,28 +3,28 @@
   "country_name": "Argentina",
   "region_name": "Americas",
   "report_slug": "arg-latest",
-  "summary": "Argentina carries an open-data 30-day conflict-onset estimate of 27.6% as of 2027-01-01, driven by live WTI pressure (4.52/10) and GDELT conflict activity.",
+  "summary": "Argentina carries an open-data 30-day conflict-onset estimate of 9.2% as of 2027-01-02, driven by live WTI pressure (2.23/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2027-01-01: live WTI reading 4.52 (ELEVATED).",
+    "Snapshot 2027-01-02: live WTI reading 2.23 (STABLE).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Regional Security Alert: Caribbean - U.S. Embassy in Argentina (.gov)"
+    "Latest attributed headline: Argentina Says CBI Applicants Will Need a Schengen or US Visa First - IMI Daily"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 4.52/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 0 material conflict events / 3 total",
+    "WTI live threat pressure: 2.23/10 (9 recent signals)",
+    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 219.9%",
     "World Bank GDP growth: 4.5%"
   ],
   "forecast": {
-    "score": 0.276,
-    "delta": 0.2288,
-    "rank": 5,
-    "forecast_as_of": "2027-01-01",
+    "score": 0.0917,
+    "delta": -0.1843,
+    "rank": 30,
+    "forecast_as_of": "2027-01-02",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
+  "source_snapshot_hash": "2abfe553d084286b9a296790bddebe4740cc270b557a09d0d05873e227993c7d"
 }

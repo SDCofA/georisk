@@ -3,28 +3,28 @@
   "country_name": "Ethiopia",
   "region_name": "Africa",
   "report_slug": "eth-latest",
-  "summary": "Ethiopia carries an open-data 30-day conflict-onset estimate of 30.1% as of 2027-01-01, driven by live WTI pressure (6.44/10) and GDELT conflict activity.",
+  "summary": "Ethiopia carries an open-data 30-day conflict-onset estimate of 21.1% as of 2027-01-02, driven by live WTI pressure (5.62/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2027-01-01: live WTI reading 6.44 (ELEVATED).",
+    "Snapshot 2027-01-02: live WTI reading 5.62 (ELEVATED).",
     "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Mapping the Proxy Politics Shaping the Ethiopia-Sudan Dynamics - horn review"
+    "Latest attributed headline: A Week in the Horn - MFAEthiopia Blog"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 6.44/10 (15 recent signals)",
+    "WTI live threat pressure: 5.62/10 (12 recent signals)",
     "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
     "World Bank CPI inflation: 13.2%",
     "World Bank GDP growth: 9.8%"
   ],
   "forecast": {
-    "score": 0.3012,
-    "delta": -0.2291,
-    "rank": 4,
-    "forecast_as_of": "2027-01-01",
+    "score": 0.2113,
+    "delta": -0.0899,
+    "rank": 15,
+    "forecast_as_of": "2027-01-02",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
+  "source_snapshot_hash": "2abfe553d084286b9a296790bddebe4740cc270b557a09d0d05873e227993c7d"
 }

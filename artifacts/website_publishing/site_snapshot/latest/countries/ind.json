@@ -3,28 +3,28 @@
   "country_name": "India",
   "region_name": "Asia",
   "report_slug": "ind-latest",
-  "summary": "India carries an open-data 30-day conflict-onset estimate of 15.8% as of 2027-01-01, driven by live WTI pressure (3.57/10) and GDELT conflict activity.",
+  "summary": "India carries an open-data 30-day conflict-onset estimate of 43.9% as of 2027-01-02, driven by live WTI pressure (6.15/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2027-01-01: live WTI reading 3.57 (STABLE).",
-    "GDELT 2.0 live batch: 17 conflict-coded events observed.",
-    "Latest attributed headline: India Politics - Idaho Press"
+    "Snapshot 2027-01-02: live WTI reading 6.15 (ELEVATED).",
+    "GDELT 2.0 live batch: 14 conflict-coded events observed.",
+    "Latest attributed headline: As India\u2019s military modernisation quickens in 2027, is self-reliance in sight? - South China Morning Post"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 3.57/10 (15 recent signals)",
-    "GDELT conflict-coded pulse: 17 material conflict events / 82 total",
+    "WTI live threat pressure: 6.15/10 (13 recent signals)",
+    "GDELT conflict-coded pulse: 14 material conflict events / 81 total",
     "World Bank CPI inflation: 2.4%",
     "World Bank GDP growth: 7.8%"
   ],
   "forecast": {
-    "score": 0.1578,
-    "delta": 0.0454,
-    "rank": 9,
-    "forecast_as_of": "2027-01-01",
+    "score": 0.4393,
+    "delta": 0.2815,
+    "rank": 6,
+    "forecast_as_of": "2027-01-02",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
+  "source_snapshot_hash": "2abfe553d084286b9a296790bddebe4740cc270b557a09d0d05873e227993c7d"
 }

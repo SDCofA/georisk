@@ -3,28 +3,28 @@
   "country_name": "Azerbaijan",
   "region_name": "Caucasus",
   "report_slug": "aze-latest",
-  "summary": "Azerbaijan carries an open-data 30-day conflict-onset estimate of 1.5% as of 2027-01-01, driven by live WTI pressure (1.00/10) and GDELT conflict activity.",
+  "summary": "Azerbaijan carries an open-data 30-day conflict-onset estimate of 1.9% as of 2027-01-02, driven by live WTI pressure (1.00/10) and GDELT conflict activity.",
   "chronology": [
-    "Snapshot 2027-01-01: live WTI reading 1.00 (STABLE).",
-    "GDELT 2.0 live batch: 0 conflict-coded events observed.",
-    "Latest attributed headline: Armenian Security Council details family visits to prisoners in Azerbaijan - Latest news from Azerbaijan"
+    "Snapshot 2027-01-02: live WTI reading 1.00 (STABLE).",
+    "GDELT 2.0 live batch: 1 conflict-coded events observed.",
+    "Latest attributed headline: Azerbaijan and its people have enjoyed peace, stability, and security this year as well - President Ilham Aliyev - Trend News Agency"
   ],
   "top_drivers": [
-    "WTI live threat pressure: 1.00/10 (14 recent signals)",
-    "GDELT conflict-coded pulse: 0 material conflict events / 0 total",
+    "WTI live threat pressure: 1.00/10 (15 recent signals)",
+    "GDELT conflict-coded pulse: 1 material conflict events / 5 total",
     "World Bank CPI inflation: 5.6%",
     "World Bank GDP growth: 1.4%"
   ],
   "forecast": {
-    "score": 0.0147,
-    "delta": 0.0,
-    "rank": 55,
-    "forecast_as_of": "2027-01-01",
+    "score": 0.0188,
+    "delta": 0.0041,
+    "rank": 52,
+    "forecast_as_of": "2027-01-02",
     "freshness_tier": "fresh",
     "model_name": "open_logit",
     "model_version": "open_gdelt_wdi_logit_30d_v2",
     "target_name": "country_week_onset_30d",
     "horizon_days": 30
   },
-  "source_snapshot_hash": "b83a2f1e620d848cc6623aefe77b153d69a29feca7a67dca8b0d004cfbbde95c"
+  "source_snapshot_hash": "2abfe553d084286b9a296790bddebe4740cc270b557a09d0d05873e227993c7d"
 }

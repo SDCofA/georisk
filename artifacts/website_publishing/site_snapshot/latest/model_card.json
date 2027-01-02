@@ -3,8 +3,8 @@
   "model_version": "open_gdelt_wdi_logit_30d_v2",
   "target_name": "country_week_onset_30d",
   "horizon_days": 30,
-  "published_at": "2027-01-01T13:14:47.622826Z",
-  "stale_after": "2027-01-22T13:14:47.622826Z",
+  "published_at": "2027-01-02T11:47:46.463742Z",
+  "stale_after": "2027-01-23T11:47:46.463742Z",
   "baseline_used": false,
   "primary_target": "onset",
   "alert_type": "Elevated Onset Watch",
@@ -26,11 +26,11 @@
       "training": {
         "run_name": "open_gdelt_wdi_logit_30d_v2",
         "artifact_path": "scripts/refresh_open_snapshot.py",
-        "completed_at": "2027-01-01T13:14:47.622826Z",
+        "completed_at": "2027-01-02T11:47:46.463742Z",
         "model_name": "open_logit"
       },
       "sources": {
-        "gdelt_export": "http://data.gdeltproject.org/gdeltv2/20270101131500.export.CSV.zip",
+        "gdelt_export": "http://data.gdeltproject.org/gdeltv2/20270102114500.export.CSV.zip",
         "world_bank_wdi": "https://api.worldbank.org/v2",
         "sdcofa_wti": "https://raw.githubusercontent.com/SDCofA/world-threat-index/main/wti_data.json"
       }
